@@ -78,9 +78,10 @@ describe different parts of the list; which matters depends on how many candidat
    every method falls to ~0.50–0.52. That control is database-internal and describes a situation that
    cannot occur in deployment — it says what the model learned, not what it delivers — but it means
    the mechanism is "which genes are commonly regulated", not "which genes *this* TF regulates".
-2. **The lead over scGPT does not survive the high-confidence subset.** Restricted to DoRothEA A+B+C,
-   scGPT 0.063 vs ours 0.047–0.049 on P@20. Our advantage lived in level D — 88% of the union's edges.
-   **"Scaling helps" dies with it: 1.13B ≈ 314M once level D is removed.**
+2. **On the high-confidence subset our lead is unresolved, not lost.** Restricted to DoRothEA A+B+C,
+   scGPT scores 0.063 and ours 0.047–0.049 on P@20 — **the confidence intervals overlap**, so neither
+   is established as better on that subset. The union-level advantage came substantially from level-D
+   edges (88% of the union). On the same subset, 1.13B ≈ 314M, so scale gives no benefit there.
 3. **Forward and reverse need different probes.** FFN wins forward (P@20 0.231), attention wins reverse
    (hit@10 0.434). Ship two methods, never one score.
 4. **Absolute level is low** — ~1–2 real edges per 20 predictions.

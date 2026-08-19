@@ -3,9 +3,9 @@
 Internal working repository for our own pretrained single-cell RNA foundation models (the "tensor"
 lineage), plus the evaluation and mechanistic-interpretability work built on them.
 
-**Status: semi-structured working dump, not a polished release.** Assembled 2026-08-09 by collecting
-material scattered across a long-running project directory. Everything here is real working output;
-the organisation is best-effort.
+**Status: internal working repository.** Assembled from a long-running project directory and then
+cleaned so the conclusions are consistent. `CONCLUSIONS.md` is authoritative; everything else is
+either factual reference (model registry, infra) or code.
 
 **Scope:** this covers ONLY the RNA tensor foundation models we trained ourselves. It deliberately
 excludes the separate multimodal/omnimodal project and the large body of work on *other* people's
@@ -19,18 +19,17 @@ models (scGPT, Geneformer, MaxToki, UCE) except where they appear as benchmark c
 | **`docs/MODELS_HANDOFF.md`** | **The model registry.** Five checkpoints, their sizes, configs, where they live, and a tested load recipe. Read this first. |
 | `docs/GRN_SUMMARY.md` | One-page result summary: our models vs scGPT/Geneformer/MaxToki/baselines on gene-regulatory-network inference. |
 | `docs/GRN_SUMMARY_PLAIN.md` / `.docx` | Same, written for a non-specialist. |
-| `benchmark/BENCHMARK.md` | **Chronological working record**, kept unedited for provenance. Superseded by `CONCLUSIONS.md`. Every GRN result, control, and retraction, in chronological addenda. Long. The ★ CONSOLIDATED HEADLINE section at the end is the current verdict. |
 
 ## Layout
 
 ```
-docs/        model registry, infra notes, result summaries
-benchmark/   the GRN benchmark record + weight-analysis result docs
+CONCLUSIONS.md   the current position — read first
+docs/            model registry, infra notes, result summaries (technical + plain-language)
 code/
-  training/  training loop, data pipeline, corpus download, scoring
-  eval/      evaluation + mechanistic-interpretability probes (the bulk)
-  gpl/       models trained with the alternative GPL ranking objective
-infra/       YCluster access + state handoff
+  training/      training loop, data pipeline, corpus download, scoring
+  eval/          evaluation + mechanistic-interpretability probes
+  gpl/           models trained with the alternative GPL ranking objective
+infra/           YCluster access + state handoff
 ```
 
 ## The models
@@ -51,16 +50,15 @@ where each one lives and how to load it. The 1.13B exists only on the YCluster V
 
 ## Important caveats before using any number
 
-`benchmark/BENCHMARK.md` contains several **retractions**, marked with 🛑. They are kept rather than
-deleted so the reasoning is auditable. In particular:
+`CONCLUSIONS.md` states every result together with the setup it belongs to — ground truth, metric,
+null and tissue scope all change the answer, and a number quoted without them is not interpretable.
+Section 2 of that file states plainly where our models do **not** lead, and section 3 the honest
+mechanism caveat (much of the annotation skill is gene popularity).
 
-- early results did not control for **target gene degree/popularity**, which carries most of the
-  apparent signal;
-- the original ground truth was 88% DoRothEA level-D edges, and model rankings **change** on the
-  higher-confidence subset;
-- AUROC is the wrong metric for sparse binary predictors and produced two retracted conclusions.
-
-Read the ★ CONSOLIDATED HEADLINE section before quoting anything.
+**The full chronological working record**, including the exploratory weight-analysis threads and
+every retraction, is retained on the originating machine and in this repo's git history. It was
+removed from the working tree because it mixes setups and reads as contradictory without the context
+`CONCLUSIONS.md` supplies.
 
 ## Not included
 

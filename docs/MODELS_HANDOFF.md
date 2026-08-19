@@ -23,9 +23,11 @@ Five checkpoints, all the same architecture, differing only in size and how much
 The two that matter for real work are the **314M** and the **1.13B**. The rest are the early scaling
 ladder and are kept only so the curve can be redrawn.
 
-**Missing:** there was also a 52M model trained on 3M cells. Its scores survive
-(`runpod_scale/results_1M/score_3M.json`, `attn_grn_3M.json`) but **the checkpoint itself is gone** —
-it was on a RunPod pod that no longer exists. If you need that point on the curve you must retrain it.
+**CORRECTION 2026-08-19 — the 52M @3M checkpoint is NOT missing.** An earlier version of this file
+said it was lost with a decommissioned RunPod pod. It is on this Mac at
+`runpod_scale/results_1M/scratch_bilinear_3M.pt` (0.20 GB) and loads cleanly — verified by loading it
+and reading `config`: `d=512, layers=8, heads=4, dff=1024, n_cells=3,000,000, kind=bilinear`, i.e.
+exactly the 52M architecture at 3M cells. **The scaling ladder is complete; nothing needs retraining.**
 
 ### Do not compare the "best val corr" column across rows
 

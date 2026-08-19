@@ -15,10 +15,11 @@ models (scGPT, Geneformer, MaxToki, UCE) except where they appear as benchmark c
 
 | file | what it is |
 |---|---|
+| **`CONCLUSIONS.md`** | **The current position — read this first.** Unified conclusions, what our models lead at and under which conditions, and why older documents look contradictory. Authoritative where it disagrees with anything else. |
 | **`docs/MODELS_HANDOFF.md`** | **The model registry.** Five checkpoints, their sizes, configs, where they live, and a tested load recipe. Read this first. |
 | `docs/GRN_SUMMARY.md` | One-page result summary: our models vs scGPT/Geneformer/MaxToki/baselines on gene-regulatory-network inference. |
 | `docs/GRN_SUMMARY_PLAIN.md` / `.docx` | Same, written for a non-specialist. |
-| **`benchmark/BENCHMARK.md`** | **The canonical record.** Every GRN result, control, and retraction, in chronological addenda. Long. The ★ CONSOLIDATED HEADLINE section at the end is the current verdict. |
+| `benchmark/BENCHMARK.md` | **Chronological working record**, kept unedited for provenance. Superseded by `CONCLUSIONS.md`. Every GRN result, control, and retraction, in chronological addenda. Long. The ★ CONSOLIDATED HEADLINE section at the end is the current verdict. |
 
 ## Layout
 

@@ -1,3 +1,17 @@
+> # ⚠️ READ `CONCLUSIONS.md` FIRST
+>
+> This file is the **chronological working record**: every experiment in the order it was run,
+> including retractions and corrections that were later themselves revised. It is kept unedited so the
+> reasoning is auditable, but **it is not the current position** and several statements in it are
+> superseded.
+>
+> In particular, two statements below overstate the negative and are corrected in `CONCLUSIONS.md` §5:
+> *"our model does not lead on GRN inference"* (written about one setup where the confidence intervals
+> overlap — unresolved, not lost) and *"our models are not best at perturbation"* (true for top-20
+> enrichment, false for whole-ranking AUROC, where our models lead every runnable method).
+>
+> Numbers here also mix ground truths, metrics and nulls. `CONCLUSIONS.md` §0 explains which is which.
+
 > # 🛑 CRITICAL — 2026-08-08: A THIRD CONFOUND WAS NEVER GATED, AND IT CARRIES MOST OF THE SIGNAL
 >
 > **Target DEGREE in the model's own score matrix** — the column main effect, `deg(h) = Σ_g S(g,h)` —

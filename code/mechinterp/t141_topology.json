@@ -1,0 +1,94 @@
+{
+ "trained": {
+  "bar": 2.4575990593553483,
+  "hypotheses": {
+   "A1 co-expressed genes closer": {
+    "stat": 0.16542446613311768,
+    "z": 4.591379650775408,
+    "passes_maxnull": true
+   },
+   "A2 pathway partners closer": {
+    "stat": 1.3232231140136719e-05,
+    "z": -0.18416855569302842,
+    "passes_maxnull": false
+   },
+   "A3 gene space anisotropic": {
+    "stat": 0.8844666481018066,
+    "z": 0.7641671656089618,
+    "passes_maxnull": false
+   },
+   "B1 cell types separate": {
+    "stat": 0.32125210762023926,
+    "z": 29.757448780298724,
+    "passes_maxnull": true
+   },
+   "B2 batch NOT separable": {
+    "stat": 0.35565829277038574,
+    "z": -16.97937942728234,
+    "passes_maxnull": false
+   },
+   "B3 kNN preserves cell type": {
+    "stat": 0.7984666666666667,
+    "z": 116.60524767644532,
+    "passes_maxnull": true
+   },
+   "B4 kNN does NOT preserve batch": {
+    "stat": -0.5971777777777778,
+    "z": -122.21852823385514,
+    "passes_maxnull": false
+   },
+   "D1 cell space anisotropic": {
+    "stat": 0.9846682548522949,
+    "z": 0.8750540713025313,
+    "passes_maxnull": false
+   }
+  },
+  "n_pass": 3
+ },
+ "random_weights": {
+  "bar": 2.4056359310149573,
+  "hypotheses": {
+   "A1 co-expressed genes closer": {
+    "stat": 0.04351676255464554,
+    "z": 19.983018712663554,
+    "passes_maxnull": true
+   },
+   "A2 pathway partners closer": {
+    "stat": -0.0016083121299743652,
+    "z": -0.7478941831452406,
+    "passes_maxnull": false
+   },
+   "A3 gene space anisotropic": {
+    "stat": 0.14077037572860718,
+    "z": 0.9438214018475779,
+    "passes_maxnull": false
+   },
+   "B1 cell types separate": {
+    "stat": -1.736912488937378,
+    "z": 17.430076337250675,
+    "passes_maxnull": true
+   },
+   "B2 batch NOT separable": {
+    "stat": 3.740147590637207,
+    "z": -25.638454531199475,
+    "passes_maxnull": false
+   },
+   "B3 kNN preserves cell type": {
+    "stat": 0.24913333333333335,
+    "z": 22.100213943578993,
+    "passes_maxnull": true
+   },
+   "B4 kNN does NOT preserve batch": {
+    "stat": -0.2014,
+    "z": -6.521779348714828,
+    "passes_maxnull": false
+   },
+   "D1 cell space anisotropic": {
+    "stat": 0.7783390879631042,
+    "z": 0.932588215160108,
+    "passes_maxnull": false
+   }
+  },
+  "n_pass": 3
+ }
+}

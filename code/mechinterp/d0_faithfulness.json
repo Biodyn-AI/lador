@@ -1,0 +1,45 @@
+{
+ "panel": 200,
+ "cells": 200,
+ "trained": {
+  "real": {
+   "median_rho": -0.03543779503578499,
+   "mean_rho": -0.030714428201614137,
+   "ci_lo": -0.0504352253692706,
+   "ci_hi": -0.020681437490482714,
+   "n_source_genes": 200,
+   "frac_positive": 0.35
+  },
+  "permuted": {
+   "median_rho": -0.03101796863103396,
+   "mean_rho": -0.027528612760773563,
+   "ci_lo": -0.04515836759555353,
+   "ci_hi": -0.019601035480432464,
+   "n_source_genes": 200,
+   "frac_positive": 0.37
+  }
+ },
+ "abundance": {
+  "pred_vs_abundance": 0.09790444761119028,
+  "measured_vs_abundance": 0.6484452111302783
+ },
+ "random_weights": {
+  "real": {
+   "median_rho": -0.02709837064108421,
+   "mean_rho": -0.02812035600131858,
+   "ci_lo": -0.04160271052230852,
+   "ci_hi": -0.016511344601796863,
+   "n_source_genes": 200,
+   "frac_positive": 0.325
+  },
+  "permuted": {
+   "median_rho": -0.025653266331658292,
+   "mean_rho": -0.029483409471600427,
+   "ci_lo": -0.046275315973808434,
+   "ci_hi": -0.01598768463529773,
+   "n_source_genes": 200,
+   "frac_positive": 0.38
+  }
+ },
+ "verdict": "FAIL -- the 'weights predict behaviour' claim is dead; pivot"
+}

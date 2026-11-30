@@ -1,0 +1,65 @@
+{
+ "ChEA3 ENCODE": {
+  "database": 0.011195310990612368,
+  "coexpr_same": 0.007498418522267222,
+  "coexpr_foreign": 0.0051468818896961,
+  "n_foreign": 29,
+  "n_donors": 3
+ },
+ "ChEA3 ReMap": {
+  "database": 0.0049334487916843865,
+  "coexpr_same": 0.009108134066226216,
+  "coexpr_foreign": 0.005298656952366616,
+  "n_foreign": 29,
+  "n_donors": 3
+ },
+ "ChEA3 Literature": {
+  "database": 0.006074418355073153,
+  "coexpr_same": 0.012292936620671019,
+  "coexpr_foreign": 0.010317039587705109,
+  "n_foreign": 29,
+  "n_donors": 3
+ },
+ "TRRUST v2": {
+  "database": 0.00046724971615661376,
+  "coexpr_same": 0.0017697694513411771,
+  "coexpr_foreign": 0.0011549072681821466,
+  "n_foreign": 27,
+  "n_donors": 3
+ },
+ "SIGNOR": {
+  "database": 0.0006454883235570252,
+  "coexpr_same": 0.0013488549852381298,
+  "coexpr_foreign": 0.0012386775240276074,
+  "n_foreign": 17,
+  "n_donors": 3
+ },
+ "DoRothEA A": {
+  "database": 0.0018109744687131093,
+  "coexpr_same": 0.005458241959064275,
+  "coexpr_foreign": 0.005321128161409508,
+  "n_foreign": 23,
+  "n_donors": 3
+ },
+ "CollecTRI": {
+  "database": 0.0011615574477607934,
+  "coexpr_same": 0.0028905953350192638,
+  "coexpr_foreign": 0.0018388283707260118,
+  "n_foreign": 34,
+  "n_donors": 3
+ },
+ "TFLink": {
+  "database": 0.001654608522621548,
+  "coexpr_same": 0.0017207609814203606,
+  "coexpr_foreign": -0.0013162004386579505,
+  "n_foreign": 38,
+  "n_donors": 3
+ },
+ "KnockTF 500": {
+  "database": 0.00014734500182582235,
+  "coexpr_same": 0.0005369256625609596,
+  "coexpr_foreign": 0.00058045981079549,
+  "n_foreign": 32,
+  "n_donors": 3
+ }
+}

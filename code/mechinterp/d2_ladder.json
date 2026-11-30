@@ -1,0 +1,38 @@
+{
+ "eps_0.01": {
+  "linear_vs_full": {
+   "median_rho": 0.30600654789097004,
+   "mean_rho": 0.2790039896451956,
+   "ci_lo": 0.26557377798081316,
+   "ci_hi": 0.3452368471143595,
+   "n_source_genes": 200,
+   "frac_positive": 0.88
+  },
+  "permuted": {
+   "median_rho": 0.039036850921273035,
+   "mean_rho": 0.03798354652048119,
+   "ci_lo": -0.01128521394853053,
+   "ci_hi": 0.07595248972133394,
+   "n_source_genes": 200,
+   "frac_positive": 0.555
+  }
+ },
+ "eps_0.1": {
+  "linear_vs_full": {
+   "median_rho": 0.1961892797319933,
+   "mean_rho": 0.22013884574387085,
+   "ci_lo": 0.15194685548956904,
+   "ci_hi": 0.22891122278056952,
+   "n_source_genes": 200,
+   "frac_positive": 0.865
+  },
+  "permuted": {
+   "median_rho": 0.061643825186538756,
+   "mean_rho": 0.07106699406121518,
+   "ci_lo": 0.03175879396984925,
+   "ci_hi": 0.09310491853205423,
+   "n_source_genes": 200,
+   "frac_positive": 0.645
+  }
+ }
+}

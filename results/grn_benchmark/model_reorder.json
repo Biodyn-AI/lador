@@ -1,0 +1,121 @@
+{
+ "ceilings": {
+  "Papalexi": 0.5862889046199607,
+  "Replogle_K562essential": 0.16734534460568795,
+  "Replogle_RPE1essential": 0.2887907475444198,
+  "TianActivation": 0.3990470989004479,
+  "TianInhibition": 0.3315106154001574
+ },
+ "table": {
+  "raw": {
+   "CPA": 0.5177,
+   "scGPT": 0.51383,
+   "scouter": 0.49765,
+   "GenePert": 0.46241,
+   "trainMean": 0.43537,
+   "linearModel": 0.43367,
+   "GeneCompass": 0.42764,
+   "scELMo": 0.42622,
+   "GEARS": 0.40949,
+   "biolord": 0.39572,
+   "AttentionPert": 0.37792,
+   "baseReg": 0.34754,
+   "baseMLP": 0.20866,
+   "scFoundation": 0.13085,
+   "baseControl": -0.00409
+  },
+  "ceiling_weighted": {
+   "CPA": 0.47678,
+   "scGPT": 0.4728,
+   "scouter": 0.51985,
+   "GenePert": 0.44774,
+   "trainMean": 0.42969,
+   "linearModel": 0.41863,
+   "GeneCompass": 0.43506,
+   "scELMo": 0.44344,
+   "GEARS": 0.42518,
+   "biolord": 0.35953,
+   "AttentionPert": 0.36675,
+   "baseReg": 0.34473,
+   "baseMLP": 0.19641,
+   "scFoundation": 0.16353,
+   "baseControl": -0.00734
+  },
+  "restricted (ceiling>=0.35, n=2)": {
+   "CPA": 0.44904,
+   "scGPT": 0.42668,
+   "scouter": 0.56492,
+   "GenePert": 0.43899,
+   "trainMean": 0.43875,
+   "linearModel": 0.40498,
+   "GeneCompass": 0.44891,
+   "scELMo": 0.46191,
+   "GEARS": 0.44523,
+   "biolord": 0.32918,
+   "AttentionPert": 0.3762,
+   "baseReg": 0.3498,
+   "baseMLP": 0.21506,
+   "scFoundation": 0.27721,
+   "baseControl": -0.00933
+  },
+  "rank_raw": {
+   "CPA": 1.0,
+   "scGPT": 2.0,
+   "scouter": 3.0,
+   "GenePert": 4.0,
+   "trainMean": 5.0,
+   "linearModel": 6.0,
+   "GeneCompass": 7.0,
+   "scELMo": 8.0,
+   "GEARS": 9.0,
+   "biolord": 10.0,
+   "AttentionPert": 11.0,
+   "baseReg": 12.0,
+   "baseMLP": 13.0,
+   "scFoundation": 14.0,
+   "baseControl": 15.0
+  },
+  "rank_weighted": {
+   "CPA": 2.0,
+   "scGPT": 3.0,
+   "scouter": 1.0,
+   "GenePert": 4.0,
+   "trainMean": 7.0,
+   "linearModel": 9.0,
+   "GeneCompass": 6.0,
+   "scELMo": 5.0,
+   "GEARS": 8.0,
+   "biolord": 11.0,
+   "AttentionPert": 10.0,
+   "baseReg": 12.0,
+   "baseMLP": 13.0,
+   "scFoundation": 14.0,
+   "baseControl": 15.0
+  },
+  "rank_restricted": {
+   "CPA": 3.0,
+   "scGPT": 8.0,
+   "scouter": 1.0,
+   "GenePert": 6.0,
+   "trainMean": 7.0,
+   "linearModel": 9.0,
+   "GeneCompass": 4.0,
+   "scELMo": 2.0,
+   "GEARS": 5.0,
+   "biolord": 12.0,
+   "AttentionPert": 10.0,
+   "baseReg": 11.0,
+   "baseMLP": 14.0,
+   "scFoundation": 13.0,
+   "baseControl": 15.0
+  }
+ },
+ "tau_weighted": [
+  0.8285714285714286,
+  9.951376518836835e-07
+ ],
+ "tau_restricted": [
+  0.6000000000000001,
+  0.0012858607977242237
+ ]
+}

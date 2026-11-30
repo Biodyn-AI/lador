@@ -1,0 +1,36 @@
+{
+  "superposition": {
+    "L0": {
+      "pct_aligned": 0.0,
+      "median_max_cosine": 0.08366991579532623,
+      "svd_top50_var_explained": 0.9489152431488037
+    },
+    "L5": {
+      "pct_aligned": 3.9794921875,
+      "median_max_cosine": 0.1155872642993927,
+      "svd_top50_var_explained": 0.9659572243690491
+    },
+    "L10": {
+      "pct_aligned": 0.4150390625,
+      "median_max_cosine": 0.17631009221076965,
+      "svd_top50_var_explained": 0.6706967353820801
+    },
+    "L17": {
+      "pct_aligned": 0.5615234375,
+      "median_max_cosine": 0.1842920035123825,
+      "svd_top50_var_explained": 0.96094810962677
+    },
+    "L24": {
+      "pct_aligned": 0.4150390625,
+      "median_max_cosine": 0.08959607779979706,
+      "svd_top50_var_explained": 0.9996451735496521
+    }
+  },
+  "celltype": {
+    "L0": 89.6484375,
+    "L5": 86.0107421875,
+    "L10": 98.53515625,
+    "L17": 55.9814453125,
+    "L24": 32.5439453125
+  }
+}

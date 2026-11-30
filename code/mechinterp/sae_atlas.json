@@ -1,0 +1,87 @@
+{
+ "layers": {
+  "0": {
+   "sae": {
+    "var_explained": 0.9645695090293884,
+    "alive": 4096,
+    "d_sae": 4096,
+    "dead_pct": 0.0,
+    "dec_cosine": 0.02633626200258732
+   },
+   "annotation": {
+    "annotated": 69,
+    "n_features_tested": 4096,
+    "rate": 0.016845703125,
+    "n_enrichments": 198
+   },
+   "annotation_null": {
+    "annotated": 45,
+    "n_features_tested": 4096,
+    "rate": 0.010986328125,
+    "n_enrichments": 132
+   },
+   "distinct_genes_per_feature": {
+    "median": 1.0,
+    "mean": 2.050537109375,
+    "frac_under_3": 0.920166015625,
+    "frac_over_20": 0.02392578125
+   }
+  },
+  "10": {
+   "sae": {
+    "var_explained": 0.9465246200561523,
+    "alive": 4083,
+    "d_sae": 4096,
+    "dead_pct": 0.3173828125,
+    "dec_cosine": 0.04547431692481041
+   },
+   "annotation": {
+    "annotated": 167,
+    "n_features_tested": 4096,
+    "rate": 0.040771484375,
+    "n_enrichments": 1847
+   },
+   "annotation_null": {
+    "annotated": 58,
+    "n_features_tested": 4096,
+    "rate": 0.01416015625,
+    "n_enrichments": 145
+   },
+   "distinct_genes_per_feature": {
+    "median": 1.0,
+    "mean": 2.263427734375,
+    "frac_under_3": 0.834716796875,
+    "frac_over_20": 0.009521484375
+   }
+  },
+  "24": {
+   "sae": {
+    "var_explained": 0.9986172318458557,
+    "alive": 1405,
+    "d_sae": 4096,
+    "dead_pct": 65.6982421875,
+    "dec_cosine": 0.025909721851348877
+   },
+   "annotation": {
+    "annotated": 1049,
+    "n_features_tested": 4096,
+    "rate": 0.256103515625,
+    "n_enrichments": 28841
+   },
+   "annotation_null": {
+    "annotated": 320,
+    "n_features_tested": 4096,
+    "rate": 0.078125,
+    "n_enrichments": 1221
+   },
+   "distinct_genes_per_feature": {
+    "median": 2.0,
+    "mean": 9.468017578125,
+    "frac_under_3": 0.572509765625,
+    "frac_over_20": 0.185791015625
+   }
+  }
+ },
+ "background_size": 9864,
+ "note": "post-LayerNorm tap; VE not comparable to MaxToki/Geneformer"
+}

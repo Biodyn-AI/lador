@@ -1,0 +1,218 @@
+{
+  "L0": {
+    "var_explained": 0.957664966583252,
+    "dead_pct": 0.0244140625,
+    "mean_pairwise_cosine": 0.026314513757824898,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 1.981201171875
+  },
+  "L1": {
+    "var_explained": 0.9850544333457947,
+    "dead_pct": 31.982421875,
+    "mean_pairwise_cosine": 0.027953870594501495,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 4.08154296875
+  },
+  "L2": {
+    "var_explained": 0.9879941344261169,
+    "dead_pct": 17.67578125,
+    "mean_pairwise_cosine": 0.029771534726023674,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 4.7880859375
+  },
+  "L3": {
+    "var_explained": 0.9891824722290039,
+    "dead_pct": 15.771484375,
+    "mean_pairwise_cosine": 0.03079753927886486,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 4.7548828125
+  },
+  "L4": {
+    "var_explained": 0.9912199974060059,
+    "dead_pct": 7.7880859375,
+    "mean_pairwise_cosine": 0.031043944880366325,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 5.04248046875
+  },
+  "L5": {
+    "var_explained": 0.9920374155044556,
+    "dead_pct": 6.54296875,
+    "mean_pairwise_cosine": 0.03211862966418266,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 4.80078125
+  },
+  "L6": {
+    "var_explained": 0.9904674291610718,
+    "dead_pct": 4.833984375,
+    "mean_pairwise_cosine": 0.033143673092126846,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 4.70166015625
+  },
+  "L7": {
+    "var_explained": 0.980333685874939,
+    "dead_pct": 3.515625,
+    "mean_pairwise_cosine": 0.03352884203195572,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 4.5791015625
+  },
+  "L8": {
+    "var_explained": 0.9540866613388062,
+    "dead_pct": 0.3662109375,
+    "mean_pairwise_cosine": 0.03596851974725723,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 3.0166015625
+  },
+  "L9": {
+    "var_explained": 0.9282219409942627,
+    "dead_pct": 0.0,
+    "mean_pairwise_cosine": 0.04077469930052757,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 2.053955078125
+  },
+  "L10": {
+    "var_explained": 0.9433004856109619,
+    "dead_pct": 0.48828125,
+    "mean_pairwise_cosine": 0.0456860288977623,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 2.3642578125
+  },
+  "L11": {
+    "var_explained": 0.9564623832702637,
+    "dead_pct": 3.759765625,
+    "mean_pairwise_cosine": 0.04835767298936844,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 3.255615234375
+  },
+  "L12": {
+    "var_explained": 0.970508337020874,
+    "dead_pct": 13.4033203125,
+    "mean_pairwise_cosine": 0.04795181751251221,
+    "d_sae": 4096,
+    "median_genes_per_feature": 2.0,
+    "mean_genes_per_feature": 4.130859375
+  },
+  "L13": {
+    "var_explained": 0.9792115688323975,
+    "dead_pct": 23.9501953125,
+    "mean_pairwise_cosine": 0.04579104483127594,
+    "d_sae": 4096,
+    "median_genes_per_feature": 3.0,
+    "mean_genes_per_feature": 5.128662109375
+  },
+  "L14": {
+    "var_explained": 0.9831592440605164,
+    "dead_pct": 27.3193359375,
+    "mean_pairwise_cosine": 0.0489947609603405,
+    "d_sae": 4096,
+    "median_genes_per_feature": 3.0,
+    "mean_genes_per_feature": 5.996826171875
+  },
+  "L15": {
+    "var_explained": 0.9837616086006165,
+    "dead_pct": 31.7626953125,
+    "mean_pairwise_cosine": 0.04954542592167854,
+    "d_sae": 4096,
+    "median_genes_per_feature": 3.0,
+    "mean_genes_per_feature": 6.025390625
+  },
+  "L16": {
+    "var_explained": 0.9843827486038208,
+    "dead_pct": 33.88671875,
+    "mean_pairwise_cosine": 0.04739963635802269,
+    "d_sae": 4096,
+    "median_genes_per_feature": 3.0,
+    "mean_genes_per_feature": 6.546630859375
+  },
+  "L17": {
+    "var_explained": 0.986042320728302,
+    "dead_pct": 34.423828125,
+    "mean_pairwise_cosine": 0.04384927451610565,
+    "d_sae": 4096,
+    "median_genes_per_feature": 4.0,
+    "mean_genes_per_feature": 6.835693359375
+  },
+  "L18": {
+    "var_explained": 0.9856815338134766,
+    "dead_pct": 39.16015625,
+    "mean_pairwise_cosine": 0.03598009794950485,
+    "d_sae": 4096,
+    "median_genes_per_feature": 4.0,
+    "mean_genes_per_feature": 7.84375
+  },
+  "L19": {
+    "var_explained": 0.9881400465965271,
+    "dead_pct": 42.1630859375,
+    "mean_pairwise_cosine": 0.03215007111430168,
+    "d_sae": 4096,
+    "median_genes_per_feature": 5.0,
+    "mean_genes_per_feature": 9.177978515625
+  },
+  "L20": {
+    "var_explained": 0.9876846671104431,
+    "dead_pct": 43.8232421875,
+    "mean_pairwise_cosine": 0.03170072287321091,
+    "d_sae": 4096,
+    "median_genes_per_feature": 6.0,
+    "mean_genes_per_feature": 11.684814453125
+  },
+  "L21": {
+    "var_explained": 0.9854766726493835,
+    "dead_pct": 47.802734375,
+    "mean_pairwise_cosine": 0.030453214421868324,
+    "d_sae": 4096,
+    "median_genes_per_feature": 5.0,
+    "mean_genes_per_feature": 12.1806640625
+  },
+  "L22": {
+    "var_explained": 0.9896315336227417,
+    "dead_pct": 53.7841796875,
+    "mean_pairwise_cosine": 0.027682559564709663,
+    "d_sae": 4096,
+    "median_genes_per_feature": 3.0,
+    "mean_genes_per_feature": 10.65576171875
+  },
+  "L23": {
+    "var_explained": 0.9990879893302917,
+    "dead_pct": 49.4384765625,
+    "mean_pairwise_cosine": 0.026127198711037636,
+    "d_sae": 4096,
+    "median_genes_per_feature": 6.0,
+    "mean_genes_per_feature": 12.724853515625
+  },
+  "L24": {
+    "var_explained": 0.9985072016716003,
+    "dead_pct": 67.333984375,
+    "mean_pairwise_cosine": 0.0258929580450058,
+    "d_sae": 4096,
+    "median_genes_per_feature": 1.0,
+    "mean_genes_per_feature": 8.777587890625
+  },
+  "_totals": {
+    "n_features": 102400,
+    "n_layers": 25,
+    "ve_range": [
+      0.9282219409942627,
+      0.9990879893302917
+    ],
+    "dead_range": [
+      0.0,
+      67.333984375
+    ],
+    "cosine_range": [
+      0.0258929580450058,
+      0.04954542592167854
+    ]
+  }
+}

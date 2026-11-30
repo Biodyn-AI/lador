@@ -1,0 +1,48 @@
+{
+ "n_L1": 22,
+ "n_L2": 17,
+ "n_both": 17,
+ "overstatement": {
+  "median": 2.2566253092118442,
+  "mean": 6.197273361323121,
+  "max": 28.999017297386843,
+  "n_ge_2": 9
+ },
+ "l1_only": {
+  "PapalexiSatija2021_eccite_arrayed_RNA.h5ad": {
+   "n_genes": 9,
+   "cell_split": 0.8801375622831686,
+   "mismatched": 0.5321362217277164,
+   "reliability_sb": 0.9362480490144163,
+   "ceiling_sb": 0.9675991158607041
+  },
+  "WesselsSatija2023.h5ad": {
+   "n_genes": 161,
+   "cell_split": 0.7419441799917417,
+   "mismatched": 0.37270991788990787,
+   "reliability_sb": 0.851857583628494,
+   "ceiling_sb": 0.9229613120973673
+  },
+  "DixitRegev2016_K562_TFs_High_MOI.h5ad": {
+   "n_genes": 23,
+   "cell_split": 0.1738457893533425,
+   "mismatched": 0.058175321255651224,
+   "reliability_sb": 0.29619868458038606,
+   "ceiling_sb": 0.5442413844797049
+  },
+  "NormanWeissman2019_filtered.h5ad": {
+   "n_genes": 236,
+   "cell_split": 0.8017402874363855,
+   "mismatched": 0.27021412572264053,
+   "reliability_sb": 0.8899621027813563,
+   "ceiling_sb": 0.9433780275061299
+  },
+  "SantinhaPlatt2023.h5ad": {
+   "n_genes": 30,
+   "cell_split": 0.36562580620280605,
+   "mismatched": 0.2151861620130384,
+   "reliability_sb": 0.5354699721433176,
+   "ceiling_sb": 0.7317581377363135
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "ours_L10": {
+  "trustworthiness": 0.9721479962320011,
+  "ruler_rho": 0.6099659698590179,
+  "perm_z": 0.6269481185835344,
+  "passes": false
+ },
+ "random_weights": {
+  "trustworthiness": 0.7951073502893284,
+  "ruler_rho": 0.40922286269879843,
+  "perm_z": -0.7424505697532915,
+  "passes": false
+ },
+ "expression_PCA": {
+  "trustworthiness": 0.9761109406540169,
+  "ruler_rho": 0.5808111674421833,
+  "perm_z": 1.9188240915393506,
+  "passes": false
+ }
+}

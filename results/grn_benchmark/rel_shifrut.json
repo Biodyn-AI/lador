@@ -1,0 +1,11 @@
+{
+ "dataset": "shifrut",
+ "n_pert": 20,
+ "cell_split_r": 0.5062887598075319,
+ "cell_split_median": 0.4813151623070935,
+ "mismatched_r": 0.3116119063207272,
+ "ceiling": 0.7115397106328865,
+ "guide_split_r": 0.36104617032843783,
+ "n_guide_pairs": 19,
+ "ceiling_guide": 0.6008711761504606
+}

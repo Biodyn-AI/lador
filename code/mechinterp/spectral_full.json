@@ -1,0 +1,1817 @@
+{
+  "layers": {
+    "L1": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 1.5960526642916626,
+        "participation_ratio": 1.1463608593794543,
+        "twonn": 19.178811051163933,
+        "sv1": {
+          "OR": 42.86824817518248,
+          "term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+          "pole": "hi",
+          "fisher_p": 5.277492808915574e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.016666666666666666
+        },
+        "sv2_go_bp": {
+          "OR": 27.246585190510423,
+          "term": "Keratinocyte Differentiation (GO:0030216)",
+          "fisher_p": 1.662336823712933e-05
+        },
+        "tf_odds_ratio_sv1": 1.2159733777038269,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.4949637071323375,
+        "tf_vs_target_sv2_4": 0.4891559716670173,
+        "tf_vs_target_sv5_7": 0.5370204782944106,
+        "edge_auroc_sv2_4": 0.547022637281364,
+        "edge_auroc_sv2_4_ci": [
+          0.5120622445111981,
+          0.5854800383188432
+        ],
+        "edge_auroc_sv5_7": 0.5052505419226367,
+        "edge_auroc_sv5_7_ci": [
+          0.48545009069272543,
+          0.5251157298269183
+        ],
+        "signed_delta_sv2_4": -0.0193131405128123,
+        "signed_delta_sv5_7": 0.010883563391448026,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5568833484713824,
+        "copole_rate": 0.182384579408031,
+        "copole_null": 0.14503704446077667,
+        "copole_z": 11.051762635567897,
+        "string_quintile_means": [
+          0.039785570943431874,
+          0.03869392801562343,
+          0.041621371223068866,
+          0.06490553117661876,
+          0.2667106039544107
+        ],
+        "string_gradient_rho": 0.8999999999999998,
+        "marker_auroc": 0.5169502704128743,
+        "n_markers": 20,
+        "family_auroc": 0.6471156944892039,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 1.5614837397103807,
+        "T_z": 0.34776124804348724,
+        "myeloid_z": 0.44501236672910316,
+        "attractor": {
+          "BATF": {
+            "dist": 1.4388639260634442,
+            "rank": 2332
+          },
+          "BACH2": {
+            "dist": 0.4356080746673971,
+            "rank": 802
+          },
+          "BCL6": {
+            "dist": 1.961486999804681,
+            "rank": 4521
+          },
+          "PRDM1": {
+            "dist": 1.9432274096008149,
+            "rank": 3943
+          },
+          "XBP1": {
+            "dist": 0.43943871034763027,
+            "rank": 822
+          },
+          "IRF4": {
+            "dist": 1.2176185224256832,
+            "rank": 2123
+          }
+        },
+        "gc_plasma_angle_deg": 30.22522702426375,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 10.23789235715405,
+        "twonn_T": 42.693082359953934,
+        "twonn_myeloid": 8.026404901060172,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.06592100006178181,
+        "sv1_vs_abundance_rho": 0.3906569870702674,
+        "sv1_vs_annotation_density_rho": 0.06488300081893189,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.5266510505067351,
+        "topo_clustering_rewire_z": 268.58400533472843,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.816149594420843,
+        "participation_ratio": 31.62390632806279,
+        "twonn": 25.498675378513937,
+        "sv1": {
+          "OR": 8.148387096774194,
+          "term": "Condensed Nuclear Chromosome (GO:0000794)",
+          "pole": "lo",
+          "fisher_p": 0.0063608004302613454,
+          "shuffle_p": 0.15,
+          "abundance_matched_p": 0.38333333333333336
+        },
+        "sv2_go_bp": {
+          "OR": 13.619698058950396,
+          "term": "Stress-Activated Protein Kinase Signaling Cascade (GO:0031098)",
+          "fisher_p": 7.546225751539107e-05
+        },
+        "tf_odds_ratio_sv1": 1.1595819886276317,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5685794936531313,
+        "tf_vs_target_sv2_4": 0.4776676134371274,
+        "tf_vs_target_sv5_7": 0.5681937723543026,
+        "edge_auroc_sv2_4": 0.5107240877964692,
+        "edge_auroc_sv2_4_ci": [
+          0.49144709035918566,
+          0.5331083302711419
+        ],
+        "edge_auroc_sv5_7": 0.49991674372899286,
+        "edge_auroc_sv5_7_ci": [
+          0.4838904765120093,
+          0.5141355164141455
+        ],
+        "signed_delta_sv2_4": 0.02501980592825137,
+        "signed_delta_sv5_7": 0.03376996132257204,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5033761778548032,
+        "copole_rate": 0.14336540388855482,
+        "copole_null": 0.1442389924500568,
+        "copole_z": -0.2485682850680444,
+        "string_quintile_means": [
+          -0.0007573682258754281,
+          0.008287956372084786,
+          0.0023058027529190574,
+          -0.0012710993025086934,
+          0.013395638736561301
+        ],
+        "string_gradient_rho": 0.3,
+        "marker_auroc": 0.5468935496636327,
+        "n_markers": 20,
+        "family_auroc": 0.456332581372865,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 0.5848593551384451,
+        "T_z": 0.5709734327812496,
+        "myeloid_z": 1.3260250010904318,
+        "attractor": {
+          "BATF": {
+            "dist": 1.380978884564706,
+            "rank": 2073
+          },
+          "BACH2": {
+            "dist": 1.4100169458704983,
+            "rank": 2510
+          },
+          "BCL6": {
+            "dist": 1.305183998697034,
+            "rank": 1088
+          },
+          "PRDM1": {
+            "dist": 1.3976016170464083,
+            "rank": 2335
+          },
+          "XBP1": {
+            "dist": 1.0812048464111281,
+            "rank": 43
+          },
+          "IRF4": {
+            "dist": 1.1634067901858243,
+            "rank": 168
+          }
+        },
+        "gc_plasma_angle_deg": 54.803249794434166,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 67.6704741977519,
+        "twonn_T": 72.75620713483275,
+        "twonn_myeloid": 57.261175165734684,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.010569239571507167,
+        "sv1_vs_abundance_rho": 0.18036845911420032,
+        "sv1_vs_annotation_density_rho": 0.020351195921633723,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.24860375795763764,
+        "topo_clustering_rewire_z": 70.98660625146698,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L3": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 1.903145902394861,
+        "participation_ratio": 1.22588484787319,
+        "twonn": 16.013418222785784,
+        "sv1": {
+          "OR": 44.283418553688826,
+          "term": "Small Ribosomal Subunit (GO:0015935)",
+          "pole": "hi",
+          "fisher_p": 1.488016431774492e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.0
+        },
+        "sv2_go_bp": {
+          "OR": 29.992805755395683,
+          "term": "Mitochondrial Electron Transport, Cytochrome C To Oxygen (GO:0006123)",
+          "fisher_p": 4.855590381476982e-06
+        },
+        "tf_odds_ratio_sv1": 1.2159733777038269,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5351006381934218,
+        "tf_vs_target_sv2_4": 0.4946305841924399,
+        "tf_vs_target_sv5_7": 0.6295848236201697,
+        "edge_auroc_sv2_4": 0.5767967690511848,
+        "edge_auroc_sv2_4_ci": [
+          0.5263830091234765,
+          0.6238410507565599
+        ],
+        "edge_auroc_sv5_7": 0.5325853417363884,
+        "edge_auroc_sv5_7_ci": [
+          0.49460151475221714,
+          0.5634248321840264
+        ],
+        "signed_delta_sv2_4": -0.02583210692360627,
+        "signed_delta_sv5_7": 0.0018684019624648496,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5877504035139937,
+        "copole_rate": 0.1575020600877486,
+        "copole_null": 0.14597948820738962,
+        "copole_z": 3.2766263959598563,
+        "string_quintile_means": [
+          0.06989260203628007,
+          0.057830483386435115,
+          0.07553959908143845,
+          0.11167082025161885,
+          0.24516956306066967
+        ],
+        "string_gradient_rho": 0.8999999999999998,
+        "marker_auroc": 0.5417491096161456,
+        "n_markers": 20,
+        "family_auroc": 0.6577505639703513,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 1.7670450503966995,
+        "T_z": 1.734799005716543,
+        "myeloid_z": 0.31397546875686294,
+        "attractor": {
+          "BATF": {
+            "dist": 1.3323703402213296,
+            "rank": 2204
+          },
+          "BACH2": {
+            "dist": 0.4266248578456305,
+            "rank": 508
+          },
+          "BCL6": {
+            "dist": 1.9444697565456337,
+            "rank": 4519
+          },
+          "PRDM1": {
+            "dist": 1.921122102986538,
+            "rank": 4045
+          },
+          "XBP1": {
+            "dist": 0.5451726393558575,
+            "rank": 925
+          },
+          "IRF4": {
+            "dist": 1.3813246136890927,
+            "rank": 2282
+          }
+        },
+        "gc_plasma_angle_deg": 20.627333839592204,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 9.420204577165178,
+        "twonn_T": 20.669020493816188,
+        "twonn_myeloid": 11.211877511968751,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.06994647131344794,
+        "sv1_vs_abundance_rho": 0.37881165300354547,
+        "sv1_vs_annotation_density_rho": 0.06521404044025148,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.49690480394468123,
+        "topo_clustering_rewire_z": 242.29120160709132,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.86962673825991,
+        "participation_ratio": 31.736914780481428,
+        "twonn": 24.035237149095654,
+        "sv1": {
+          "OR": 8.148387096774194,
+          "term": "RISC Complex (GO:0016442)",
+          "pole": "lo",
+          "fisher_p": 0.0063608004302613454,
+          "shuffle_p": 0.31666666666666665,
+          "abundance_matched_p": 0.3
+        },
+        "sv2_go_bp": {
+          "OR": 19.031563845050215,
+          "term": "Positive Regulation Of calcineurin-NFAT Signaling Cascade (GO:0070886)",
+          "fisher_p": 0.0006303378990956008
+        },
+        "tf_odds_ratio_sv1": 1.3748628198463582,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.512277333613858,
+        "tf_vs_target_sv2_4": 0.49642769478925586,
+        "tf_vs_target_sv5_7": 0.49659425625920467,
+        "edge_auroc_sv2_4": 0.5088211719358928,
+        "edge_auroc_sv2_4_ci": [
+          0.48907193102531654,
+          0.5238733729956002
+        ],
+        "edge_auroc_sv5_7": 0.5032155568258383,
+        "edge_auroc_sv5_7_ci": [
+          0.49051996050306224,
+          0.5182447808214778
+        ],
+        "signed_delta_sv2_4": 0.02784759599252673,
+        "signed_delta_sv5_7": -0.018062603358348417,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5055453965964625,
+        "copole_rate": 0.15186187390035857,
+        "copole_null": 0.14488355864383123,
+        "copole_z": 1.9795198115108865,
+        "string_quintile_means": [
+          -4.182176311893613e-05,
+          0.0020259707829692677,
+          0.007981444743018961,
+          0.011935455282246201,
+          0.033070252301537935
+        ],
+        "string_gradient_rho": 0.9999999999999999,
+        "marker_auroc": 0.5453106450336367,
+        "n_markers": 20,
+        "family_auroc": 0.6358362874637448,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 0.5241533546074688,
+        "T_z": -0.5060985476713605,
+        "myeloid_z": -0.7316850487530092,
+        "attractor": {
+          "BATF": {
+            "dist": 1.436391094400985,
+            "rank": 2918
+          },
+          "BACH2": {
+            "dist": 1.1308759321807875,
+            "rank": 121
+          },
+          "BCL6": {
+            "dist": 1.415076587042558,
+            "rank": 2606
+          },
+          "PRDM1": {
+            "dist": 1.5077094550377734,
+            "rank": 3991
+          },
+          "XBP1": {
+            "dist": 1.2657495947968855,
+            "rank": 701
+          },
+          "IRF4": {
+            "dist": 1.3362471890186636,
+            "rank": 1457
+          }
+        },
+        "gc_plasma_angle_deg": 48.886987516650855,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 37.80897025911471,
+        "twonn_T": 95.29355557364812,
+        "twonn_myeloid": 110.67193723466798,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.0023066141510641874,
+        "sv1_vs_abundance_rho": 0.12317189671729332,
+        "sv1_vs_annotation_density_rho": 0.05008314321142089,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.2580273698711448,
+        "topo_clustering_rewire_z": 123.29180516120175,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L5": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 2.114938506710342,
+        "participation_ratio": 1.2809322687456843,
+        "twonn": 15.094118267998455,
+        "sv1": {
+          "OR": 44.283418553688826,
+          "term": "Small Ribosomal Subunit (GO:0015935)",
+          "pole": "hi",
+          "fisher_p": 1.488016431774492e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.0
+        },
+        "sv2_go_bp": {
+          "OR": 29.992805755395683,
+          "term": "Regulation Of B Cell Activation (GO:0050864)",
+          "fisher_p": 4.855590381476982e-06
+        },
+        "tf_odds_ratio_sv1": 1.1781938991241316,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5355126586717162,
+        "tf_vs_target_sv2_4": 0.5199654604109686,
+        "tf_vs_target_sv5_7": 0.601926853215513,
+        "edge_auroc_sv2_4": 0.5889864524167266,
+        "edge_auroc_sv2_4_ci": [
+          0.5316029655410884,
+          0.6272584799419142
+        ],
+        "edge_auroc_sv5_7": 0.5172987444734949,
+        "edge_auroc_sv5_7_ci": [
+          0.49409256976216887,
+          0.5395306280068066
+        ],
+        "signed_delta_sv2_4": -0.027964100148205495,
+        "signed_delta_sv5_7": 0.01211991600416329,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.6014780575830202,
+        "copole_rate": 0.1612770316919445,
+        "copole_null": 0.1451107250766501,
+        "copole_z": 5.863506999846531,
+        "string_quintile_means": [
+          0.07214025659955754,
+          0.05194397058960956,
+          0.07210164440415753,
+          0.11341108401861066,
+          0.2664132164909313
+        ],
+        "string_gradient_rho": 0.7,
+        "marker_auroc": 0.5400342962669832,
+        "n_markers": 20,
+        "family_auroc": 0.6516274572993876,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 1.7729032593619538,
+        "T_z": 3.2976139242571745,
+        "myeloid_z": 0.3067859955354188,
+        "attractor": {
+          "BATF": {
+            "dist": 1.2600281832393228,
+            "rank": 2116
+          },
+          "BACH2": {
+            "dist": 0.4979842818564115,
+            "rank": 627
+          },
+          "BCL6": {
+            "dist": 1.9281649642888348,
+            "rank": 4356
+          },
+          "PRDM1": {
+            "dist": 1.8962368867283672,
+            "rank": 3912
+          },
+          "XBP1": {
+            "dist": 0.7328884744719514,
+            "rank": 1300
+          },
+          "IRF4": {
+            "dist": 1.4309437218522847,
+            "rank": 2368
+          }
+        },
+        "gc_plasma_angle_deg": 22.735584848658277,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 14.292185968900403,
+        "twonn_T": 26.21714224335841,
+        "twonn_myeloid": 13.691129160202648,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.056648629921523266,
+        "sv1_vs_abundance_rho": 0.35914653953912506,
+        "sv1_vs_annotation_density_rho": 0.05956652810750602,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.48548447868145495,
+        "topo_clustering_rewire_z": 184.99793280942566,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.883321931304582,
+        "participation_ratio": 31.768144469316727,
+        "twonn": 25.480985465421277,
+        "sv1": {
+          "OR": 8.591478924418604,
+          "term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+          "pole": "lo",
+          "fisher_p": 6.690502302299498e-09,
+          "shuffle_p": 0.1,
+          "abundance_matched_p": 0.1
+        },
+        "sv2_go_bp": {
+          "OR": 8.148387096774194,
+          "term": "ESCRT III Complex Disassembly (GO:1904903)",
+          "fisher_p": 0.0063608004302613454
+        },
+        "tf_odds_ratio_sv1": 0.8075040783034257,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.538309138088225,
+        "tf_vs_target_sv2_4": 0.5163142576618276,
+        "tf_vs_target_sv5_7": 0.5434462444771723,
+        "edge_auroc_sv2_4": 0.5074190003139826,
+        "edge_auroc_sv2_4_ci": [
+          0.49365239558841695,
+          0.520031035378466
+        ],
+        "edge_auroc_sv5_7": 0.5189071371619314,
+        "edge_auroc_sv5_7_ci": [
+          0.5031449496861548,
+          0.5347173644337065
+        ],
+        "signed_delta_sv2_4": -0.011838640861677074,
+        "signed_delta_sv5_7": -0.004883319258353835,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5243339293009835,
+        "copole_rate": 0.1481537159528741,
+        "copole_null": 0.14562686057474591,
+        "copole_z": 0.8655812852224078,
+        "string_quintile_means": [
+          0.0017160419656321636,
+          7.756939444845784e-05,
+          -0.0004367691649291194,
+          -0.00402402027861604,
+          0.01168909684826608
+        ],
+        "string_gradient_rho": 0.0,
+        "marker_auroc": 0.5552037989711119,
+        "n_markers": 20,
+        "family_auroc": 0.5485014502094747,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 0.5591614245471992,
+        "T_z": -0.5280250078509958,
+        "myeloid_z": -0.6982539658201335,
+        "attractor": {
+          "BATF": {
+            "dist": 1.4108085995225588,
+            "rank": 2553
+          },
+          "BACH2": {
+            "dist": 1.2549961229726603,
+            "rank": 592
+          },
+          "BCL6": {
+            "dist": 1.199004800474103,
+            "rank": 303
+          },
+          "PRDM1": {
+            "dist": 1.4695557718794432,
+            "rank": 3488
+          },
+          "XBP1": {
+            "dist": 1.0722363870833618,
+            "rank": 39
+          },
+          "IRF4": {
+            "dist": 1.5368436907237581,
+            "rank": 4346
+          }
+        },
+        "gc_plasma_angle_deg": 44.647101174035875,
+        "bcl6_metabolic_neighbours": 1,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 52.69839475192,
+        "twonn_T": 58.024133819957875,
+        "twonn_myeloid": 62.22276152644815,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.046969833440085214,
+        "sv1_vs_abundance_rho": -0.13298873850965132,
+        "sv1_vs_annotation_density_rho": -0.03461785503851219,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.24459805883053362,
+        "topo_clustering_rewire_z": 62.324446443955345,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L8": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 18.14128379259682,
+        "participation_ratio": 8.680548216241586,
+        "twonn": 13.676004178235956,
+        "sv1": {
+          "OR": 42.86824817518248,
+          "term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+          "pole": "hi",
+          "fisher_p": 5.277492808915574e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.06666666666666667
+        },
+        "sv2_go_bp": {
+          "OR": 21.76597272074659,
+          "term": "T-helper Cell Differentiation (GO:0042093)",
+          "fisher_p": 0.00018975174218553636
+        },
+        "tf_odds_ratio_sv1": 1.3339336249035245,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5478951890034365,
+        "tf_vs_target_sv2_4": 0.5332465460410968,
+        "tf_vs_target_sv5_7": 0.6059155621011291,
+        "edge_auroc_sv2_4": 0.568081340257915,
+        "edge_auroc_sv2_4_ci": [
+          0.5207407475972686,
+          0.6125782663668289
+        ],
+        "edge_auroc_sv5_7": 0.4976296424091605,
+        "edge_auroc_sv5_7_ci": [
+          0.4777053993225397,
+          0.5197843228741219
+        ],
+        "signed_delta_sv2_4": -0.013277932713001706,
+        "signed_delta_sv5_7": 0.026037533047990613,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.575335481046214,
+        "copole_rate": 0.1710596645954433,
+        "copole_null": 0.14472209230677863,
+        "copole_z": 8.977001841633161,
+        "string_quintile_means": [
+          0.07382226748999464,
+          0.04548578969059617,
+          0.07318736172249314,
+          0.10909848851041351,
+          0.3329295034947711
+        ],
+        "string_gradient_rho": 0.7,
+        "marker_auroc": 0.5573143384777733,
+        "n_markers": 20,
+        "family_auroc": 0.7022236545278762,
+        "n_family": 17,
+        "bcell_precision_at10": 0.4,
+        "bcell_z": 3.9554667693712062,
+        "T_z": 1.6633684575720258,
+        "myeloid_z": 1.4922480101028641,
+        "attractor": {
+          "BATF": {
+            "dist": 1.0973211671287308,
+            "rank": 904
+          },
+          "BACH2": {
+            "dist": 1.0131650649880937,
+            "rank": 731
+          },
+          "BCL6": {
+            "dist": 1.6101738563720758,
+            "rank": 3669
+          },
+          "PRDM1": {
+            "dist": 1.3537186923653748,
+            "rank": 1801
+          },
+          "XBP1": {
+            "dist": 0.9600457936868089,
+            "rank": 653
+          },
+          "IRF4": {
+            "dist": 1.190520750310174,
+            "rank": 1137
+          }
+        },
+        "gc_plasma_angle_deg": 35.01880923086914,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 41.72275844942382,
+        "twonn_T": 54.525842340469964,
+        "twonn_myeloid": 36.55955560842316,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.005447690925137879,
+        "sv1_vs_abundance_rho": 0.42511912691630194,
+        "sv1_vs_annotation_density_rho": 0.05947455330931475,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.3527884463491348,
+        "topo_clustering_rewire_z": 167.669417608203,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.896779589198907,
+        "participation_ratio": 31.794190676334665,
+        "twonn": 27.229242813964863,
+        "sv1": {
+          "OR": 6.34050693448111,
+          "term": "SAGA Complex (GO:0000124)",
+          "pole": "lo",
+          "fisher_p": 0.005554311107472119,
+          "shuffle_p": 0.23333333333333334,
+          "abundance_matched_p": 0.26666666666666666
+        },
+        "sv2_go_bp": {
+          "OR": 10.880114860014357,
+          "term": "Regulation Of IRE1-mediated Unfolded Protein Response (GO:1903894)",
+          "fisher_p": 0.0007229944514845594
+        },
+        "tf_odds_ratio_sv1": 1.1781938991241316,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.529025527736868,
+        "tf_vs_target_sv2_4": 0.5206097903078757,
+        "tf_vs_target_sv5_7": 0.5204870608037029,
+        "edge_auroc_sv2_4": 0.4953587535753029,
+        "edge_auroc_sv2_4_ci": [
+          0.4822491298559632,
+          0.5084680934654392
+        ],
+        "edge_auroc_sv5_7": 0.5127107645115132,
+        "edge_auroc_sv5_7_ci": [
+          0.49040308129949695,
+          0.5334216604352423
+        ],
+        "signed_delta_sv2_4": 0.010369396375224604,
+        "signed_delta_sv5_7": 0.009463006020485887,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5068496383588263,
+        "copole_rate": 0.14745217255740406,
+        "copole_null": 0.14481488905221118,
+        "copole_z": 0.8224427997322014,
+        "string_quintile_means": [
+          0.00513357938586325,
+          -0.0012240420544864402,
+          -0.004365792620945486,
+          0.0020351685589885884,
+          0.0014727413433412888
+        ],
+        "string_gradient_rho": -0.19999999999999998,
+        "marker_auroc": 0.57868355098272,
+        "n_markers": 20,
+        "family_auroc": 0.5485014502094747,
+        "n_family": 17,
+        "bcell_precision_at10": 0.3,
+        "bcell_z": 1.6250984670029964,
+        "T_z": 1.5633550661332725,
+        "myeloid_z": -0.7538211300364007,
+        "attractor": {
+          "BATF": {
+            "dist": 1.2173972799693817,
+            "rank": 351
+          },
+          "BACH2": {
+            "dist": 1.3223227066935304,
+            "rank": 1302
+          },
+          "BCL6": {
+            "dist": 1.3545645734220826,
+            "rank": 1704
+          },
+          "PRDM1": {
+            "dist": 1.0944045650569483,
+            "rank": 59
+          },
+          "XBP1": {
+            "dist": 1.0473108834134184,
+            "rank": 30
+          },
+          "IRF4": {
+            "dist": 1.4243726433649888,
+            "rank": 2777
+          }
+        },
+        "gc_plasma_angle_deg": 47.85943387110443,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 49.40867014823988,
+        "twonn_T": 77.4594509133382,
+        "twonn_myeloid": 48.2367576155961,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.037284057737642526,
+        "sv1_vs_abundance_rho": 0.06089370377273254,
+        "sv1_vs_annotation_density_rho": 0.010464189153494402,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.2562690177969096,
+        "topo_clustering_rewire_z": 69.7247054966463,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L10": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 19.458307116116064,
+        "participation_ratio": 9.612126958523962,
+        "twonn": 9.783259433843181,
+        "sv1": {
+          "OR": 42.86824817518248,
+          "term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+          "pole": "hi",
+          "fisher_p": 5.277492808915574e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.6333333333333333
+        },
+        "sv2_go_bp": {
+          "OR": 29.992805755395683,
+          "term": "Insulin Receptor Signaling Pathway (GO:0008286)",
+          "fisher_p": 4.855590381476982e-06
+        },
+        "tf_odds_ratio_sv1": 1.5925858290723156,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5837541202047829,
+        "tf_vs_target_sv2_4": 0.583841784136335,
+        "tf_vs_target_sv5_7": 0.4639832737218599,
+        "edge_auroc_sv2_4": 0.5184663067246145,
+        "edge_auroc_sv2_4_ci": [
+          0.5026315762106471,
+          0.5323700248576858
+        ],
+        "edge_auroc_sv5_7": 0.5123318881477996,
+        "edge_auroc_sv5_7_ci": [
+          0.4825818489790165,
+          0.5379163643582742
+        ],
+        "signed_delta_sv2_4": 0.02160049412488607,
+        "signed_delta_sv5_7": 0.000723278557617113,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.515709057842856,
+        "copole_rate": 0.2094552459856128,
+        "copole_null": 0.1447493745499358,
+        "copole_z": 18.703971893999302,
+        "string_quintile_means": [
+          0.07381531506362608,
+          0.05583464385777485,
+          0.08612345091238947,
+          0.10113910679812431,
+          0.3755270324470439
+        ],
+        "string_gradient_rho": 0.8999999999999998,
+        "marker_auroc": 0.5323835905553357,
+        "n_markers": 20,
+        "family_auroc": 0.7650660650982919,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 1.515299305041936,
+        "T_z": 4.799482814585844,
+        "myeloid_z": 1.7148252249542881,
+        "attractor": {
+          "BATF": {
+            "dist": 1.2241685750050024,
+            "rank": 1371
+          },
+          "BACH2": {
+            "dist": 1.0343933385984325,
+            "rank": 992
+          },
+          "BCL6": {
+            "dist": 1.3503270220051833,
+            "rank": 1709
+          },
+          "PRDM1": {
+            "dist": 1.0688162484289248,
+            "rank": 1064
+          },
+          "XBP1": {
+            "dist": 0.7507903547761562,
+            "rank": 505
+          },
+          "IRF4": {
+            "dist": 1.275665436808991,
+            "rank": 1492
+          }
+        },
+        "gc_plasma_angle_deg": 40.89633549842698,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 1,
+        "twonn_B": 29.526550042020787,
+        "twonn_T": 31.301368653914565,
+        "twonn_myeloid": 20.927721701946687,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.0873240554790846,
+        "sv1_vs_abundance_rho": 0.5821420008747472,
+        "sv1_vs_annotation_density_rho": 0.09096087766424171,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.3599779663048338,
+        "topo_clustering_rewire_z": 145.1564622662613,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.885611459187437,
+        "participation_ratio": 31.772838257465676,
+        "twonn": 24.535979691992793,
+        "sv1": {
+          "OR": 6.34050693448111,
+          "term": "Clathrin Coat (GO:0030118)",
+          "pole": "hi",
+          "fisher_p": 0.005554311107472119,
+          "shuffle_p": 0.3,
+          "abundance_matched_p": 0.4166666666666667
+        },
+        "sv2_go_bp": {
+          "OR": 19.031563845050215,
+          "term": "Nuclear mRNA Surveillance (GO:0071028)",
+          "fisher_p": 0.0006303378990956008
+        },
+        "tf_odds_ratio_sv1": 1.0516550097997275,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5322734764008696,
+        "tf_vs_target_sv2_4": 0.514841503611754,
+        "tf_vs_target_sv5_7": 0.5255058208850552,
+        "edge_auroc_sv2_4": 0.5159072349194922,
+        "edge_auroc_sv2_4_ci": [
+          0.5027622774869723,
+          0.529926125780565
+        ],
+        "edge_auroc_sv5_7": 0.5018059700208977,
+        "edge_auroc_sv5_7_ci": [
+          0.4878190412827871,
+          0.514625037539309
+        ],
+        "signed_delta_sv2_4": 0.003653938930318068,
+        "signed_delta_sv5_7": -0.018191367840937167,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5136977189490504,
+        "copole_rate": 0.1474020623148705,
+        "copole_null": 0.14552478415477013,
+        "copole_z": 0.5748064114931828,
+        "string_quintile_means": [
+          0.006167983586790641,
+          -0.0016636425998650811,
+          0.004593174292839477,
+          0.0027306536595106904,
+          -0.0022283737052603485
+        ],
+        "string_gradient_rho": -0.7,
+        "marker_auroc": 0.6139031790001319,
+        "n_markers": 20,
+        "family_auroc": 0.6561392201095714,
+        "n_family": 17,
+        "bcell_precision_at10": 0.4,
+        "bcell_z": 2.808997938164674,
+        "T_z": -0.5860528507891116,
+        "myeloid_z": 0.3015113445745552,
+        "attractor": {
+          "BATF": {
+            "dist": 1.1035870743710157,
+            "rank": 63
+          },
+          "BACH2": {
+            "dist": 1.3123149675718988,
+            "rank": 1129
+          },
+          "BCL6": {
+            "dist": 1.4443569624341048,
+            "rank": 3063
+          },
+          "PRDM1": {
+            "dist": 1.4382428935540228,
+            "rank": 2971
+          },
+          "XBP1": {
+            "dist": 1.1784236917971334,
+            "rank": 214
+          },
+          "IRF4": {
+            "dist": 1.3815468376925117,
+            "rank": 2037
+          }
+        },
+        "gc_plasma_angle_deg": 46.431562189658905,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 81.60102715440807,
+        "twonn_T": 76.19764713981661,
+        "twonn_myeloid": 148.65677147795196,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.01715110994017798,
+        "sv1_vs_abundance_rho": 0.0030485091914866235,
+        "sv1_vs_annotation_density_rho": -0.012923402363247233,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.24915028129827377,
+        "topo_clustering_rewire_z": 85.62670981726257,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L14": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 22.61268248321449,
+        "participation_ratio": 14.27858067173605,
+        "twonn": 6.250067673992986,
+        "sv1": {
+          "OR": 42.86824817518248,
+          "term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+          "pole": "hi",
+          "fisher_p": 5.277492808915574e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.8333333333333334
+        },
+        "sv2_go_bp": {
+          "OR": 24.504310344827587,
+          "term": "Hexose Biosynthetic Process (GO:0019319)",
+          "fisher_p": 5.6441064860780596e-05
+        },
+        "tf_odds_ratio_sv1": 1.4378398395535659,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.511014972999509,
+        "tf_vs_target_sv2_4": 0.512430745494074,
+        "tf_vs_target_sv5_7": 0.5001797110596816,
+        "edge_auroc_sv2_4": 0.5251425382461101,
+        "edge_auroc_sv2_4_ci": [
+          0.5074847552469018,
+          0.5432908414220633
+        ],
+        "edge_auroc_sv5_7": 0.5100211810973734,
+        "edge_auroc_sv5_7_ci": [
+          0.48689173323070345,
+          0.5288121100034272
+        ],
+        "signed_delta_sv2_4": 0.027309617150355514,
+        "signed_delta_sv5_7": -0.010379642220417595,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5114524032111635,
+        "copole_rate": 0.17645486737489144,
+        "copole_null": 0.14606968664394998,
+        "copole_z": 9.162258531660134,
+        "string_quintile_means": [
+          0.018836823538658492,
+          0.01854587996261783,
+          0.02289026700533805,
+          0.011504655907557495,
+          0.27061056500450476
+        ],
+        "string_gradient_rho": 0.3,
+        "marker_auroc": 0.5366046695686586,
+        "n_markers": 20,
+        "family_auroc": 0.7599097647437963,
+        "n_family": 17,
+        "bcell_precision_at10": 0.0,
+        "bcell_z": -0.6815001785757377,
+        "T_z": 4.406055034030292,
+        "myeloid_z": 0.9037304126732562,
+        "attractor": {
+          "BATF": {
+            "dist": 1.442667763777811,
+            "rank": 1823
+          },
+          "BACH2": {
+            "dist": 1.2920909742547921,
+            "rank": 1236
+          },
+          "BCL6": {
+            "dist": 1.5165790513400101,
+            "rank": 2479
+          },
+          "PRDM1": {
+            "dist": 1.4276404040504738,
+            "rank": 1738
+          },
+          "XBP1": {
+            "dist": 1.076762527360173,
+            "rank": 770
+          },
+          "IRF4": {
+            "dist": 1.3425638446550403,
+            "rank": 1384
+          }
+        },
+        "gc_plasma_angle_deg": 40.94973905715742,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 19.026242492527683,
+        "twonn_T": 11.172845148563347,
+        "twonn_myeloid": 28.88364055055548,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.17170162147787785,
+        "sv1_vs_abundance_rho": 0.6956042967163685,
+        "sv1_vs_annotation_density_rho": 0.10626199417243522,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.39739326805881525,
+        "topo_clustering_rewire_z": 209.3900703211914,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.901395515564875,
+        "participation_ratio": 31.803729984113076,
+        "twonn": 24.622822510548044,
+        "sv1": {
+          "OR": 7.251495573103614,
+          "term": "Bicellular Tight Junction (GO:0005923)",
+          "pole": "lo",
+          "fisher_p": 0.0020226577896641537,
+          "shuffle_p": 0.2833333333333333,
+          "abundance_matched_p": 0.25
+        },
+        "sv2_go_bp": {
+          "OR": 8.148387096774194,
+          "term": "B Cell Mediated Immunity (GO:0019724)",
+          "fisher_p": 0.0063608004302613454
+        },
+        "tf_odds_ratio_sv1": 0.917135624978055,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5225296304088646,
+        "tf_vs_target_sv2_4": 0.5391726278140122,
+        "tf_vs_target_sv5_7": 0.5123912967248755,
+        "edge_auroc_sv2_4": 0.493492079970248,
+        "edge_auroc_sv2_4_ci": [
+          0.4773614263841073,
+          0.5093069140047275
+        ],
+        "edge_auroc_sv5_7": 0.5013823173596542,
+        "edge_auroc_sv5_7_ci": [
+          0.4853565451512775,
+          0.5198453513981964
+        ],
+        "signed_delta_sv2_4": 0.009808292799956209,
+        "signed_delta_sv5_7": 0.003079880394567136,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.4888824131871135,
+        "copole_rate": 0.14596000089084876,
+        "copole_null": 0.1459607432648122,
+        "copole_z": -0.0001699302037470146,
+        "string_quintile_means": [
+          -0.002587668534478426,
+          0.003076912880326627,
+          0.006524305377141957,
+          0.005001198948231605,
+          0.02304234050323802
+        ],
+        "string_gradient_rho": 0.8999999999999998,
+        "marker_auroc": 0.6255111462867695,
+        "n_markers": 20,
+        "family_auroc": 0.6496938446664517,
+        "n_family": 17,
+        "bcell_precision_at10": 0.3,
+        "bcell_z": 1.596257553937385,
+        "T_z": 1.56853654537175,
+        "myeloid_z": 1.5190686181257889,
+        "attractor": {
+          "BATF": {
+            "dist": 1.3338011162029924,
+            "rank": 1427
+          },
+          "BACH2": {
+            "dist": 1.3701209953244704,
+            "rank": 1929
+          },
+          "BCL6": {
+            "dist": 1.5907998399279302,
+            "rank": 4826
+          },
+          "PRDM1": {
+            "dist": 1.32598822892359,
+            "rank": 1330
+          },
+          "XBP1": {
+            "dist": 1.4474932340995088,
+            "rank": 3097
+          },
+          "IRF4": {
+            "dist": 1.3704539767942243,
+            "rank": 1936
+          }
+        },
+        "gc_plasma_angle_deg": 42.127089538069654,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 90.68242085653436,
+        "twonn_T": 72.78517613098616,
+        "twonn_myeloid": 53.00454731692692,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.0074932584952873684,
+        "sv1_vs_abundance_rho": -0.010623031406266904,
+        "sv1_vs_annotation_density_rho": -0.007259666857637108,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.26071646370921336,
+        "topo_clustering_rewire_z": 70.29978632427584,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L17": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 22.26563427614466,
+        "participation_ratio": 14.204991812808307,
+        "twonn": 5.761298404516275,
+        "sv1": {
+          "OR": 42.86824817518248,
+          "term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+          "pole": "hi",
+          "fisher_p": 5.277492808915574e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.7166666666666667
+        },
+        "sv2_go_bp": {
+          "OR": 24.504310344827587,
+          "term": "Hexose Biosynthetic Process (GO:0019319)",
+          "fisher_p": 5.6441064860780596e-05
+        },
+        "tf_odds_ratio_sv1": 1.56978297477815,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5159285363629988,
+        "tf_vs_target_sv2_4": 0.51685777403745,
+        "tf_vs_target_sv5_7": 0.4994827828038432,
+        "edge_auroc_sv2_4": 0.5162716977469602,
+        "edge_auroc_sv2_4_ci": [
+          0.49594387076115587,
+          0.5381488521910189
+        ],
+        "edge_auroc_sv5_7": 0.49547996329791544,
+        "edge_auroc_sv5_7_ci": [
+          0.4781263336711923,
+          0.5142320399918751
+        ],
+        "signed_delta_sv2_4": -0.008688198382309276,
+        "signed_delta_sv5_7": 0.03725502134685266,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5045047033188157,
+        "copole_rate": 0.19275183180775485,
+        "copole_null": 0.14570982086516263,
+        "copole_z": 16.028465429878157,
+        "string_quintile_means": [
+          0.018462376283187507,
+          0.017102337730958636,
+          0.028911140879014488,
+          0.01406099725710113,
+          0.2684181871337559
+        ],
+        "string_gradient_rho": 0.3,
+        "marker_auroc": 0.5501912676427911,
+        "n_markers": 20,
+        "family_auroc": 0.7660328714147598,
+        "n_family": 17,
+        "bcell_precision_at10": 0.0,
+        "bcell_z": -0.6809045363076979,
+        "T_z": 5.009875799920347,
+        "myeloid_z": 1.1227724856139558,
+        "attractor": {
+          "BATF": {
+            "dist": 1.4636406197271505,
+            "rank": 2056
+          },
+          "BACH2": {
+            "dist": 1.2771475449929695,
+            "rank": 1117
+          },
+          "BCL6": {
+            "dist": 1.5236457656244546,
+            "rank": 2721
+          },
+          "PRDM1": {
+            "dist": 1.5188074990948106,
+            "rank": 2640
+          },
+          "XBP1": {
+            "dist": 1.124596050955249,
+            "rank": 805
+          },
+          "IRF4": {
+            "dist": 1.4032246620086253,
+            "rank": 1602
+          }
+        },
+        "gc_plasma_angle_deg": 40.00406862916666,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 35.6255428119904,
+        "twonn_T": 10.934238916366837,
+        "twonn_myeloid": 40.917820926143506,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.02416961035831966,
+        "sv1_vs_abundance_rho": 0.6740850737504743,
+        "sv1_vs_annotation_density_rho": 0.10907777739722792,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.4240345583924633,
+        "topo_clustering_rewire_z": 153.63709456143224,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.89099494695923,
+        "participation_ratio": 31.783210033629988,
+        "twonn": 24.97516163122692,
+        "sv1": {
+          "OR": 13.619698058950396,
+          "term": "npBAF Complex (GO:0071564)",
+          "pole": "hi",
+          "fisher_p": 7.546225751539107e-05,
+          "shuffle_p": 0.03333333333333333,
+          "abundance_matched_p": 0.0
+        },
+        "sv2_go_bp": {
+          "OR": 8.148387096774194,
+          "term": "Long-Chain fatty-acyl-CoA Biosynthetic Process (GO:0035338)",
+          "fisher_p": 0.0063608004302613454
+        },
+        "tf_odds_ratio_sv1": 1.0516550097997275,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5832675853846693,
+        "tf_vs_target_sv2_4": 0.5456948243214812,
+        "tf_vs_target_sv5_7": 0.5636440143067536,
+        "edge_auroc_sv2_4": 0.5027563200614136,
+        "edge_auroc_sv2_4_ci": [
+          0.4901252389510142,
+          0.5171270195134663
+        ],
+        "edge_auroc_sv5_7": 0.5108427746017783,
+        "edge_auroc_sv5_7_ci": [
+          0.4952786474317688,
+          0.5258647648624727
+        ],
+        "signed_delta_sv2_4": 0.01646245526389012,
+        "signed_delta_sv5_7": 0.02767467148910918,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.50950732140858,
+        "copole_rate": 0.14725729939199572,
+        "copole_null": 0.14595888732990356,
+        "copole_z": 0.37812531582525416,
+        "string_quintile_means": [
+          -0.0009609699659398029,
+          -0.0008610337767011326,
+          0.0004754587043965937,
+          0.005499117680007969,
+          0.002914883579676619
+        ],
+        "string_gradient_rho": 0.8999999999999998,
+        "marker_auroc": 0.5145759134678802,
+        "n_markers": 20,
+        "family_auroc": 0.5204640670319046,
+        "n_family": 17,
+        "bcell_precision_at10": 0.1,
+        "bcell_z": -0.4757393662165594,
+        "T_z": 0.5692594183376042,
+        "myeloid_z": 0.2613987003001311,
+        "attractor": {
+          "BATF": {
+            "dist": 1.4573343879572709,
+            "rank": 3291
+          },
+          "BACH2": {
+            "dist": 1.4326706259169903,
+            "rank": 2871
+          },
+          "BCL6": {
+            "dist": 1.4627935709978994,
+            "rank": 3381
+          },
+          "PRDM1": {
+            "dist": 1.4074069203154682,
+            "rank": 2480
+          },
+          "XBP1": {
+            "dist": 1.1525541620851796,
+            "rank": 149
+          },
+          "IRF4": {
+            "dist": 1.2403200709720146,
+            "rank": 525
+          }
+        },
+        "gc_plasma_angle_deg": 38.490213806086366,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 44.73966800181968,
+        "twonn_T": 125.00586028908386,
+        "twonn_myeloid": 48.832865913627955,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.004013605349893966,
+        "sv1_vs_abundance_rho": -0.0021760450552844026,
+        "sv1_vs_annotation_density_rho": -0.0017477895457309847,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.24553942811193333,
+        "topo_clustering_rewire_z": 58.38645145693142,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L20": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 7.4410528972775785,
+        "participation_ratio": 3.3587423636564475,
+        "twonn": 5.913243177116097,
+        "sv1": {
+          "OR": 32.74298056155508,
+          "term": "U1 snRNP (GO:0005685)",
+          "pole": "lo",
+          "fisher_p": 1.4082799573536241e-06,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.016666666666666666
+        },
+        "sv2_go_bp": {
+          "OR": 32.74298056155508,
+          "term": "Positive Regulation Of T Cell Mediated Cytotoxicity (GO:0001916)",
+          "fisher_p": 1.4082799573536241e-06
+        },
+        "tf_odds_ratio_sv1": 0.7924190001691501,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5063819342169857,
+        "tf_vs_target_sv2_4": 0.4867715127288029,
+        "tf_vs_target_sv5_7": 0.5128252331860579,
+        "edge_auroc_sv2_4": 0.5101342516693814,
+        "edge_auroc_sv2_4_ci": [
+          0.4804093454937266,
+          0.5433282882762582
+        ],
+        "edge_auroc_sv5_7": 0.5041515591453427,
+        "edge_auroc_sv5_7_ci": [
+          0.4888346674311231,
+          0.5200388432259371
+        ],
+        "signed_delta_sv2_4": 0.014835839235035175,
+        "signed_delta_sv5_7": -0.024459128625564652,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5145849720193604,
+        "copole_rate": 0.2051624685419033,
+        "copole_null": 0.1455349917967677,
+        "copole_z": 14.161605096577995,
+        "string_quintile_means": [
+          0.03758389450976133,
+          0.026372141068450903,
+          0.03615488207609596,
+          0.04524577444537183,
+          0.30107169720248744
+        ],
+        "string_gradient_rho": 0.7,
+        "marker_auroc": 0.5239414325286901,
+        "n_markers": 20,
+        "family_auroc": 0.7476635514018691,
+        "n_family": 17,
+        "bcell_precision_at10": 0.0,
+        "bcell_z": -0.5167168390005049,
+        "T_z": 4.107468645071565,
+        "myeloid_z": -0.4951174745907154,
+        "attractor": {
+          "BATF": {
+            "dist": 1.243217209422474,
+            "rank": 1806
+          },
+          "BACH2": {
+            "dist": 1.0773305937969806,
+            "rank": 1097
+          },
+          "BCL6": {
+            "dist": 1.650269184112553,
+            "rank": 3070
+          },
+          "PRDM1": {
+            "dist": 1.6760410155978536,
+            "rank": 3159
+          },
+          "XBP1": {
+            "dist": 0.9659282027729265,
+            "rank": 725
+          },
+          "IRF4": {
+            "dist": 1.6828328129173953,
+            "rank": 3194
+          }
+        },
+        "gc_plasma_angle_deg": 38.751485956841975,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 9.608589906158384,
+        "twonn_T": 9.156191558089983,
+        "twonn_myeloid": 26.267728145766828,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": -0.2338863364164929,
+        "sv1_vs_abundance_rho": -0.5858179710636441,
+        "sv1_vs_annotation_density_rho": -0.09764692580493417,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.5788420529979287,
+        "topo_clustering_rewire_z": 348.3315711986465,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.893560626321722,
+        "participation_ratio": 31.787538061780626,
+        "twonn": 25.497371507788554,
+        "sv1": {
+          "OR": 6.34050693448111,
+          "term": "Mitochondrial Outer Membrane Translocase Complex (GO:0005742)",
+          "pole": "hi",
+          "fisher_p": 0.005554311107472119,
+          "shuffle_p": 0.35,
+          "abundance_matched_p": 0.2833333333333333
+        },
+        "sv2_go_bp": {
+          "OR": 10.880114860014357,
+          "term": "Regulation Of Potassium Ion Transmembrane Transport (GO:1901379)",
+          "fisher_p": 0.0007229944514845594
+        },
+        "tf_odds_ratio_sv1": 0.917135624978055,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5436040395539659,
+        "tf_vs_target_sv2_4": 0.5200399747527877,
+        "tf_vs_target_sv5_7": 0.5315327161792552,
+        "edge_auroc_sv2_4": 0.5010059858516552,
+        "edge_auroc_sv2_4_ci": [
+          0.48420362613595014,
+          0.5156048771424161
+        ],
+        "edge_auroc_sv5_7": 0.49759048234493186,
+        "edge_auroc_sv5_7_ci": [
+          0.48264970283594993,
+          0.5120198517329985
+        ],
+        "signed_delta_sv2_4": 0.018730333408767064,
+        "signed_delta_sv5_7": 0.0031381916892531114,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5006804333255306,
+        "copole_rate": 0.1439667267989577,
+        "copole_null": 0.1458219193336451,
+        "copole_z": -0.4824482190598086,
+        "string_quintile_means": [
+          -0.00402331024885466,
+          -0.0018026991947385676,
+          0.0029909570809230385,
+          0.0050194906303369854,
+          0.021169429344430585
+        ],
+        "string_gradient_rho": 0.9999999999999999,
+        "marker_auroc": 0.4972958712570901,
+        "n_markers": 20,
+        "family_auroc": 0.4450531743474057,
+        "n_family": 17,
+        "bcell_precision_at10": 0.2,
+        "bcell_z": 0.5249151131497889,
+        "T_z": -0.5630546755681,
+        "myeloid_z": 0.26013156216856403,
+        "attractor": {
+          "BATF": {
+            "dist": 1.4974740419073138,
+            "rank": 3828
+          },
+          "BACH2": {
+            "dist": 1.3550820786723672,
+            "rank": 1723
+          },
+          "BCL6": {
+            "dist": 1.4875120223696887,
+            "rank": 3698
+          },
+          "PRDM1": {
+            "dist": 1.1543954317950702,
+            "rank": 172
+          },
+          "XBP1": {
+            "dist": 1.659559115980251,
+            "rank": 5119
+          },
+          "IRF4": {
+            "dist": 1.398186236516515,
+            "rank": 2340
+          }
+        },
+        "gc_plasma_angle_deg": 30.109410992220347,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 58.344269500954375,
+        "twonn_T": 123.45146861512816,
+        "twonn_myeloid": 133.73380944600686,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.0065558429097610765,
+        "sv1_vs_abundance_rho": -0.029553121607491163,
+        "sv1_vs_annotation_density_rho": 0.013105267329783968,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.23215679291204827,
+        "topo_clustering_rewire_z": 60.806365083826755,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    },
+    "L24": {
+      "n_genes": 5192,
+      "n_tf": 336,
+      "n_target": 679,
+      "n_trrust_pairs": 2387,
+      "n_string_pairs": 59868,
+      "activation": {
+        "eff_rank": 1.8803041463429944,
+        "participation_ratio": 1.3563541000583335,
+        "twonn": 7.005543683468872,
+        "sv1": {
+          "OR": 42.86824817518248,
+          "term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+          "pole": "lo",
+          "fisher_p": 5.277492808915574e-16,
+          "shuffle_p": 0.0,
+          "abundance_matched_p": 0.25
+        },
+        "sv2_go_bp": {
+          "OR": 27.50103851963746,
+          "term": "Cytoplasmic Translation (GO:0002181)",
+          "fisher_p": 1.4911297638459082e-35
+        },
+        "tf_odds_ratio_sv1": 0.8075040783034257,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5145478294410548,
+        "tf_vs_target_sv2_4": 0.5138246020057508,
+        "tf_vs_target_sv5_7": 0.5120844729644435,
+        "edge_auroc_sv2_4": 0.5355284673702988,
+        "edge_auroc_sv2_4_ci": [
+          0.5107496901173185,
+          0.5595913317685791
+        ],
+        "edge_auroc_sv5_7": 0.4964536996849117,
+        "edge_auroc_sv5_7_ci": [
+          0.47580658929629466,
+          0.5184677071617861
+        ],
+        "signed_delta_sv2_4": -0.02196648883603647,
+        "signed_delta_sv5_7": 0.03744534584461556,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5324798648023015,
+        "copole_rate": 0.1968720073049598,
+        "copole_null": 0.1458917024862104,
+        "copole_z": 15.430683942038128,
+        "string_quintile_means": [
+          0.046421070096201375,
+          0.025378346738198228,
+          0.054122828750755275,
+          0.024505445903882386,
+          0.2918602197330437
+        ],
+        "string_gradient_rho": 0.3,
+        "marker_auroc": 0.5716923888669041,
+        "n_markers": 20,
+        "family_auroc": 0.7769900096680631,
+        "n_family": 17,
+        "bcell_precision_at10": 0.0,
+        "bcell_z": -0.37564306119886964,
+        "T_z": 6.111041448378878,
+        "myeloid_z": -0.26726124190171013,
+        "attractor": {
+          "BATF": {
+            "dist": 0.7732162743407094,
+            "rank": 1383
+          },
+          "BACH2": {
+            "dist": 1.8468364462439695,
+            "rank": 2771
+          },
+          "BCL6": {
+            "dist": 1.902380478891339,
+            "rank": 3073
+          },
+          "PRDM1": {
+            "dist": 1.680293817325604,
+            "rank": 2356
+          },
+          "XBP1": {
+            "dist": 0.2796396613224325,
+            "rank": 153
+          },
+          "IRF4": {
+            "dist": 1.862507189851253,
+            "rank": 2839
+          }
+        },
+        "gc_plasma_angle_deg": 15.168569044735028,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 7.436175679673174,
+        "twonn_T": 11.196778737692684,
+        "twonn_myeloid": 4.825649331515541,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 0.035613581734626545,
+        "sv1_vs_abundance_rho": -0.6817533269302114,
+        "sv1_vs_annotation_density_rho": -0.11646434903930104,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.5566003131471159,
+        "topo_clustering_rewire_z": 248.27191220821032,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      },
+      "weight_gauge": {
+        "eff_rank": 31.89235364498314,
+        "participation_ratio": 31.786174423983233,
+        "twonn": 24.674971547702455,
+        "sv1": {
+          "OR": 10.880114860014357,
+          "term": "Nuclear Inner Membrane (GO:0005637)",
+          "pole": "lo",
+          "fisher_p": 0.0007229944514845594,
+          "shuffle_p": 0.1,
+          "abundance_matched_p": 0.05
+        },
+        "sv2_go_bp": {
+          "OR": 19.031563845050215,
+          "term": "Positive Regulation Of Nervous System Development (GO:0051962)",
+          "fisher_p": 0.0006303378990956008
+        },
+        "tf_odds_ratio_sv1": 1.0170529752383706,
+        "sv1_proj": [],
+        "tf_vs_target_sv2_7": 0.5158452556280244,
+        "tf_vs_target_sv2_4": 0.5119880426397363,
+        "tf_vs_target_sv5_7": 0.5125710077845571,
+        "edge_auroc_sv2_4": 0.4936207048758909,
+        "edge_auroc_sv2_4_ci": [
+          0.47912028476307117,
+          0.5062664740184077
+        ],
+        "edge_auroc_sv5_7": 0.5079498221145855,
+        "edge_auroc_sv5_7_ci": [
+          0.49254778918945413,
+          0.5201411267308176
+        ],
+        "signed_delta_sv2_4": 0.011393487642588629,
+        "signed_delta_sv5_7": 0.04995022458088916,
+        "coexpr_control": "see coexpr_residual_auroc",
+        "trrust_only_auroc": 0.5005609265109161,
+        "copole_rate": 0.14612146722790137,
+        "copole_null": 0.14548209765187112,
+        "copole_z": 0.25549882804108853,
+        "string_quintile_means": [
+          -0.00849701189745094,
+          0.0008831949726340543,
+          0.0011827158135283612,
+          -0.004186838605727822,
+          0.005654594572147939
+        ],
+        "string_gradient_rho": 0.7,
+        "marker_auroc": 0.5393747526711515,
+        "n_markers": 20,
+        "family_auroc": 0.7147921366419593,
+        "n_family": 17,
+        "bcell_precision_at10": 0.1,
+        "bcell_z": -0.3981960040158751,
+        "T_z": 1.8058468054375487,
+        "myeloid_z": 0.2994116493049846,
+        "attractor": {
+          "BATF": {
+            "dist": 1.2642295304833433,
+            "rank": 700
+          },
+          "BACH2": {
+            "dist": 1.2696783443356257,
+            "rank": 745
+          },
+          "BCL6": {
+            "dist": 1.3758420050714149,
+            "rank": 2010
+          },
+          "PRDM1": {
+            "dist": 1.4820143490833122,
+            "rank": 3646
+          },
+          "XBP1": {
+            "dist": 1.4130357680568038,
+            "rank": 2584
+          },
+          "IRF4": {
+            "dist": 1.5420233947957693,
+            "rank": 4400
+          }
+        },
+        "gc_plasma_angle_deg": 42.94975241563321,
+        "bcl6_metabolic_neighbours": 0,
+        "bcl6_bcell_neighbours": 0,
+        "twonn_B": 56.034737190823805,
+        "twonn_T": 103.72813359480162,
+        "twonn_myeloid": 80.08643109547751,
+        "twonn_fibroblast": NaN,
+        "sv1_vs_l2norm_rho": 8.507685923354537e-05,
+        "sv1_vs_abundance_rho": 0.04495236606298774,
+        "sv1_vs_annotation_density_rho": 0.02869997270917117,
+        "topo_h1_total": null,
+        "topo_h1_feature_shuffle_z": null,
+        "topo_clustering_coeff": 0.255551208330882,
+        "topo_clustering_rewire_z": 84.72361508776928,
+        "topo_h1_rewire_note": "clustering rewire z reported; H1-on-rewired needs a graph filtration"
+      }
+    }
+  },
+  "meta": {
+    "er_vs_auroc_raw_rho": 0.3,
+    "er_vs_auroc_partial_rho": -0.06666666666666667
+  }
+}

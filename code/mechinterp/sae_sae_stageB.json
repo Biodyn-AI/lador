@@ -1,0 +1,379 @@
+{
+  "libraries": {
+    "GO_Biological_Process_2023": 5407,
+    "KEGG_2021_Human": 320,
+    "Reactome_2022": 1818,
+    "TRRUST": 448
+  },
+  "layers": {
+    "L0": {
+      "annotated": 90,
+      "annotated_pct": 2.197265625,
+      "floor_pct": 1.8798828125,
+      "n_terms": 767,
+      "ratio": 1.1688311688311688
+    },
+    "L1": {
+      "annotated": 495,
+      "annotated_pct": 12.0849609375,
+      "floor_pct": 7.03125,
+      "n_terms": 3913,
+      "ratio": 1.71875
+    },
+    "L2": {
+      "annotated": 694,
+      "annotated_pct": 16.943359375,
+      "floor_pct": 8.3984375,
+      "n_terms": 7880,
+      "ratio": 2.0174418604651163
+    },
+    "L3": {
+      "annotated": 748,
+      "annotated_pct": 18.26171875,
+      "floor_pct": 9.3994140625,
+      "n_terms": 8119,
+      "ratio": 1.9428571428571428
+    },
+    "L4": {
+      "annotated": 761,
+      "annotated_pct": 18.5791015625,
+      "floor_pct": 9.5947265625,
+      "n_terms": 8522,
+      "ratio": 1.936386768447837
+    },
+    "L5": {
+      "annotated": 716,
+      "annotated_pct": 17.48046875,
+      "floor_pct": 8.8134765625,
+      "n_terms": 8990,
+      "ratio": 1.9833795013850415
+    },
+    "L6": {
+      "annotated": 569,
+      "annotated_pct": 13.8916015625,
+      "floor_pct": 8.349609375,
+      "n_terms": 7979,
+      "ratio": 1.6637426900584795
+    },
+    "L7": {
+      "annotated": 517,
+      "annotated_pct": 12.6220703125,
+      "floor_pct": 7.1533203125,
+      "n_terms": 5068,
+      "ratio": 1.764505119453925
+    },
+    "L8": {
+      "annotated": 243,
+      "annotated_pct": 5.9326171875,
+      "floor_pct": 3.80859375,
+      "n_terms": 3094,
+      "ratio": 1.5576923076923077
+    },
+    "L9": {
+      "annotated": 143,
+      "annotated_pct": 3.4912109375,
+      "floor_pct": 2.0263671875,
+      "n_terms": 1782,
+      "ratio": 1.7228915662650603
+    },
+    "L10": {
+      "annotated": 254,
+      "annotated_pct": 6.201171875,
+      "floor_pct": 3.076171875,
+      "n_terms": 3573,
+      "ratio": 2.015873015873016
+    },
+    "L11": {
+      "annotated": 498,
+      "annotated_pct": 12.158203125,
+      "floor_pct": 5.2001953125,
+      "n_terms": 5820,
+      "ratio": 2.3380281690140845
+    },
+    "L12": {
+      "annotated": 736,
+      "annotated_pct": 17.96875,
+      "floor_pct": 7.8857421875,
+      "n_terms": 9555,
+      "ratio": 2.278637770897833
+    },
+    "L13": {
+      "annotated": 1075,
+      "annotated_pct": 26.2451171875,
+      "floor_pct": 10.64453125,
+      "n_terms": 16618,
+      "ratio": 2.4655963302752295
+    },
+    "L14": {
+      "annotated": 1334,
+      "annotated_pct": 32.568359375,
+      "floor_pct": 13.28125,
+      "n_terms": 24332,
+      "ratio": 2.452205882352941
+    },
+    "L15": {
+      "annotated": 1271,
+      "annotated_pct": 31.0302734375,
+      "floor_pct": 13.427734375,
+      "n_terms": 20435,
+      "ratio": 2.310909090909091
+    },
+    "L16": {
+      "annotated": 1250,
+      "annotated_pct": 30.517578125,
+      "floor_pct": 15.1123046875,
+      "n_terms": 21214,
+      "ratio": 2.0193861066235863
+    },
+    "L17": {
+      "annotated": 1360,
+      "annotated_pct": 33.203125,
+      "floor_pct": 15.7470703125,
+      "n_terms": 22372,
+      "ratio": 2.108527131782946
+    },
+    "L18": {
+      "annotated": 1537,
+      "annotated_pct": 37.5244140625,
+      "floor_pct": 17.2119140625,
+      "n_terms": 30720,
+      "ratio": 2.180141843971631
+    },
+    "L19": {
+      "annotated": 1670,
+      "annotated_pct": 40.771484375,
+      "floor_pct": 19.23828125,
+      "n_terms": 34441,
+      "ratio": 2.1192893401015227
+    },
+    "L20": {
+      "annotated": 1832,
+      "annotated_pct": 44.7265625,
+      "floor_pct": 21.533203125,
+      "n_terms": 50354,
+      "ratio": 2.077097505668934
+    },
+    "L21": {
+      "annotated": 1704,
+      "annotated_pct": 41.6015625,
+      "floor_pct": 19.7509765625,
+      "n_terms": 49603,
+      "ratio": 2.1063040791100125
+    },
+    "L22": {
+      "annotated": 1480,
+      "annotated_pct": 36.1328125,
+      "floor_pct": 17.822265625,
+      "n_terms": 41654,
+      "ratio": 2.0273972602739727
+    },
+    "L23": {
+      "annotated": 1826,
+      "annotated_pct": 44.580078125,
+      "floor_pct": 22.3388671875,
+      "n_terms": 54677,
+      "ratio": 1.9956284153005464
+    },
+    "L24": {
+      "annotated": 1210,
+      "annotated_pct": 29.541015625,
+      "floor_pct": 13.6474609375,
+      "n_terms": 56856,
+      "ratio": 2.1645796064400717
+    }
+  },
+  "persistence": {
+    "L0->L1": 0.016357421875,
+    "L1->L2": 0.64453125,
+    "L2->L3": 0.557861328125,
+    "L3->L4": 0.473876953125,
+    "L4->L5": 0.41796875,
+    "L5->L6": 0.36474609375,
+    "L6->L7": 0.31396484375,
+    "L7->L8": 0.181640625,
+    "L8->L9": 0.01123046875,
+    "L9->L10": 0.005126953125,
+    "L10->L11": 0.015869140625,
+    "L11->L12": 0.085205078125,
+    "L12->L13": 0.269775390625,
+    "L13->L14": 0.508544921875,
+    "L14->L15": 0.693359375,
+    "L15->L16": 0.767578125,
+    "L16->L17": 0.677978515625,
+    "L17->L18": 0.61328125,
+    "L18->L19": 0.627685546875,
+    "L19->L20": 0.676025390625,
+    "L20->L21": 0.724365234375,
+    "L21->L22": 0.7861328125,
+    "L22->L23": 0.868896484375,
+    "L23->L24": 0.939453125
+  },
+  "modules": {
+    "L0": {
+      "n_modules": 57,
+      "coverage": 0.14774114774114774,
+      "n_live": 4095,
+      "mean_pairwise_cosine": 0.026314513757824898
+    },
+    "L1": {
+      "n_modules": 16,
+      "coverage": 0.9704415954415955,
+      "n_live": 2808,
+      "mean_pairwise_cosine": 0.027953870594501495
+    },
+    "L2": {
+      "n_modules": 14,
+      "coverage": 0.9543262411347517,
+      "n_live": 3525,
+      "mean_pairwise_cosine": 0.029771534726023674
+    },
+    "L3": {
+      "n_modules": 13,
+      "coverage": 0.965671225230254,
+      "n_live": 3583,
+      "mean_pairwise_cosine": 0.03079753927886486
+    },
+    "L4": {
+      "n_modules": 16,
+      "coverage": 0.9153019447287615,
+      "n_live": 3908,
+      "mean_pairwise_cosine": 0.031043944880366325
+    },
+    "L5": {
+      "n_modules": 13,
+      "coverage": 0.8169050051072523,
+      "n_live": 3916,
+      "mean_pairwise_cosine": 0.03211862966418266
+    },
+    "L6": {
+      "n_modules": 13,
+      "coverage": 0.7567567567567568,
+      "n_live": 3959,
+      "mean_pairwise_cosine": 0.033143673092126846
+    },
+    "L7": {
+      "n_modules": 23,
+      "coverage": 0.6582626060908637,
+      "n_live": 4006,
+      "mean_pairwise_cosine": 0.03352884203195572
+    },
+    "L8": {
+      "n_modules": 36,
+      "coverage": 0.34330554193231977,
+      "n_live": 4078,
+      "mean_pairwise_cosine": 0.03596851974725723
+    },
+    "L9": {
+      "n_modules": 53,
+      "coverage": 0.33251953125,
+      "n_live": 4096,
+      "mean_pairwise_cosine": 0.04077469930052757
+    },
+    "L10": {
+      "n_modules": 27,
+      "coverage": 0.5346558902767573,
+      "n_live": 4083,
+      "mean_pairwise_cosine": 0.0456860288977623
+    },
+    "L11": {
+      "n_modules": 10,
+      "coverage": 0.868109740750063,
+      "n_live": 3973,
+      "mean_pairwise_cosine": 0.04835767298936844
+    },
+    "L12": {
+      "n_modules": 12,
+      "coverage": 0.9747992245915259,
+      "n_live": 3611,
+      "mean_pairwise_cosine": 0.04795181751251221
+    },
+    "L13": {
+      "n_modules": 4,
+      "coverage": 0.9955738223205818,
+      "n_live": 3163,
+      "mean_pairwise_cosine": 0.04579104483127594
+    },
+    "L14": {
+      "n_modules": 7,
+      "coverage": 0.9993472584856397,
+      "n_live": 3064,
+      "mean_pairwise_cosine": 0.0489947609603405
+    },
+    "L15": {
+      "n_modules": 8,
+      "coverage": 0.9957492029755579,
+      "n_live": 2823,
+      "mean_pairwise_cosine": 0.04954542592167854
+    },
+    "L16": {
+      "n_modules": 13,
+      "coverage": 0.9985321100917431,
+      "n_live": 2725,
+      "mean_pairwise_cosine": 0.04739963635802269
+    },
+    "L17": {
+      "n_modules": 12,
+      "coverage": 0.9996367598982928,
+      "n_live": 2753,
+      "mean_pairwise_cosine": 0.04384927451610565
+    },
+    "L18": {
+      "n_modules": 14,
+      "coverage": 0.999603489294211,
+      "n_live": 2522,
+      "mean_pairwise_cosine": 0.03598009794950485
+    },
+    "L19": {
+      "n_modules": 10,
+      "coverage": 1.0,
+      "n_live": 2548,
+      "mean_pairwise_cosine": 0.03215007111430168
+    },
+    "L20": {
+      "n_modules": 7,
+      "coverage": 0.9995719178082192,
+      "n_live": 2336,
+      "mean_pairwise_cosine": 0.03170072287321091
+    },
+    "L21": {
+      "n_modules": 7,
+      "coverage": 1.0,
+      "n_live": 2131,
+      "mean_pairwise_cosine": 0.030453214421868324
+    },
+    "L22": {
+      "n_modules": 10,
+      "coverage": 0.9983914209115281,
+      "n_live": 1865,
+      "mean_pairwise_cosine": 0.027682559564709663
+    },
+    "L23": {
+      "n_modules": 6,
+      "coverage": 1.0,
+      "n_live": 2283,
+      "mean_pairwise_cosine": 0.026127198711037636
+    },
+    "L24": {
+      "n_modules": 6,
+      "coverage": 1.0,
+      "n_live": 1310,
+      "mean_pairwise_cosine": 0.0258929580450058
+    }
+  },
+  "totals": {
+    "n_features": 102400,
+    "n_layers": 25,
+    "ve_range": [
+      0.9282219409942627,
+      0.9990879893302917
+    ],
+    "dead_range": [
+      0.0,
+      67.333984375
+    ],
+    "cosine_range": [
+      0.0258929580450058,
+      0.04954542592167854
+    ]
+  }
+}

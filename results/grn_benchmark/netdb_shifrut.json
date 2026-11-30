@@ -1,0 +1,209 @@
+{
+ "_meta": {
+  "dataset": "shifrut",
+  "n_pert": 20,
+  "n_genes": 33694,
+  "cell_split_half": 0.48541109916366815,
+  "ceiling": 0.8084376234608301
+ },
+ "SIGNOR": {
+  "n_pert": 4,
+  "membership": [
+   0.5000388668455785,
+   0.4998905522942365,
+   0.5001868247616305
+  ],
+  "permuted": 0.5000491349027206,
+  "degree_matched": 0.500092121498501,
+  "excess_vs_permuted": -1.0268057142104325e-05,
+  "excess_vs_degree": -5.3254652922496426e-05,
+  "direction": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "n_dir": 2,
+  "direction_signshuffled": 0.5525,
+  "direction_excess": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "frac_activating_edges": 0.625,
+  "frac_targets_down": 0.5
+ },
+ "OmniPath signed causal": {
+  "n_pert": 12,
+  "membership": [
+   0.5001928213870711,
+   0.49999030278087414,
+   0.5004035059289516
+  ],
+  "permuted": 0.5002366489607141,
+  "degree_matched": 0.5002155339916756,
+  "excess_vs_permuted": -4.382757364296275e-05,
+  "excess_vs_degree": -2.271260460451341e-05,
+  "direction": [
+   0.5573902288188003,
+   0.412987012987013,
+   0.7198202690166975
+  ],
+  "n_dir": 7,
+  "direction_signshuffled": 0.481006880024737,
+  "direction_excess": [
+   0.0763833487940631,
+   -0.00897272147495358,
+   0.19496132884972064
+  ],
+  "frac_activating_edges": 0.532274273345702,
+  "frac_targets_down": 0.3845160791589363
+ },
+ "OmniPath transcriptional": {
+  "n_pert": 3,
+  "membership": [
+   0.5013855247195035,
+   0.49984454968296205,
+   0.5044175052569498
+  ],
+  "permuted": 0.5014678483710037,
+  "degree_matched": 0.5011185876648157,
+  "excess_vs_permuted": -8.232365150018239e-05,
+  "excess_vs_degree": 0.00026693705468783246,
+  "direction": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "n_dir": 2,
+  "direction_signshuffled": 0.4022321428571428,
+  "direction_excess": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "frac_activating_edges": 0.890625,
+  "frac_targets_down": 0.40848214285714285
+ },
+ "DoRothEA level A": {
+  "n_pert": 1,
+  "membership": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "permuted": NaN,
+  "degree_matched": 0.5001163186221078,
+  "excess_vs_permuted": NaN,
+  "excess_vs_degree": NaN,
+  "direction": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "n_dir": 1,
+  "direction_signshuffled": 0.33333333333333326,
+  "direction_excess": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "frac_activating_edges": 0.6666666666666666,
+  "frac_targets_down": 0.0
+ },
+ "UNION 1-step": {
+  "n_pert": 12,
+  "membership": [
+   0.500551067929876,
+   0.500073457571428,
+   0.5013270280573752
+  ],
+  "permuted": 0.5006366604147748,
+  "degree_matched": 0.5004796116530414,
+  "excess_vs_permuted": -8.5592484898811e-05,
+  "excess_vs_degree": 7.145627683458056e-05,
+  "direction": [
+   0.5551560489060489,
+   0.43992519305019306,
+   0.6964644666988414
+  ],
+  "n_dir": 8,
+  "direction_signshuffled": 0.5044493243243243,
+  "direction_excess": [
+   0.050706724581724615,
+   -0.016947683397683305,
+   0.15580357142857143
+  ],
+  "frac_activating_edges": 0.5747144465894466,
+  "frac_targets_down": 0.397373712998713
+ },
+ "UNION 2-step signed": {
+  "n_pert": 13,
+  "membership": [
+   0.5083663894088196,
+   0.5045100011800642,
+   0.5125086494430255
+  ],
+  "permuted": 0.508676118730419,
+  "degree_matched": 0.5072870170341409,
+  "excess_vs_permuted": -0.0003097293215993391,
+  "excess_vs_degree": 0.0010793723746786998,
+  "direction": [
+   0.5624904624292703,
+   0.4765453836925483,
+   0.659059185317796
+  ],
+  "n_dir": 12,
+  "direction_signshuffled": 0.550538929568262,
+  "direction_excess": [
+   0.011951532861008177,
+   -0.014002023094077224,
+   0.04105223137933015
+  ],
+  "frac_activating_edges": 0.6031611119040242,
+  "frac_targets_down": 0.3635981856571983
+ },
+ "UNION 3-step signed": {
+  "n_pert": 14,
+  "membership": [
+   0.5428288467212862,
+   0.529075077278907,
+   0.5567038455553549
+  ],
+  "permuted": 0.5420327699674367,
+  "degree_matched": 0.5335250867533899,
+  "excess_vs_permuted": 0.0007960767538495173,
+  "excess_vs_degree": 0.00930375996789623,
+  "direction": [
+   0.5319514794973211,
+   0.4614010412352168,
+   0.5994820996591299
+  ],
+  "n_dir": 14,
+  "direction_signshuffled": 0.5184978651691358,
+  "direction_excess": [
+   0.013453614328185386,
+   -0.01604672060055246,
+   0.049482006881130663
+  ],
+  "frac_activating_edges": 0.5254198854200238,
+  "frac_targets_down": 0.3495969546574286
+ },
+ "_baselines": {
+  "gene responsiveness prior": {
+   "auroc": [
+    0.7551193908602425,
+    0.7255659242443877,
+    0.7779446299870579
+   ],
+   "n": 20
+  },
+  "database in-degree": {
+   "auroc": [
+    0.6187756331806701,
+    0.6033904566721353,
+    0.6319308261327435
+   ],
+   "n": 20
+  }
+ }
+}

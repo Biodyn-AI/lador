@@ -1,0 +1,1926 @@
+{
+ "ChEA3 ENCODE": [
+  {
+   "tf": "NRF1",
+   "n_datasets": 5,
+   "mean_excess": 0.11038665819687557,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.11026743440617355
+  },
+  {
+   "tf": "SP2",
+   "n_datasets": 4,
+   "mean_excess": 0.05664149891774896,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.05624507034632034
+  },
+  {
+   "tf": "GABPA",
+   "n_datasets": 8,
+   "mean_excess": 0.05114195126733172,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 7,
+   "mean_excess_no_coexpr": 0.051346456131859876
+  },
+  {
+   "tf": "NR2C2",
+   "n_datasets": 4,
+   "mean_excess": 0.044381527777777735,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.04259611111111111
+  },
+  {
+   "tf": "NFYB",
+   "n_datasets": 4,
+   "mean_excess": 0.03773491718426504,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.037502104037267114
+  },
+  {
+   "tf": "YY1",
+   "n_datasets": 9,
+   "mean_excess": 0.022271197900328315,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 8,
+   "mean_excess_no_coexpr": 0.019464734103456928
+  },
+  {
+   "tf": "SRF",
+   "n_datasets": 5,
+   "mean_excess": 0.019225633163937505,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.018533209674383544
+  },
+  {
+   "tf": "SPI1",
+   "n_datasets": 3,
+   "mean_excess": 0.01849601190476195,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "EGR1",
+   "n_datasets": 5,
+   "mean_excess": 0.014236682539682567,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.00947425925925923
+  },
+  {
+   "tf": "E2F4",
+   "n_datasets": 4,
+   "mean_excess": 0.01302375,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.007406666666666691
+  },
+  {
+   "tf": "THAP1",
+   "n_datasets": 5,
+   "mean_excess": 0.012808375870506294,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.013141470167513613
+  },
+  {
+   "tf": "CREB1",
+   "n_datasets": 4,
+   "mean_excess": 0.011809166666666648,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.00653462962962964
+  },
+  {
+   "tf": "ARID3A",
+   "n_datasets": 5,
+   "mean_excess": 0.011526553359683778,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.01144058516845473
+  },
+  {
+   "tf": "MYBL2",
+   "n_datasets": 5,
+   "mean_excess": 0.009305090344438115,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.007648107848673069
+  },
+  {
+   "tf": "MYC",
+   "n_datasets": 6,
+   "mean_excess": 0.006558875439174355,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": -0.001546601653177761
+  },
+  {
+   "tf": "MYB",
+   "n_datasets": 3,
+   "mean_excess": 0.005574271911663246,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.004693447204969041
+  },
+  {
+   "tf": "HSF1",
+   "n_datasets": 4,
+   "mean_excess": 0.004592269198193208,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.003644747788443453
+  },
+  {
+   "tf": "ELF1",
+   "n_datasets": 4,
+   "mean_excess": 0.0037715277777777695,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0029525925925926177
+  },
+  {
+   "tf": "JUN",
+   "n_datasets": 3,
+   "mean_excess": 0.00305880952380951,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "NANOG",
+   "n_datasets": 5,
+   "mean_excess": 0.002600376999811793,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0019069898362506833
+  },
+  {
+   "tf": "MAX",
+   "n_datasets": 5,
+   "mean_excess": 0.002253315264445632,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0019780685111989603
+  },
+  {
+   "tf": "CTCF",
+   "n_datasets": 5,
+   "mean_excess": 0.002001956709956676,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.003303459815546772
+  },
+  {
+   "tf": "E2F6",
+   "n_datasets": 5,
+   "mean_excess": 0.0008814216073781189,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0007710446075663069
+  },
+  {
+   "tf": "SETDB1",
+   "n_datasets": 5,
+   "mean_excess": 0.0001993651421042797,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.00017360869565213877
+  },
+  {
+   "tf": "STAT5A",
+   "n_datasets": 6,
+   "mean_excess": 5.420050661899175e-05,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": -0.0005179743475124029
+  },
+  {
+   "tf": "ELK1",
+   "n_datasets": 4,
+   "mean_excess": -0.002076666666666671,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0033120370370370487
+  },
+  {
+   "tf": "TBP",
+   "n_datasets": 5,
+   "mean_excess": -0.004143354790137421,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.003919101637492928
+  },
+  {
+   "tf": "GATA1",
+   "n_datasets": 4,
+   "mean_excess": -0.004891861471861422,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.005387067099567058
+  },
+  {
+   "tf": "USF2",
+   "n_datasets": 5,
+   "mean_excess": -0.005211362883493354,
+   "frac_positive": 0.2,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.00216715113871635
+  },
+  {
+   "tf": "CEBPZ",
+   "n_datasets": 5,
+   "mean_excess": -0.005440858460380227,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0054095386787126444
+  },
+  {
+   "tf": "ETS1",
+   "n_datasets": 4,
+   "mean_excess": -0.006414583333333307,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.006306851851851832
+  },
+  {
+   "tf": "IRF1",
+   "n_datasets": 6,
+   "mean_excess": -0.010900790343915334,
+   "frac_positive": 0.16666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.010196597222222256
+  },
+  {
+   "tf": "GTF2B",
+   "n_datasets": 4,
+   "mean_excess": -0.013340917560700119,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.014395381140598518
+  },
+  {
+   "tf": "ZNF143",
+   "n_datasets": 4,
+   "mean_excess": -0.014202822793148884,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.014420743224167157
+  },
+  {
+   "tf": "SP1",
+   "n_datasets": 4,
+   "mean_excess": -0.015144328533785015,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.015451084603801984
+  }
+ ],
+ "ChEA3 Literature": [
+  {
+   "tf": "THAP11",
+   "n_datasets": 5,
+   "mean_excess": 0.044717349170437445,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.04423907579185521
+  },
+  {
+   "tf": "MYC",
+   "n_datasets": 6,
+   "mean_excess": 0.03139600600175966,
+   "frac_positive": 0.8333333333333334,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.02511437201483156
+  },
+  {
+   "tf": "YY1",
+   "n_datasets": 9,
+   "mean_excess": 0.01801951001340707,
+   "frac_positive": 0.8888888888888888,
+   "n_datasets_stripped": 8,
+   "mean_excess_no_coexpr": 0.017567910892722437
+  },
+  {
+   "tf": "CREB1",
+   "n_datasets": 4,
+   "mean_excess": 0.01326906249999997,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.012846249999999948
+  },
+  {
+   "tf": "SETDB1",
+   "n_datasets": 5,
+   "mean_excess": 0.012087810520361975,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.011822607277526365
+  },
+  {
+   "tf": "E2F4",
+   "n_datasets": 4,
+   "mean_excess": 0.012032187500000041,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.005889166666666705
+  },
+  {
+   "tf": "SPI1",
+   "n_datasets": 3,
+   "mean_excess": 0.008894920634920681,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "MYBL2",
+   "n_datasets": 5,
+   "mean_excess": 0.007774892533936617,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.005446050716440465
+  },
+  {
+   "tf": "STAT5A",
+   "n_datasets": 6,
+   "mean_excess": 0.007027351527149284,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.006432083176219183
+  },
+  {
+   "tf": "MYB",
+   "n_datasets": 3,
+   "mean_excess": 0.006104673202614412,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.004917614379084963
+  },
+  {
+   "tf": "EGR1",
+   "n_datasets": 5,
+   "mean_excess": 0.005763785714285719,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.007283333333333308
+  },
+  {
+   "tf": "TBP",
+   "n_datasets": 5,
+   "mean_excess": 0.005437280920060272,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.00527703921568623
+  },
+  {
+   "tf": "IRF1",
+   "n_datasets": 6,
+   "mean_excess": 0.0047181547619047455,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.003642812499999981
+  },
+  {
+   "tf": "HSF1",
+   "n_datasets": 4,
+   "mean_excess": 0.004350279270361995,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.003700612273755663
+  },
+  {
+   "tf": "JUN",
+   "n_datasets": 3,
+   "mean_excess": 0.003559523809523827,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "ELF1",
+   "n_datasets": 4,
+   "mean_excess": 0.0033793750000000178,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0011316666666666604
+  },
+  {
+   "tf": "FOXO1",
+   "n_datasets": 4,
+   "mean_excess": 0.003371182598039202,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0034236243872549504
+  },
+  {
+   "tf": "E4F1",
+   "n_datasets": 5,
+   "mean_excess": 0.002662950949610543,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.002751391344999532
+  },
+  {
+   "tf": "SRF",
+   "n_datasets": 5,
+   "mean_excess": 0.002521300339366539,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0022532526395173556
+  },
+  {
+   "tf": "GABPA",
+   "n_datasets": 8,
+   "mean_excess": 0.0018784419777526304,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 7,
+   "mean_excess_no_coexpr": 0.0006673782589958845
+  },
+  {
+   "tf": "POU3F1",
+   "n_datasets": 4,
+   "mean_excess": 0.00018597120098037823,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.000491531862745101
+  },
+  {
+   "tf": "GATA1",
+   "n_datasets": 4,
+   "mean_excess": 0.00018024439102565237,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0007657371794871637
+  },
+  {
+   "tf": "ELK1",
+   "n_datasets": 4,
+   "mean_excess": -0.00028000000000001635,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.002308333333333338
+  },
+  {
+   "tf": "CTCF",
+   "n_datasets": 5,
+   "mean_excess": -0.0010821046380090516,
+   "frac_positive": 0.2,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0006784643665158519
+  },
+  {
+   "tf": "CLOCK",
+   "n_datasets": 4,
+   "mean_excess": -0.0036569669117647308,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.003847803308823547
+  },
+  {
+   "tf": "NANOG",
+   "n_datasets": 5,
+   "mean_excess": -0.004894292232277509,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.005477114064856681
+  },
+  {
+   "tf": "ETS1",
+   "n_datasets": 4,
+   "mean_excess": -0.0072443749999999835,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0075233333333333445
+  }
+ ],
+ "ChEA3 ReMap": [
+  {
+   "tf": "THAP11",
+   "n_datasets": 5,
+   "mean_excess": 0.030008146476833964,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.029733424629987126
+  },
+  {
+   "tf": "ZBTB11",
+   "n_datasets": 3,
+   "mean_excess": 0.029971780753968225,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.029596780753968228
+  },
+  {
+   "tf": "NR2C2",
+   "n_datasets": 4,
+   "mean_excess": 0.028460833333333324,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.028357592592592573
+  },
+  {
+   "tf": "ATF4",
+   "n_datasets": 4,
+   "mean_excess": 0.025645515001608693,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.01612749668194982
+  },
+  {
+   "tf": "SP2",
+   "n_datasets": 4,
+   "mean_excess": 0.015265466135778644,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.015016394988738677
+  },
+  {
+   "tf": "GABPA",
+   "n_datasets": 8,
+   "mean_excess": 0.014160658750268125,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 7,
+   "mean_excess_no_coexpr": 0.014717528976680747
+  },
+  {
+   "tf": "HSF1",
+   "n_datasets": 4,
+   "mean_excess": 0.01316302948037329,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.012792275478603635
+  },
+  {
+   "tf": "SP1",
+   "n_datasets": 4,
+   "mean_excess": 0.012129943693693662,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.012054539897039918
+  },
+  {
+   "tf": "SETDB1",
+   "n_datasets": 5,
+   "mean_excess": 0.011256065395752912,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.010925657496782515
+  },
+  {
+   "tf": "KMT2A",
+   "n_datasets": 3,
+   "mean_excess": 0.010071111111111105,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "NRF1",
+   "n_datasets": 5,
+   "mean_excess": 0.009961291907979408,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.009697774453024466
+  },
+  {
+   "tf": "MYC",
+   "n_datasets": 6,
+   "mean_excess": 0.009687055090805132,
+   "frac_positive": 0.8333333333333334,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.007436021959459489
+  },
+  {
+   "tf": "NFYB",
+   "n_datasets": 4,
+   "mean_excess": 0.009440682010135162,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.008763228462837822
+  },
+  {
+   "tf": "MYBL2",
+   "n_datasets": 5,
+   "mean_excess": 0.008265512226512228,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.00520424340411837
+  },
+  {
+   "tf": "MBD3",
+   "n_datasets": 4,
+   "mean_excess": 0.00771840090090091,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.007926095559845567
+  },
+  {
+   "tf": "SRF",
+   "n_datasets": 5,
+   "mean_excess": 0.007707345238095209,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0074312652027027195
+  },
+  {
+   "tf": "TERF1",
+   "n_datasets": 4,
+   "mean_excess": 0.007369195020913724,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.007337120032979344
+  },
+  {
+   "tf": "ZNF143",
+   "n_datasets": 4,
+   "mean_excess": 0.0065962435649935675,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.006433085585585502
+  },
+  {
+   "tf": "IRF1",
+   "n_datasets": 6,
+   "mean_excess": 0.006472142857142843,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.006426111111111132
+  },
+  {
+   "tf": "YY1",
+   "n_datasets": 9,
+   "mean_excess": 0.006344373763644575,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 8,
+   "mean_excess_no_coexpr": 0.003015288150874096
+  },
+  {
+   "tf": "MAX",
+   "n_datasets": 5,
+   "mean_excess": 0.0060600142374516944,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.005669219433719441
+  },
+  {
+   "tf": "ELF1",
+   "n_datasets": 4,
+   "mean_excess": 0.0060391666666667065,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0036409259259259454
+  },
+  {
+   "tf": "CTCF",
+   "n_datasets": 5,
+   "mean_excess": 0.005487676131488617,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.005337776544401507
+  },
+  {
+   "tf": "STAT5B",
+   "n_datasets": 4,
+   "mean_excess": 0.005241174388674358,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.004342762226512198
+  },
+  {
+   "tf": "ARID3A",
+   "n_datasets": 5,
+   "mean_excess": 0.0040271692406692264,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.003574039575289567
+  },
+  {
+   "tf": "USF2",
+   "n_datasets": 5,
+   "mean_excess": 0.00400011502574007,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.004735787242599798
+  },
+  {
+   "tf": "EGR1",
+   "n_datasets": 5,
+   "mean_excess": 0.0039522063492063554,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.006255000000000029
+  },
+  {
+   "tf": "CREB1",
+   "n_datasets": 4,
+   "mean_excess": 0.003919166666666626,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.004166296296296261
+  },
+  {
+   "tf": "JUN",
+   "n_datasets": 3,
+   "mean_excess": 0.0037627513227512974,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "BRF2",
+   "n_datasets": 5,
+   "mean_excess": 0.003673014639639627,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0034288500643501084
+  },
+  {
+   "tf": "THAP1",
+   "n_datasets": 5,
+   "mean_excess": 0.0036193621299870694,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0036107584459459273
+  },
+  {
+   "tf": "TFDP1",
+   "n_datasets": 5,
+   "mean_excess": 0.0032663065476190023,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.002709391409266404
+  },
+  {
+   "tf": "SPI1",
+   "n_datasets": 3,
+   "mean_excess": 0.0027882539682539953,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "MYB",
+   "n_datasets": 3,
+   "mean_excess": 0.002608603603603654,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.002724054054054126
+  },
+  {
+   "tf": "HHEX",
+   "n_datasets": 4,
+   "mean_excess": 0.002598859395109454,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0017199549549550136
+  },
+  {
+   "tf": "ZNF24",
+   "n_datasets": 4,
+   "mean_excess": 0.0023431804013835378,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0020519023487773763
+  },
+  {
+   "tf": "E2F4",
+   "n_datasets": 4,
+   "mean_excess": 0.0019758333333333433,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.00044074074074074154
+  },
+  {
+   "tf": "ETS1",
+   "n_datasets": 4,
+   "mean_excess": 0.0014948611111111204,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0017657407407407621
+  },
+  {
+   "tf": "NANOG",
+   "n_datasets": 5,
+   "mean_excess": 0.0008827146879022196,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0004965353120978012
+  },
+  {
+   "tf": "FOXO1",
+   "n_datasets": 4,
+   "mean_excess": 0.00044046814671820644,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00041469916344916147
+  },
+  {
+   "tf": "GATA1",
+   "n_datasets": 4,
+   "mean_excess": 0.00035369369369370185,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.00032542843066282745
+  },
+  {
+   "tf": "HINFP",
+   "n_datasets": 4,
+   "mean_excess": -0.0010089726110038555,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.000745544864060449
+  },
+  {
+   "tf": "TFAP4",
+   "n_datasets": 3,
+   "mean_excess": -0.0013305941655940752,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0013237837837837274
+  },
+  {
+   "tf": "TBP",
+   "n_datasets": 5,
+   "mean_excess": -0.0014319593790218742,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0012168050193049785
+  },
+  {
+   "tf": "GTF2B",
+   "n_datasets": 4,
+   "mean_excess": -0.0015073411357786337,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0005588278233590593
+  },
+  {
+   "tf": "CEBPZ",
+   "n_datasets": 5,
+   "mean_excess": -0.0028629535070784917,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0040899470720720645
+  },
+  {
+   "tf": "ZNF207",
+   "n_datasets": 5,
+   "mean_excess": -0.002901636261261287,
+   "frac_positive": 0.2,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.002571939832689818
+  },
+  {
+   "tf": "CLOCK",
+   "n_datasets": 4,
+   "mean_excess": -0.003323061454311438,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.00351403474903475
+  },
+  {
+   "tf": "E2F6",
+   "n_datasets": 5,
+   "mean_excess": -0.0033895812419562077,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0030239769144143726
+  },
+  {
+   "tf": "ELK1",
+   "n_datasets": 4,
+   "mean_excess": -0.0039015277777777885,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.004667777777777771
+  },
+  {
+   "tf": "SNAPC4",
+   "n_datasets": 5,
+   "mean_excess": -0.005931510859073319,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.006193697313384805
+  },
+  {
+   "tf": "ETV4",
+   "n_datasets": 3,
+   "mean_excess": -0.006209579579579534,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.00672664521664527
+  },
+  {
+   "tf": "STAT5A",
+   "n_datasets": 6,
+   "mean_excess": -0.007026165831009568,
+   "frac_positive": 0.16666666666666666,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": -0.007310416130416109
+  },
+  {
+   "tf": "HMBOX1",
+   "n_datasets": 3,
+   "mean_excess": -0.011582355212355214,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.011687123552123554
+  },
+  {
+   "tf": "TERF2",
+   "n_datasets": 5,
+   "mean_excess": -0.011701786518661505,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.010782756917631874
+  }
+ ],
+ "CollecTRI": [
+  {
+   "tf": "MYC",
+   "n_datasets": 5,
+   "mean_excess": 0.03420436510590853,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.027058361204013438
+  },
+  {
+   "tf": "SRF",
+   "n_datasets": 4,
+   "mean_excess": 0.010667050124154115,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.00992996935763013
+  },
+  {
+   "tf": "NRF1",
+   "n_datasets": 4,
+   "mean_excess": 0.009770772432932465,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.00913017995833949
+  },
+  {
+   "tf": "CREB1",
+   "n_datasets": 4,
+   "mean_excess": 0.0076606944444444075,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.006846296296296295
+  },
+  {
+   "tf": "IRF1",
+   "n_datasets": 7,
+   "mean_excess": 0.0030216228070175733,
+   "frac_positive": 0.7142857142857143,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0015185185185184562
+  },
+  {
+   "tf": "MYBL2",
+   "n_datasets": 4,
+   "mean_excess": 0.002896655746655749,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.001636265655899874
+  },
+  {
+   "tf": "TBP",
+   "n_datasets": 4,
+   "mean_excess": 0.00288371794871789,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0022608929765886134
+  },
+  {
+   "tf": "STAT5A",
+   "n_datasets": 6,
+   "mean_excess": 0.0027312422219059975,
+   "frac_positive": 0.8333333333333334,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.0025889824182909285
+  },
+  {
+   "tf": "SPI1",
+   "n_datasets": 4,
+   "mean_excess": 0.0023515460526315757,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.002685555555555552
+  },
+  {
+   "tf": "CLOCK",
+   "n_datasets": 3,
+   "mean_excess": 0.002150356820234863,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0020846047008546836
+  },
+  {
+   "tf": "SIN3A",
+   "n_datasets": 4,
+   "mean_excess": 0.0019452732974910292,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.002226813620071666
+  },
+  {
+   "tf": "DNMT1",
+   "n_datasets": 5,
+   "mean_excess": 0.0018839165400202696,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.00085332367376779
+  },
+  {
+   "tf": "HSF1",
+   "n_datasets": 3,
+   "mean_excess": 0.0013531655225019386,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0019280494591221026
+  },
+  {
+   "tf": "TFAM",
+   "n_datasets": 7,
+   "mean_excess": 0.0013513329263329457,
+   "frac_positive": 0.8571428571428571,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.0011983974358974376
+  },
+  {
+   "tf": "TBPL1",
+   "n_datasets": 3,
+   "mean_excess": 0.0013360215053763724,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0011601143188057633
+  },
+  {
+   "tf": "STAT5B",
+   "n_datasets": 3,
+   "mean_excess": 0.0012704347826087241,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0009979471343873336
+  },
+  {
+   "tf": "ETS1",
+   "n_datasets": 3,
+   "mean_excess": 0.0011759259259258952,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0015868518518518115
+  },
+  {
+   "tf": "SP2",
+   "n_datasets": 3,
+   "mean_excess": 0.0010332493814067905,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.00107233427141958
+  },
+  {
+   "tf": "NANOG",
+   "n_datasets": 4,
+   "mean_excess": 0.0009857042061675592,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0009216468821509755
+  },
+  {
+   "tf": "HDAC3",
+   "n_datasets": 4,
+   "mean_excess": 0.0008128472222222183,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.00021759259259255628
+  },
+  {
+   "tf": "FOXL2",
+   "n_datasets": 5,
+   "mean_excess": 0.0007482643522172983,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0005838100817940154
+  },
+  {
+   "tf": "ZNF143",
+   "n_datasets": 4,
+   "mean_excess": 0.0005837492675602601,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0002780995280995402
+  },
+  {
+   "tf": "MAX",
+   "n_datasets": 4,
+   "mean_excess": 0.00055633581235702,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.000511165617849002
+  },
+  {
+   "tf": "SFPQ",
+   "n_datasets": 5,
+   "mean_excess": 0.0005475774968517144,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 5.936379928313251e-05
+  },
+  {
+   "tf": "EWSR1",
+   "n_datasets": 5,
+   "mean_excess": 0.0005078592017738526,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.0006772821160321111
+  },
+  {
+   "tf": "YBX1",
+   "n_datasets": 4,
+   "mean_excess": 0.0005068106407323109,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 1.136353234866272e-05
+  },
+  {
+   "tf": "FOXO1",
+   "n_datasets": 4,
+   "mean_excess": 0.0004893750000000557,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00026358016304348086
+  },
+  {
+   "tf": "ATF4",
+   "n_datasets": 3,
+   "mean_excess": 0.00047494660564449215,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0012578139952153233
+  },
+  {
+   "tf": "KAT5",
+   "n_datasets": 3,
+   "mean_excess": 0.00046944317315034123,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0004086682615630499
+  },
+  {
+   "tf": "NPM1",
+   "n_datasets": 4,
+   "mean_excess": 0.0004627781668222475,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0004346761715295494
+  },
+  {
+   "tf": "CTCF",
+   "n_datasets": 4,
+   "mean_excess": 0.00044881810897433316,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00042668891344160853
+  },
+  {
+   "tf": "ETV4",
+   "n_datasets": 3,
+   "mean_excess": 0.0004302439024390277,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "USF2",
+   "n_datasets": 4,
+   "mean_excess": 0.0003020337528604061,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00029924251092157406
+  },
+  {
+   "tf": "HHEX",
+   "n_datasets": 3,
+   "mean_excess": 0.00027243300210777477,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0002716169368198462
+  },
+  {
+   "tf": "YBX3",
+   "n_datasets": 4,
+   "mean_excess": 0.00027181411405194367,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00031166442652329207
+  },
+  {
+   "tf": "TFDP1",
+   "n_datasets": 4,
+   "mean_excess": 0.00018548423423422888,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0003451520270270486
+  },
+  {
+   "tf": "KAT7",
+   "n_datasets": 3,
+   "mean_excess": 0.0001836956521738542,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0006141007905138274
+  },
+  {
+   "tf": "VHL",
+   "n_datasets": 5,
+   "mean_excess": 0.00017782042085127126,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.000512973137973142
+  },
+  {
+   "tf": "GATA1",
+   "n_datasets": 3,
+   "mean_excess": 0.0001740635451505749,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0004153175990675717
+  },
+  {
+   "tf": "BRCA1",
+   "n_datasets": 4,
+   "mean_excess": 0.00016267448512587157,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.00091924537133344
+  },
+  {
+   "tf": "NFYB",
+   "n_datasets": 4,
+   "mean_excess": 0.00015998810873811553,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0006806167026755331
+  },
+  {
+   "tf": "HMGA1",
+   "n_datasets": 4,
+   "mean_excess": 0.00014261100386096792,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00018217704311451755
+  },
+  {
+   "tf": "SP1",
+   "n_datasets": 3,
+   "mean_excess": 0.00010604166666668598,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 1.9444444444460807e-05
+  },
+  {
+   "tf": "GABPA",
+   "n_datasets": 7,
+   "mean_excess": 0.00010272805272808019,
+   "frac_positive": 0.5714285714285714,
+   "n_datasets_stripped": 7,
+   "mean_excess_no_coexpr": 0.0004852020428764901
+  },
+  {
+   "tf": "YY1",
+   "n_datasets": 8,
+   "mean_excess": -2.0180670024440295e-05,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 7,
+   "mean_excess_no_coexpr": 0.00043990590327548055
+  },
+  {
+   "tf": "MZF1",
+   "n_datasets": 4,
+   "mean_excess": -0.00015637351778653719,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.00018183933002481611
+  },
+  {
+   "tf": "CXXC1",
+   "n_datasets": 3,
+   "mean_excess": -0.00019064577397903681,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.00024726970560301487
+  },
+  {
+   "tf": "GTF3A",
+   "n_datasets": 4,
+   "mean_excess": -0.00024246708011949059,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -1.5106227106198577e-05
+  },
+  {
+   "tf": "ZBTB17",
+   "n_datasets": 4,
+   "mean_excess": -0.0003235746606334994,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0003837747217253079
+  },
+  {
+   "tf": "ELF1",
+   "n_datasets": 3,
+   "mean_excess": -0.00046296296296297984,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "E2F4",
+   "n_datasets": 3,
+   "mean_excess": -0.0006018518518518349,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0024966666666665915
+  },
+  {
+   "tf": "ENO1",
+   "n_datasets": 4,
+   "mean_excess": -0.0006460959383753212,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0005728276353276218
+  },
+  {
+   "tf": "NR2C2",
+   "n_datasets": 3,
+   "mean_excess": -0.000694444444444479,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "TAF1",
+   "n_datasets": 4,
+   "mean_excess": -0.0007614285714285796,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0008122420634920496
+  },
+  {
+   "tf": "KMT2A",
+   "n_datasets": 3,
+   "mean_excess": -0.0007855639097743746,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "TFAP4",
+   "n_datasets": 3,
+   "mean_excess": -0.0007998309178744075,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0008472907900888282
+  },
+  {
+   "tf": "ATF5",
+   "n_datasets": 3,
+   "mean_excess": -0.0009382301099053469,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0008330722026374712
+  },
+  {
+   "tf": "SRSF2",
+   "n_datasets": 4,
+   "mean_excess": -0.0009659224055476173,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0007059982403217369
+  },
+  {
+   "tf": "CREBBP",
+   "n_datasets": 3,
+   "mean_excess": -0.0010233333333333945,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "E2F6",
+   "n_datasets": 4,
+   "mean_excess": -0.0011338898113523455,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0007062554557124678
+  },
+  {
+   "tf": "ELK1",
+   "n_datasets": 3,
+   "mean_excess": -0.0013518518518517892,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "SSRP1",
+   "n_datasets": 3,
+   "mean_excess": -0.0017476566416040156,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 1,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "EGR1",
+   "n_datasets": 4,
+   "mean_excess": -0.0027401315789474107,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0001762962962963225
+  }
+ ],
+ "SIGNOR": [
+  {
+   "tf": "ATR",
+   "n_datasets": 4,
+   "mean_excess": 0.0034087948450017558,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0038746027306027385
+  },
+  {
+   "tf": "SP1",
+   "n_datasets": 3,
+   "mean_excess": 0.0024823878383389286,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0022993831605223245
+  },
+  {
+   "tf": "PRKCA",
+   "n_datasets": 3,
+   "mean_excess": 0.002340097038937746,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.001679768959758891
+  },
+  {
+   "tf": "PLK1",
+   "n_datasets": 4,
+   "mean_excess": 0.001309675510141689,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.00042353815136478843
+  },
+  {
+   "tf": "PTK2",
+   "n_datasets": 4,
+   "mean_excess": 0.0012714422274749948,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0006499606166099792
+  },
+  {
+   "tf": "PPP2CA",
+   "n_datasets": 5,
+   "mean_excess": 0.0011382893450635368,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0005981527746447002
+  },
+  {
+   "tf": "PTEN",
+   "n_datasets": 3,
+   "mean_excess": 0.0010644358178053537,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0007585113960114215
+  },
+  {
+   "tf": "PTPN1",
+   "n_datasets": 4,
+   "mean_excess": 0.0009689692604094441,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0008783791208791109
+  },
+  {
+   "tf": "FYN",
+   "n_datasets": 3,
+   "mean_excess": 0.0009368686868686896,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00016981854838710175
+  },
+  {
+   "tf": "PTPN11",
+   "n_datasets": 3,
+   "mean_excess": 0.0009204980842911584,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 6.0446428571392374e-05
+  },
+  {
+   "tf": "MYC",
+   "n_datasets": 5,
+   "mean_excess": 0.000851600736929925,
+   "frac_positive": 0.6,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0006017000855327414
+  },
+  {
+   "tf": "CDK9",
+   "n_datasets": 4,
+   "mean_excess": 0.0003816506410256326,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.00036271138362438117
+  },
+  {
+   "tf": "PPP1CA",
+   "n_datasets": 4,
+   "mean_excess": 0.00027289159672364005,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0001918749999999969
+  },
+  {
+   "tf": "CREB1",
+   "n_datasets": 3,
+   "mean_excess": 0.00016666666666666682,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "CSNK1A1",
+   "n_datasets": 3,
+   "mean_excess": 0.00011352962326262779,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -2.5692721257316215e-05
+  },
+  {
+   "tf": "YY1",
+   "n_datasets": 3,
+   "mean_excess": 0.0001034455128205251,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 4.8287220026366207e-05
+  },
+  {
+   "tf": "PPP2CB",
+   "n_datasets": 3,
+   "mean_excess": -6.812739463607498e-05,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0010834065934065829
+  },
+  {
+   "tf": "BUB1",
+   "n_datasets": 3,
+   "mean_excess": -8.880876068369699e-05,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -7.36207526487916e-06
+  },
+  {
+   "tf": "SKP2",
+   "n_datasets": 3,
+   "mean_excess": -0.00018146681749627488,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "GSK3B",
+   "n_datasets": 3,
+   "mean_excess": -0.00018220002443789887,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0009056226325757782
+  },
+  {
+   "tf": "PPP4C",
+   "n_datasets": 3,
+   "mean_excess": -0.0002169159544159379,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "CSNK2B",
+   "n_datasets": 4,
+   "mean_excess": -0.00028270103539503044,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0004931250000000248
+  },
+  {
+   "tf": "TFDP1",
+   "n_datasets": 4,
+   "mean_excess": -0.0002958333333333285,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 0,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "NUMA1",
+   "n_datasets": 3,
+   "mean_excess": -0.00036169786096251766,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "BRCA1",
+   "n_datasets": 4,
+   "mean_excess": -0.0003956249999999967,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0003562337662337406
+  },
+  {
+   "tf": "CHEK1",
+   "n_datasets": 4,
+   "mean_excess": -0.0004216153470186085,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.00010977712609968603
+  },
+  {
+   "tf": "GATA1",
+   "n_datasets": 3,
+   "mean_excess": -0.0004531944444444713,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0006816787439613189
+  },
+  {
+   "tf": "PDPK1",
+   "n_datasets": 4,
+   "mean_excess": -0.0005080459770114842,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0006619396551724305
+  },
+  {
+   "tf": "CDK2",
+   "n_datasets": 5,
+   "mean_excess": -0.0006509178478331434,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0011153787408827442
+  },
+  {
+   "tf": "MTOR",
+   "n_datasets": 5,
+   "mean_excess": -0.0008110444604086831,
+   "frac_positive": 0.2,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0007333804226918539
+  },
+  {
+   "tf": "CDC7",
+   "n_datasets": 4,
+   "mean_excess": -0.0010507858090185451,
+   "frac_positive": 0.25,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0010109122670807213
+  },
+  {
+   "tf": "EGR1",
+   "n_datasets": 3,
+   "mean_excess": -0.0010833333333333066,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 1,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "CDK1",
+   "n_datasets": 3,
+   "mean_excess": -0.0012482638888889157,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0019316415472967474
+  },
+  {
+   "tf": "TTK",
+   "n_datasets": 3,
+   "mean_excess": -0.0016418750000000333,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.00011524352006690719
+  },
+  {
+   "tf": "AURKA",
+   "n_datasets": 3,
+   "mean_excess": -0.0018648759037820002,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0019097815860215084
+  }
+ ],
+ "TRRUST v2": [
+  {
+   "tf": "MYC",
+   "n_datasets": 6,
+   "mean_excess": 0.0028006259290226285,
+   "frac_positive": 0.8333333333333334,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.0025838527526394852
+  },
+  {
+   "tf": "SRF",
+   "n_datasets": 3,
+   "mean_excess": 0.002440652756829198,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.001971930438842154
+  },
+  {
+   "tf": "NRF1",
+   "n_datasets": 4,
+   "mean_excess": 0.0021141675420168066,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.0015099789915966166
+  },
+  {
+   "tf": "ATF4",
+   "n_datasets": 3,
+   "mean_excess": 0.001589105339105316,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0016130028400248991
+  },
+  {
+   "tf": "IRF1",
+   "n_datasets": 7,
+   "mean_excess": 0.0013824241234955403,
+   "frac_positive": 0.7142857142857143,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.0003855357142857202
+  },
+  {
+   "tf": "NANOG",
+   "n_datasets": 3,
+   "mean_excess": 0.001249999999999955,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0015654761904761634
+  },
+  {
+   "tf": "SP1",
+   "n_datasets": 3,
+   "mean_excess": 0.000809529164792285,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.001628075980392149
+  },
+  {
+   "tf": "GATA1",
+   "n_datasets": 3,
+   "mean_excess": 0.0006817002442002414,
+   "frac_positive": 1.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": -0.0007198214285713961
+  },
+  {
+   "tf": "ETS1",
+   "n_datasets": 4,
+   "mean_excess": 0.0006666666666666488,
+   "frac_positive": 0.75,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0009005555555555526
+  },
+  {
+   "tf": "DNMT1",
+   "n_datasets": 6,
+   "mean_excess": 0.0006542509358642609,
+   "frac_positive": 0.8333333333333334,
+   "n_datasets_stripped": 6,
+   "mean_excess_no_coexpr": 0.0003735008169933977
+  },
+  {
+   "tf": "SPI1",
+   "n_datasets": 4,
+   "mean_excess": 0.0005746556616832987,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.0008368055555555606
+  },
+  {
+   "tf": "NPM1",
+   "n_datasets": 5,
+   "mean_excess": 0.0005318749999999262,
+   "frac_positive": 0.8,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.000689797794117597
+  },
+  {
+   "tf": "TBP",
+   "n_datasets": 3,
+   "mean_excess": 0.0005138888888888878,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 0.00018898323218174973
+  },
+  {
+   "tf": "BRCA1",
+   "n_datasets": 3,
+   "mean_excess": 0.00043238705738711064,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 3.181547619052205e-05
+  },
+  {
+   "tf": "USF2",
+   "n_datasets": 5,
+   "mean_excess": 0.00036920634920635244,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": 0.000373474789915984
+  },
+  {
+   "tf": "HDAC3",
+   "n_datasets": 3,
+   "mean_excess": 0.00030729166666663515,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 2,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "YY1",
+   "n_datasets": 9,
+   "mean_excess": 0.00027509835843169,
+   "frac_positive": 0.6666666666666666,
+   "n_datasets_stripped": 8,
+   "mean_excess_no_coexpr": 0.000198623657796472
+  },
+  {
+   "tf": "TFDP1",
+   "n_datasets": 5,
+   "mean_excess": -0.000314458355112357,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 1,
+   "mean_excess_no_coexpr": null
+  },
+  {
+   "tf": "EGR1",
+   "n_datasets": 5,
+   "mean_excess": -0.00034332298136643404,
+   "frac_positive": 0.4,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": 0.00048166666666665803
+  },
+  {
+   "tf": "YBX1",
+   "n_datasets": 4,
+   "mean_excess": -0.00038038003663003195,
+   "frac_positive": 0.5,
+   "n_datasets_stripped": 5,
+   "mean_excess_no_coexpr": -0.0006650639589169338
+  },
+  {
+   "tf": "HSF1",
+   "n_datasets": 3,
+   "mean_excess": -0.0005603408029878909,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 4,
+   "mean_excess_no_coexpr": 2.4947478991788063e-06
+  },
+  {
+   "tf": "E2F4",
+   "n_datasets": 3,
+   "mean_excess": -0.0007222222222221982,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0005799999999999694
+  },
+  {
+   "tf": "ELK1",
+   "n_datasets": 4,
+   "mean_excess": -0.0008395833333334074,
+   "frac_positive": 0.0,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.000944444444444433
+  },
+  {
+   "tf": "CREB1",
+   "n_datasets": 3,
+   "mean_excess": -0.0016388888888888749,
+   "frac_positive": 0.3333333333333333,
+   "n_datasets_stripped": 3,
+   "mean_excess_no_coexpr": -0.0009838888888888397
+  }
+ ]
+}

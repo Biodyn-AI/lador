@@ -1,0 +1,122 @@
+{
+ "DatlingerBock2017.h5ad": {
+  "n_genes": 26,
+  "cell_split": 0.07325029753633656,
+  "reagent_split": 0.027586887043012872,
+  "mismatched": 0.042273752184581175,
+  "retrieval_auroc": 0.583076923076923,
+  "reliability": 0.05369256340434039,
+  "ceiling": 0.23171655833008653,
+  "overstatement": 2.655257819489611
+ },
+ "DixitRegev2016_K562_TFs_13_days.h5ad": {
+  "n_genes": 10,
+  "cell_split": 0.1903978441510879,
+  "reagent_split": 0.1379044429693364,
+  "mismatched": 0.1790516244408551,
+  "retrieval_auroc": 0.7111111111111111,
+  "reliability": 0.24238316990744466,
+  "ceiling": 0.49232425281255915,
+  "overstatement": 1.3806505436044842
+ },
+ "DixitRegev2016_K562_TFs_7_days.h5ad": {
+  "n_genes": 10,
+  "cell_split": 0.2509725671104549,
+  "reagent_split": 0.1972118525317738,
+  "mismatched": 0.12858712411643344,
+  "retrieval_auroc": 0.8777777777777777,
+  "reliability": 0.3294518879256415,
+  "ceiling": 0.573978996066617,
+  "overstatement": 1.272603871869311
+ },
+ "LaraAstiasoHuntly2023_exvivo.h5ad": {
+  "n_genes": 39,
+  "cell_split": 0.8760121511084159,
+  "reagent_split": 0.7511030443645372,
+  "mismatched": 0.23949930648517798,
+  "retrieval_auroc": 0.932523616734143,
+  "reliability": 0.8578627588841948,
+  "ceiling": 0.9262088095479306,
+  "overstatement": 1.16630089264191
+ },
+ "LaraAstiasoHuntly2023_invivo.h5ad": {
+  "n_genes": 30,
+  "cell_split": 0.9280211516916982,
+  "reagent_split": 0.6948654737605909,
+  "mismatched": 0.3656478764517244,
+  "retrieval_auroc": 0.8068965517241381,
+  "reliability": 0.8199653418141959,
+  "ceiling": 0.9055193768297816,
+  "overstatement": 1.335540743835315
+ },
+ "LiangWang2023.h5ad": {
+  "n_genes": 69,
+  "cell_split": 0.6008723983261498,
+  "reagent_split": 0.0168568453040785,
+  "mismatched": 0.0179369628547968,
+  "retrieval_auroc": 0.5168371696504689,
+  "reliability": 0.033154805186048915,
+  "ceiling": 0.18208460996484277,
+  "overstatement": 35.64560197872666
+ },
+ "NadigOConner2024_hepg2.h5ad": {
+  "n_genes": 86,
+  "cell_split": 0.33430018833490677,
+  "reagent_split": 0.04120906992023618,
+  "mismatched": 0.019700618648116102,
+  "retrieval_auroc": 0.5439124487004104,
+  "reliability": 0.07915618699593749,
+  "ceiling": 0.2813470934556415,
+  "overstatement": 8.112296370240205
+ },
+ "PapalexiSatija2021_eccite_RNA.h5ad": {
+  "n_genes": 24,
+  "cell_split": 0.3964084086431765,
+  "reagent_split": 0.33807388281592354,
+  "mismatched": 0.0914320379253915,
+  "retrieval_auroc": 0.7844202898550726,
+  "reliability": 0.5053142239118522,
+  "ceiling": 0.710854572969642,
+  "overstatement": 1.1725496372016861
+ },
+ "ShifrutMarson2018.h5ad": {
+  "n_genes": 20,
+  "cell_split": 0.3511275863314585,
+  "reagent_split": 0.2298750503831169,
+  "mismatched": 0.27685460237324977,
+  "retrieval_auroc": 0.5657894736842104,
+  "reliability": 0.3738185441057753,
+  "ceiling": 0.6114070200004047,
+  "overstatement": 1.5274714926489776
+ },
+ "TianKampmann2021_CRISPRa.h5ad": {
+  "n_genes": 90,
+  "cell_split": 0.2326425420153773,
+  "reagent_split": 0.157098518388831,
+  "mismatched": 0.17529588896992424,
+  "retrieval_auroc": 0.604119850187266,
+  "reliability": 0.2715387080567321,
+  "ceiling": 0.521093761291317,
+  "overstatement": 1.4808703761264572
+ },
+ "TianKampmann2021_CRISPRi.h5ad": {
+  "n_genes": 180,
+  "cell_split": 0.11893440024366832,
+  "reagent_split": 0.10932849249257469,
+  "mismatched": 0.15980426442671727,
+  "retrieval_auroc": 0.5796710117939168,
+  "reliability": 0.19710751726374953,
+  "ceiling": 0.4439679236879051,
+  "overstatement": 1.087862802569477
+ },
+ "XuCao2023.h5ad": {
+  "n_genes": 149,
+  "cell_split": 0.12291331275300726,
+  "reagent_split": 0.11715597714638173,
+  "mismatched": 0.07244557019780766,
+  "retrieval_auroc": 0.8575639397787048,
+  "reliability": 0.20973969533894496,
+  "ceiling": 0.45797346575860154,
+  "overstatement": 1.0491424829262614
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "split_half_median": 0.7688807674737324,
+ "ci": [
+  0.7423222171463378,
+  0.8016087254454087
+ ],
+ "n_source_genes": 200,
+ "frac_positive": 1.0,
+ "abundance_rho_median": -0.33885944875894625
+}

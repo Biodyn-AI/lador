@@ -1,0 +1,8 @@
+{
+ "dataset": "papalexi",
+ "n_pert": 74,
+ "cell_split_r": 0.3685284482771254,
+ "cell_split_median": 0.18310941615208254,
+ "mismatched_r": 0.2506897507290581,
+ "ceiling": 0.6070654398638794
+}

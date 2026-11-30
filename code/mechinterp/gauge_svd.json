@@ -1,0 +1,112 @@
+{
+  "scratch_bilinear_softmax_bilinear_s20260713.pt": {
+    "arm": "softmax+bilinear",
+    "kind": "bilinear",
+    "gauge_function_change": 4.6799465280855657e-07,
+    "gauge_interaction_spectrum_change": 2.5767036594681603e-10,
+    "gauge_naive_W1a_svd_change": 0.17329174514121212,
+    "fake_function_change": 1.5053759813308716,
+    "fake_interaction_spectrum_change": 0.17533212080992513,
+    "hessian_top_eigvec_agreement_across_inputs": 0.9999999999999996,
+    "per_operation": {
+      "scale": {
+        "function": 4.0949532831291435e-07,
+        "gram_raw": 2.2455159259804347e-10,
+        "gram_sym": 2.5767040758017945e-10
+      },
+      "swap": {
+        "function": 0.0,
+        "gram_raw": 0.0026037723802602806,
+        "gram_sym": 2.636779683484747e-16
+      },
+      "permute": {
+        "function": 2.3399732640427828e-07,
+        "gram_raw": 1.457167719820518e-16,
+        "gram_sym": 2.5326962749261384e-16
+      },
+      "all_three": {
+        "function": 4.6799465280855657e-07,
+        "gram_raw": 0.0025545690163971332,
+        "gram_sym": 2.5767036594681603e-10
+      }
+    }
+  },
+  "scratch_bilinear_sqnorm_bilinear_s20260713.pt": {
+    "arm": "sqnorm+bilinear",
+    "kind": "bilinear",
+    "gauge_function_change": 4.117694629712787e-07,
+    "gauge_interaction_spectrum_change": 2.3674182406119293e-10,
+    "gauge_naive_W1a_svd_change": 0.15289578840824603,
+    "fake_function_change": 1.0941145420074463,
+    "fake_interaction_spectrum_change": 0.059869105093202896,
+    "hessian_top_eigvec_agreement_across_inputs": 1.0000000000000009,
+    "per_operation": {
+      "scale": {
+        "function": 4.4118155528849456e-07,
+        "gram_raw": 1.9262436090627943e-10,
+        "gram_sym": 2.367418457452364e-10
+      },
+      "swap": {
+        "function": 0.0,
+        "gram_raw": 0.002197951209314884,
+        "gram_sym": 1.726049858596923e-16
+      },
+      "permute": {
+        "function": 1.7647262495756877e-07,
+        "gram_raw": 1.7694179454963432e-16,
+        "gram_sym": 1.700029006457271e-16
+      },
+      "all_three": {
+        "function": 4.117694629712787e-07,
+        "gram_raw": 0.002712134125713744,
+        "gram_sym": 2.3674182406119293e-10
+      }
+    }
+  },
+  "scratch_gelu_softmax_gelu_s20260713.pt": {
+    "arm": "softmax+gelu",
+    "kind": "gelu",
+    "gauge_group": "permutation only (gelu is not homogeneous)",
+    "interaction_tensor": "does not exist -- second order depends on x",
+    "hessian_top_eigvec_agreement_across_inputs": 0.8049921459373953
+  },
+  "scratch_gelu_sqnorm_gelu_s20260713.pt": {
+    "arm": "sqnorm+gelu",
+    "kind": "gelu",
+    "gauge_group": "permutation only (gelu is not homogeneous)",
+    "interaction_tensor": "does not exist -- second order depends on x",
+    "hessian_top_eigvec_agreement_across_inputs": 0.8934099219248678
+  },
+  "scratch_bilinear_314M.pt": {
+    "arm": "sqnorm+bilinear",
+    "kind": "bilinear",
+    "gauge_function_change": 3.875225900173973e-07,
+    "gauge_interaction_spectrum_change": 2.2369365734742352e-10,
+    "gauge_naive_W1a_svd_change": 0.07483603654134996,
+    "fake_function_change": 1.113721489906311,
+    "fake_interaction_spectrum_change": 0.20223451729778452,
+    "hessian_top_eigvec_agreement_across_inputs": 0.9999999999999988,
+    "per_operation": {
+      "scale": {
+        "function": 3.279037343872915e-07,
+        "gram_raw": 2.1611181073855068e-10,
+        "gram_sym": 2.23693659082147e-10
+      },
+      "swap": {
+        "function": 0.0,
+        "gram_raw": 0.004456549505277174,
+        "gram_sym": 2.1337098754514727e-16
+      },
+      "permute": {
+        "function": 2.384754225204233e-07,
+        "gram_raw": 1.0321604682062002e-16,
+        "gram_sym": 1.2750217548429532e-16
+      },
+      "all_three": {
+        "function": 3.875225900173973e-07,
+        "gram_raw": 0.003909685264208024,
+        "gram_sym": 2.2369365734742352e-10
+      }
+    }
+  }
+}

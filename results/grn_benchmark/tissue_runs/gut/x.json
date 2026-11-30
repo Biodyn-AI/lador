@@ -1,0 +1,44 @@
+{
+ "pool": 13777,
+ "tfs": 760,
+ "gates": {
+  "coexpression_2d": {
+   "auroc": NaN,
+   "z": NaN
+  },
+  "abundance_1d": {
+   "auroc": NaN,
+   "z": NaN
+  },
+  "abundance_2d": {
+   "auroc": NaN,
+   "z": NaN
+  }
+ },
+ "ours314M": {
+  "attention": {
+   "1d": {
+    "excess": NaN,
+    "best": NaN,
+    "best_layer": -1,
+    "z_at_best": NaN,
+    "null_max_expected": NaN,
+    "n_layers": 24,
+    "layers_z_gt2": -1,
+    "mean_all": NaN
+   },
+   "2d": {
+    "excess": NaN,
+    "best": NaN,
+    "best_layer": -1,
+    "z_at_best": NaN,
+    "null_max_expected": NaN,
+    "n_layers": 24,
+    "layers_z_gt2": -1,
+    "mean_all": NaN
+   },
+   "per_layer_2d": []
+  },
+  "cosine": {}
+ }
+}

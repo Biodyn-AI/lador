@@ -1,0 +1,335 @@
+{
+ "ChEA3 ENCODE": {
+  "coexpr alone": {
+   "n_datasets": 8,
+   "pooled_excess": 0.0027879665108283547,
+   "membership": 0.5024547371031747,
+   "permuted": 0.5003565738598634,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 8,
+   "pooled_excess": 0.007498418522267222,
+   "membership": 0.5063990480006105,
+   "permuted": 0.5021616706474163,
+   "mean_edges_per_source": 1790.5860805860805
+  },
+  "database alone": {
+   "n_datasets": 9,
+   "pooled_excess": 0.01085931528482251,
+   "membership": 0.5083779982564403,
+   "permuted": 0.49751868297161767,
+   "mean_edges_per_source": 4553.634880296837
+  },
+  "database minus coexpr": {
+   "n_datasets": 9,
+   "pooled_excess": 0.009632441850286031,
+   "membership": 0.5075029172015585,
+   "permuted": 0.49787047535127243,
+   "mean_edges_per_source": 4542.94134967287
+  },
+  "both (union)": {
+   "n_datasets": 9,
+   "pooled_excess": 0.011433958405389502,
+   "membership": 0.5086579026984823,
+   "permuted": 0.49722394429309286,
+   "mean_edges_per_source": 4564.701401885822
+  }
+ },
+ "ChEA3 ReMap": {
+  "coexpr alone": {
+   "n_datasets": 8,
+   "pooled_excess": 0.0025498903746107512,
+   "membership": 0.5012939251537936,
+   "permuted": 0.4995363642481625,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 8,
+   "pooled_excess": 0.009108134066226216,
+   "membership": 0.5036352386648439,
+   "permuted": 0.4991352040876602,
+   "mean_edges_per_source": 372.35399103820157
+  },
+  "database alone": {
+   "n_datasets": 9,
+   "pooled_excess": 0.0046723674289681,
+   "membership": 0.5017608974439045,
+   "permuted": 0.49708853001493636,
+   "mean_edges_per_source": 1442.9343026431673
+  },
+  "database minus coexpr": {
+   "n_datasets": 9,
+   "pooled_excess": 0.003921866232793645,
+   "membership": 0.5011754226247978,
+   "permuted": 0.49725355639200397,
+   "mean_edges_per_source": 1438.989652726077
+  },
+  "both (union)": {
+   "n_datasets": 9,
+   "pooled_excess": 0.005515288283328917,
+   "membership": 0.5019844627658474,
+   "permuted": 0.4964691744825185,
+   "mean_edges_per_source": 1460.491989498386
+  }
+ },
+ "TRRUST v2": {
+  "coexpr alone": {
+   "n_datasets": 10,
+   "pooled_excess": 0.0010617646657406332,
+   "membership": 0.49998776444152304,
+   "permuted": 0.4995577270688931,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 8,
+   "pooled_excess": 0.0017697694513411771,
+   "membership": 0.5011302083333333,
+   "permuted": 0.4992787234506597,
+   "mean_edges_per_source": 15.92347041847042
+  },
+  "database alone": {
+   "n_datasets": 10,
+   "pooled_excess": 0.0005748938893266164,
+   "membership": 0.500320765455305,
+   "permuted": 0.4997458715659784,
+   "mean_edges_per_source": 36.32236907156025
+  },
+  "database minus coexpr": {
+   "n_datasets": 10,
+   "pooled_excess": 0.0004730080685273197,
+   "membership": 0.5002325245806825,
+   "permuted": 0.4997595165121552,
+   "mean_edges_per_source": 35.99001863330996
+  },
+  "both (union)": {
+   "n_datasets": 11,
+   "pooled_excess": 0.001110681511320357,
+   "membership": 0.4999400825581424,
+   "permuted": 0.4988294010468221,
+   "mean_edges_per_source": 57.727586984112556
+  }
+ },
+ "ChEA3 Literature": {
+  "coexpr alone": {
+   "n_datasets": 8,
+   "pooled_excess": 0.0030912912608224985,
+   "membership": 0.5019010349025974,
+   "permuted": 0.49959477212602216,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 8,
+   "pooled_excess": 0.012292936620671019,
+   "membership": 0.5086682021103897,
+   "permuted": 0.5011946804353054,
+   "mean_edges_per_source": 908.4424723424722
+  },
+  "database alone": {
+   "n_datasets": 9,
+   "pooled_excess": 0.006740118024807235,
+   "membership": 0.5060608698894211,
+   "permuted": 0.4993207518646139,
+   "mean_edges_per_source": 2464.3800193945885
+  },
+  "database minus coexpr": {
+   "n_datasets": 9,
+   "pooled_excess": 0.006224028896609378,
+   "membership": 0.5057442359391422,
+   "permuted": 0.49952020704253286,
+   "mean_edges_per_source": 2458.332525705756
+  },
+  "both (union)": {
+   "n_datasets": 9,
+   "pooled_excess": 0.007859449320773359,
+   "membership": 0.5066548651566101,
+   "permuted": 0.4987954158358368,
+   "mean_edges_per_source": 2478.471954934237
+  }
+ },
+ "SIGNOR": {
+  "coexpr alone": {
+   "n_datasets": 11,
+   "pooled_excess": 0.0012566459189416205,
+   "membership": 0.5000704930235309,
+   "permuted": 0.49940227651254016,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 9,
+   "pooled_excess": 0.0013488549852381298,
+   "membership": 0.5006472530464091,
+   "permuted": 0.49929839806117104,
+   "mean_edges_per_source": 14.24703959480729
+  },
+  "database alone": {
+   "n_datasets": 9,
+   "pooled_excess": 0.0003357495185421068,
+   "membership": 0.5002390813573346,
+   "permuted": 0.49985272604992126,
+   "mean_edges_per_source": 19.654102979716097
+  },
+  "database minus coexpr": {
+   "n_datasets": 9,
+   "pooled_excess": 0.00020008779564509614,
+   "membership": 0.5001388056974515,
+   "permuted": 0.4999448461116257,
+   "mean_edges_per_source": 19.477795773536172
+  },
+  "both (union)": {
+   "n_datasets": 12,
+   "pooled_excess": 0.0012009896270288266,
+   "membership": 0.5001504840175265,
+   "permuted": 0.49894949439049774,
+   "mean_edges_per_source": 48.55468197393456
+  }
+ },
+ "DoRothEA A": {
+  "coexpr alone": {
+   "n_datasets": 8,
+   "pooled_excess": 0.002033633278440569,
+   "membership": 0.5009491322551552,
+   "permuted": 0.4996887768681908,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 8,
+   "pooled_excess": 0.005458241959064275,
+   "membership": 0.5048373355263157,
+   "permuted": 0.5011841942820012,
+   "mean_edges_per_source": 50.586159844054585
+  },
+  "database alone": {
+   "n_datasets": 9,
+   "pooled_excess": 0.0023640263081885124,
+   "membership": 0.5018350352733685,
+   "permuted": 0.49934890806866206,
+   "mean_edges_per_source": 72.81486653697179
+  },
+  "database minus coexpr": {
+   "n_datasets": 9,
+   "pooled_excess": 0.0021033741726745017,
+   "membership": 0.5015795776643991,
+   "permuted": 0.49935358314255207,
+   "mean_edges_per_source": 76.75420240664049
+  },
+  "both (union)": {
+   "n_datasets": 10,
+   "pooled_excess": 0.002573038535317368,
+   "membership": 0.5012609896925277,
+   "permuted": 0.4986879511572104,
+   "mean_edges_per_source": 89.70413937403593
+  }
+ },
+ "CollecTRI": {
+  "coexpr alone": {
+   "n_datasets": 10,
+   "pooled_excess": 0.0013172670649106433,
+   "membership": 0.5001390315053544,
+   "permuted": 0.4994629676731307,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 10,
+   "pooled_excess": 0.0028905953350192638,
+   "membership": 0.501732403392099,
+   "permuted": 0.5002311891427998,
+   "mean_edges_per_source": 49.6659715164063
+  },
+  "database alone": {
+   "n_datasets": 11,
+   "pooled_excess": 0.0012750441236163423,
+   "membership": 0.5008546008685628,
+   "permuted": 0.4995795567449464,
+   "mean_edges_per_source": 120.21208872539813
+  },
+  "database minus coexpr": {
+   "n_datasets": 11,
+   "pooled_excess": 0.0010102085786766494,
+   "membership": 0.5006143789601524,
+   "permuted": 0.4996041703814757,
+   "mean_edges_per_source": 119.40934767425851
+  },
+  "both (union)": {
+   "n_datasets": 11,
+   "pooled_excess": 0.0017077360106929366,
+   "membership": 0.5003370513063342,
+   "permuted": 0.4986293152956412,
+   "mean_edges_per_source": 133.52304227331186
+  }
+ },
+ "TFLink": {
+  "coexpr alone": {
+   "n_datasets": 10,
+   "pooled_excess": 0.0012100875401347799,
+   "membership": 0.5002039465711636,
+   "permuted": 0.49961941730093534,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 10,
+   "pooled_excess": 0.0017207609814203606,
+   "membership": 0.49903138719017076,
+   "permuted": 0.498793751098864,
+   "mean_edges_per_source": 2106.4765370580194
+  },
+  "database alone": {
+   "n_datasets": 11,
+   "pooled_excess": 0.001858219825618593,
+   "membership": 0.5016691925061874,
+   "permuted": 0.49981097268056873,
+   "mean_edges_per_source": 7540.614174839718
+  },
+  "database minus coexpr": {
+   "n_datasets": 11,
+   "pooled_excess": 0.0009354167897027598,
+   "membership": 0.5011773091941211,
+   "permuted": 0.5002418924044182,
+   "mean_edges_per_source": 7527.993776947523
+  },
+  "both (union)": {
+   "n_datasets": 11,
+   "pooled_excess": 0.0017544199220398506,
+   "membership": 0.5011829823104527,
+   "permuted": 0.49942856238841293,
+   "mean_edges_per_source": 7208.2023084068205
+  }
+ },
+ "KnockTF 500": {
+  "coexpr alone": {
+   "n_datasets": 9,
+   "pooled_excess": 0.0009799439275746053,
+   "membership": 0.4998900217241491,
+   "permuted": 0.499971881833561,
+   "mean_edges_per_source": 50.0
+  },
+  "coexpr size-matched": {
+   "n_datasets": 9,
+   "pooled_excess": 0.0005369256625609596,
+   "membership": 0.49960091684662455,
+   "permuted": 0.4990639911840637,
+   "mean_edges_per_source": 50.39725596686792
+  },
+  "database alone": {
+   "n_datasets": 11,
+   "pooled_excess": 9.571575596407544e-05,
+   "membership": 0.49988430879581885,
+   "permuted": 0.49978859303985473,
+   "mean_edges_per_source": 499.6270479207406
+  },
+  "database minus coexpr": {
+   "n_datasets": 11,
+   "pooled_excess": 0.00010215492258959639,
+   "membership": 0.49989330808541454,
+   "permuted": 0.4997911531628249,
+   "mean_edges_per_source": 499.03682985187766
+  },
+  "both (union)": {
+   "n_datasets": 11,
+   "pooled_excess": 0.0014423655129279082,
+   "membership": 0.5003811543981667,
+   "permuted": 0.4989387888852388,
+   "mean_edges_per_source": 525.4766794651027
+  }
+ }
+}

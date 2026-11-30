@@ -1,0 +1,237 @@
+{
+  "exact": {
+    "5": {
+      "n": 4096,
+      "annotated_pct": 15.8203125,
+      "floor_pct": 14.2578125,
+      "ratio": 1.1095890410958904,
+      "n_terms": 1225
+    },
+    "15": {
+      "n": 4096,
+      "annotated_pct": 43.994140625,
+      "floor_pct": 38.134765625,
+      "ratio": 1.1536491677336749,
+      "n_terms": 5925
+    },
+    "50": {
+      "n": 4096,
+      "annotated_pct": 60.498046875,
+      "floor_pct": 52.978515625,
+      "ratio": 1.1419354838709677,
+      "n_terms": 19739
+    }
+  },
+  "sae": {
+    "n": 4096,
+    "annotated_pct": 7.080078125,
+    "floor_pct": 3.173828125,
+    "ratio": 2.230769230769231,
+    "n_terms": 4217
+  },
+  "variance_explained_by_modes": {
+    "4": 0.03491051573287418,
+    "16": 0.13839531193466148,
+    "32": 0.2616489555949708,
+    "64": 0.43122666044986524
+  },
+  "quadratic_rank_median": 306.0366794831699,
+  "positive_energy_share_median": 0.49936422581313955,
+  "identity_rel_err": 5.653565606256358e-15,
+  "top_feature_positive_fraction": 0.49658203125,
+  "examples": [
+    {
+      "mode": 0,
+      "eig": 0,
+      "lambda": -0.8455025043757763,
+      "weight": 5.485143391703209,
+      "top_genes": [
+        "NFKBIA",
+        "NFKBIZ",
+        "ARL5C",
+        "ARG1",
+        "MYLK3",
+        "CCDC66",
+        "SPOCK2",
+        "IRF4"
+      ]
+    },
+    {
+      "mode": 1,
+      "eig": 0,
+      "lambda": -0.8394943786972062,
+      "weight": 5.334928950960812,
+      "top_genes": [
+        "MYLK",
+        "ACAA1",
+        "MMP24",
+        "DNAH6",
+        "SLC25A21",
+        "CENPP",
+        "FANCB",
+        "NUP214"
+      ]
+    },
+    {
+      "mode": 0,
+      "eig": 1023,
+      "lambda": 0.8099274780755933,
+      "weight": 5.2543526850994695,
+      "top_genes": [
+        "RNF181",
+        "TSPAN31",
+        "RPS4X",
+        "MBP",
+        "ZFAND1",
+        "ZNF438",
+        "KLHDC9",
+        "CXCL3"
+      ]
+    },
+    {
+      "mode": 0,
+      "eig": 1,
+      "lambda": -0.7877626951679632,
+      "weight": 5.110560074356013,
+      "top_genes": [
+        "THUMPD1",
+        "GRN",
+        "SSBP3",
+        "HERC1",
+        "CDK6",
+        "SLCO4C1",
+        "TEX2",
+        "KDM3A"
+      ]
+    },
+    {
+      "mode": 3,
+      "eig": 1023,
+      "lambda": 0.8159830502684929,
+      "weight": 5.048632895645628,
+      "top_genes": [
+        "ADCY3",
+        "CDCP1",
+        "ARHGAP30",
+        "TCL1A",
+        "CCDC88C",
+        "CACNB1",
+        "CORO6",
+        "CLN3"
+      ]
+    },
+    {
+      "mode": 2,
+      "eig": 1023,
+      "lambda": 0.7934691113025545,
+      "weight": 5.000046889108861,
+      "top_genes": [
+        "TPM1",
+        "DDX60",
+        "ZNF157",
+        "ELF4",
+        "LGMN",
+        "PABPC3",
+        "CD151",
+        "NDN"
+      ]
+    },
+    {
+      "mode": 0,
+      "eig": 2,
+      "lambda": -0.7611572719305303,
+      "weight": 4.937959093638619,
+      "top_genes": [
+        "ALG2",
+        "MED6",
+        "TCF4",
+        "PTPRR",
+        "HYI",
+        "TDRD6",
+        "COL9A2",
+        "DUSP23"
+      ]
+    },
+    {
+      "mode": 1,
+      "eig": 1023,
+      "lambda": 0.7630077570807337,
+      "weight": 4.848861739103897,
+      "top_genes": [
+        "EPB41",
+        "PLIN3",
+        "LARP1",
+        "CDC42SE2",
+        "UHRF1BP1L",
+        "RBX1",
+        "ZNF492",
+        "ZNF415"
+      ]
+    },
+    {
+      "mode": 0,
+      "eig": 1022,
+      "lambda": 0.7443220222455642,
+      "weight": 4.828741488629464,
+      "top_genes": [
+        "GZMM",
+        "NRIP1",
+        "TGIF2",
+        "ULK4",
+        "HEATR5B",
+        "TRAPPC9",
+        "KLHDC8B",
+        "MOSPD2"
+      ]
+    },
+    {
+      "mode": 2,
+      "eig": 0,
+      "lambda": -0.7565454029973092,
+      "weight": 4.767372081462055,
+      "top_genes": [
+        "GNAO1",
+        "ADCY4",
+        "ANKRD35",
+        "GSTM3",
+        "POLR2K",
+        "ATG4B",
+        "PCNT",
+        "USP54"
+      ]
+    },
+    {
+      "mode": 1,
+      "eig": 1,
+      "lambda": -0.7397130363829657,
+      "weight": 4.700825393645659,
+      "top_genes": [
+        "UBTF",
+        "CNNM2",
+        "RAB5A",
+        "TIMM13",
+        "CKAP2L",
+        "MRPS6",
+        "FAM126B",
+        "CETN3"
+      ]
+    },
+    {
+      "mode": 2,
+      "eig": 1022,
+      "lambda": 0.7414162042708468,
+      "weight": 4.672035411200528,
+      "top_genes": [
+        "CHST14",
+        "PPP2R2D",
+        "SDSL",
+        "IL1R1",
+        "BCS1L",
+        "ITIH5",
+        "GGT6",
+        "CDKN1C"
+      ]
+    }
+  ],
+  "gene_participation_median": 7818.76906095499
+}

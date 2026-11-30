@@ -1,0 +1,18 @@
+{
+ "ours_314M_layer0": {
+  "exact_zero_frac": 1.4901161193847656e-08,
+  "below_1e-8": 0.0020674914121627808,
+  "participation_ratio": 185.66110229492188,
+  "top1_mass": 0.015950970351696014,
+  "top10_mass": 0.12906329333782196,
+  "n_valid_per_row": 512.0
+ },
+ "scgpt_layer0": {
+  "exact_zero_frac": 0.0005600287695415318,
+  "below_1e-8": 0.06002918630838394,
+  "participation_ratio": 311.25457763671875,
+  "top1_mass": 0.07210142910480499,
+  "top10_mass": 0.1876492202281952,
+  "n_valid_per_row": 1012.1875
+ }
+}

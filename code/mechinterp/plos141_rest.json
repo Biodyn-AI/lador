@@ -1,0 +1,71 @@
+{
+  "A_sweep": {
+    "n": 60,
+    "above_chance": 39,
+    "above_matched_null": 6,
+    "auroc_median": 0.5034366366413843,
+    "null_median": 0.5253819034105506
+  },
+  "B_external": {
+    "chosen": {
+      "pca": 25,
+      "k": 20,
+      "res": 0.5,
+      "auroc": 0.5226928686331317,
+      "null_p95": 0.5201745787699251
+    },
+    "held_out": {
+      "lung": {
+        "auroc": 0.5512129433747276,
+        "null_p95": 0.527433755244003,
+        "margin": 0.02377918813072455,
+        "n_pos": 501
+      },
+      "pancreas": {
+        "auroc": 0.5454726521852238,
+        "null_p95": 0.5138409696930281,
+        "margin": 0.03163168249219572,
+        "n_pos": 496
+      }
+    }
+  },
+  "C_partial": {
+    "triangle_defect": {
+      "raw": 0.5226928686331317,
+      "coexpr_partialled": 0.5095589484959033,
+      "drop": 0.013133920137228361
+    },
+    "diffusion_t2": {
+      "raw": 0.49039757478982965,
+      "coexpr_partialled": 0.4911485362180792,
+      "drop": -0.0007509614282495414
+    },
+    "diffusion_t8": {
+      "raw": 0.48011335565137997,
+      "coexpr_partialled": 0.48123584536518466,
+      "drop": -0.0011224897138046863
+    }
+  },
+  "D_retrieval": {
+    "scgpt_in_sample": {
+      "top1": 0.43700787401574803,
+      "mean_canonical_corr": 0.8002664520575319,
+      "n": 508
+    },
+    "scgpt_held_out": {
+      "top1": 0.4448818897637795,
+      "mean_canonical_corr": 0.7501138537640943,
+      "n": 254
+    },
+    "geneformer_in_sample": {
+      "top1": 0.05511811023622047,
+      "mean_canonical_corr": 0.45016570299122166,
+      "n": 508
+    },
+    "geneformer_held_out": {
+      "top1": 0.051181102362204724,
+      "mean_canonical_corr": 0.29628421883209727,
+      "n": 254
+    }
+  }
+}

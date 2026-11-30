@@ -1,0 +1,812 @@
+{
+ "per_dataset_selection": {
+  "DatlingerBock2017": {
+   "n": 31,
+   "quantiles": {
+    "0.1": 0.004597054567145872,
+    "0.25": 0.02806564774210869,
+    "0.5": 0.06270106154952035,
+    "0.75": 0.08131484461814736,
+    "0.9": 0.1069214695171983,
+    "0.99": 0.13246029165868597
+   }
+  },
+  "LaraAstiasoHuntly2023_exvivo": {
+   "n": 42,
+   "quantiles": {
+    "0.1": 0.6280930296075073,
+    "0.25": 0.8701022692981253,
+    "0.5": 0.919051614719236,
+    "0.75": 0.9441767745803118,
+    "0.9": 0.9591703933875338,
+    "0.99": 0.9744672905572898
+   }
+  },
+  "LaraAstiasoHuntly2023_invivo": {
+   "n": 37,
+   "quantiles": {
+    "0.1": 0.8550988637002581,
+    "0.25": 0.9115854830669562,
+    "0.5": 0.9604924095258516,
+    "0.75": 0.9865803400495973,
+    "0.9": 0.9941185267114697,
+    "0.99": 0.9972131325366699
+   }
+  },
+  "LaraAstiasoHuntly2023_leukemia": {
+   "n": 52,
+   "quantiles": {
+    "0.1": 0.875852028335699,
+    "0.25": 0.9315747472962207,
+    "0.5": 0.9654648944808277,
+    "0.75": 0.9770590078537041,
+    "0.9": 0.9812340796314322,
+    "0.99": 0.9911633169412903
+   }
+  },
+  "LiangWang2023": {
+   "n": 76,
+   "quantiles": {
+    "0.1": 0.11796707842569258,
+    "0.25": 0.2946574149729971,
+    "0.5": 0.4508091587424307,
+    "0.75": 0.5811591661154267,
+    "0.9": 0.7473548113464626,
+    "0.99": 0.9013163922281802
+   }
+  },
+  "NadigOConner2024_hepg2": {
+   "n": 1747,
+   "quantiles": {
+    "0.1": 0.0077158316143166915,
+    "0.25": 0.061896303438728525,
+    "0.5": 0.1953699619312103,
+    "0.75": 0.5280449119994861,
+    "0.9": 0.7155390783837626,
+    "0.99": 0.896699563946457
+   }
+  },
+  "NadigOConner2024_jurkat": {
+   "n": 2108,
+   "quantiles": {
+    "0.1": 0.015708815441815325,
+    "0.25": 0.06763634285832917,
+    "0.5": 0.1920230790549715,
+    "0.75": 0.3811558079909708,
+    "0.9": 0.5514521844561329,
+    "0.99": 0.7527611361422026
+   }
+  },
+  "PapalexiSatija2021_eccite_RNA": {
+   "n": 25,
+   "quantiles": {
+    "0.1": 0.0844381906082606,
+    "0.25": 0.12012119233989556,
+    "0.5": 0.18218756105453737,
+    "0.75": 0.6843342817354294,
+    "0.9": 0.9513825651203697,
+    "0.99": 0.9613326025399858
+   }
+  },
+  "ReplogleWeissman2022_K562_essential": {
+   "n": 1960,
+   "quantiles": {
+    "0.1": 0.015286767912802765,
+    "0.25": 0.05592752919547929,
+    "0.5": 0.18217910480112276,
+    "0.75": 0.42409050219393934,
+    "0.9": 0.7001553226504073,
+    "0.99": 0.8933546172254258
+   }
+  },
+  "ReplogleWeissman2022_K562_gwps": {
+   "n": 9645,
+   "quantiles": {
+    "0.1": -0.00891367720628599,
+    "0.25": 0.010126497296006651,
+    "0.5": 0.03835060725602056,
+    "0.75": 0.10760714382787183,
+    "0.9": 0.2761488334313365,
+    "0.99": 0.6199914702625331
+   }
+  },
+  "ReplogleWeissman2022_rpe1": {
+   "n": 1980,
+   "quantiles": {
+    "0.1": 0.051841705364264336,
+    "0.25": 0.170111805851821,
+    "0.5": 0.41888935268105054,
+    "0.75": 0.6376434776492115,
+    "0.9": 0.7648016442877135,
+    "0.99": 0.9044236599704809
+   }
+  },
+  "ShifrutMarson2018": {
+   "n": 20,
+   "quantiles": {
+    "0.1": 0.15647241223377875,
+    "0.25": 0.2414514802194046,
+    "0.5": 0.3539237180441124,
+    "0.75": 0.4510488203891253,
+    "0.9": 0.5003836075251851,
+    "0.99": 0.5441337003698247
+   }
+  },
+  "TianKampmann2021_CRISPRa": {
+   "n": 100,
+   "quantiles": {
+    "0.1": 0.060275524957322114,
+    "0.25": 0.08302175931228013,
+    "0.5": 0.13975333785073935,
+    "0.75": 0.22685888642638652,
+    "0.9": 0.39668672295029744,
+    "0.99": 0.8643058068276235
+   }
+  },
+  "TianKampmann2021_CRISPRi": {
+   "n": 184,
+   "quantiles": {
+    "0.1": 0.042524035083867255,
+    "0.25": 0.06875108439621753,
+    "0.5": 0.09354670551187487,
+    "0.75": 0.12050267854624351,
+    "0.9": 0.1606209551700122,
+    "0.99": 0.2520481735298071
+   }
+  },
+  "XuCao2023": {
+   "n": 190,
+   "quantiles": {
+    "0.1": 0.030746999878574627,
+    "0.25": 0.05779562605152051,
+    "0.5": 0.09859506086281059,
+    "0.75": 0.15102172913063994,
+    "0.9": 0.23060616322046049,
+    "0.99": 0.3894421950855933
+   }
+  }
+ },
+ "thresholds": [
+  {
+   "rule": "measured",
+   "keep": 1.0,
+   "n_datasets": 15,
+   "n_pert": 2757,
+   "heldout_corr": 0.37668928918632344,
+   "ceiling": 0.7397562904946041,
+   "db": {
+    "name": "ChEA3 ENCODE",
+    "mean": 0.010960788690476217,
+    "lo": 0.0048559523809523775,
+    "hi": 0.017065625000000056,
+    "frac": 0.015384703899596565,
+    "frac_lo": 0.008226347985787218,
+    "frac_hi": 0.022543059813405916,
+    "n": 4
+   },
+   "coexpr": {
+    "name": "coexpr|ChEA3 ReMap",
+    "mean": 0.005212857142857119,
+    "lo": -0.0015714285714286346,
+    "hi": 0.011883333333333291,
+    "frac": 0.009014213950282951,
+    "frac_lo": -0.0008092565623331313,
+    "frac_hi": 0.01811412425133558,
+    "n": 5
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_hepg2|ChEA3 ReMap": 0.008441603206026438,
+    "NadigOConner2024_hepg2|CollecTRI": 0.0006965004152227217,
+    "NadigOConner2024_hepg2|coexpr|CollecTRI": -0.0004961372820764988,
+    "NadigOConner2024_hepg2|TRRUST v2": 0.0015265762525428972,
+    "NadigOConner2024_jurkat|CollecTRI": 0.004311208849028175,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": 0.0017379560672645005,
+    "PapalexiSatija2021_eccite_RNA|ChEA3 ENCODE": 0.02218791538102096,
+    "PapalexiSatija2021_eccite_RNA|coexpr|ChEA3 ENCODE": 0.0250034609082215,
+    "PapalexiSatija2021_eccite_RNA|ChEA3 ReMap": 0.009585840537051917,
+    "PapalexiSatija2021_eccite_RNA|coexpr|ChEA3 ReMap": 0.021871141914997675,
+    "PapalexiSatija2021_eccite_RNA|CollecTRI": 0.00584812552658329,
+    "PapalexiSatija2021_eccite_RNA|coexpr|CollecTRI": 0.007892709315756391,
+    "PapalexiSatija2021_eccite_RNA|TRRUST v2": 0.0017537313626217448,
+    "PapalexiSatija2021_eccite_RNA|coexpr|TRRUST v2": 0.004588296414697261,
+    "ReplogleWeissman2022_K562_essential|ChEA3 ENCODE": 0.011582993374340093,
+    "ReplogleWeissman2022_K562_essential|coexpr|ChEA3 ENCODE": -0.02048666963587471,
+    "ReplogleWeissman2022_K562_essential|ChEA3 ReMap": 0.0010325267400552493,
+    "ReplogleWeissman2022_K562_essential|coexpr|ChEA3 ReMap": -0.010392390868133174,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.004037896096632293,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.0015228636707300092,
+    "ReplogleWeissman2022_K562_essential|TRRUST v2": 0.0013567330884683784,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.00790130765796079,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": 0.018495766599868492,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": -0.0012440520910398216,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": 0.005943196552123026,
+    "ReplogleWeissman2022_K562_gwps|TRRUST v2": -0.0004603357530925642,
+    "ReplogleWeissman2022_K562_gwps|coexpr|TRRUST v2": 0.005868345210156492,
+    "ReplogleWeissman2022_rpe1|ChEA3 ENCODE": 0.022898204245790865,
+    "ReplogleWeissman2022_rpe1|ChEA3 ReMap": 0.0028595259865060274,
+    "ReplogleWeissman2022_rpe1|coexpr|ChEA3 ReMap": 0.0064614289118163915,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.008303623537738612,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": 0.0038768573470900547,
+    "ReplogleWeissman2022_rpe1|TRRUST v2": 0.0007148814966265068,
+    "TianKampmann2021_CRISPRa|CollecTRI": -0.0004843046872273528,
+    "TianKampmann2021_CRISPRa|coexpr|CollecTRI": 0.0009461143479987495,
+    "TianKampmann2021_CRISPRa|TRRUST v2": 0.0015647275755364754,
+    "TianKampmann2021_CRISPRi|CollecTRI": -0.0010931294348406858,
+    "TianKampmann2021_CRISPRi|coexpr|CollecTRI": -0.0012721764974440897,
+    "XuCao2023|ChEA3 ENCODE": 0.004869702597234342,
+    "XuCao2023|coexpr|ChEA3 ENCODE": -0.02991518045327006,
+    "XuCao2023|ChEA3 ReMap": 0.0032645713817893085,
+    "XuCao2023|coexpr|ChEA3 ReMap": 0.008635123192865374,
+    "XuCao2023|CollecTRI": 0.0026020552298633057,
+    "XuCao2023|coexpr|CollecTRI": 0.0011827282640123205,
+    "XuCao2023|TRRUST v2": 0.0009051491816420796,
+    "XuCao2023|coexpr|TRRUST v2": -0.0007422223289462857
+   },
+   "per_resource": {
+    "ChEA3 ReMap": 0.0033761303511303797,
+    "CollecTRI": 0.0018204856824986639,
+    "coexpr|CollecTRI": 0.0015028659611992944,
+    "TRRUST v2": 0.0006960742630385581,
+    "ChEA3 ENCODE": 0.010960788690476217,
+    "coexpr|ChEA3 ENCODE": -0.0026908730158730076,
+    "coexpr|ChEA3 ReMap": 0.005212857142857119,
+    "coexpr|TRRUST v2": 0.0018206349206349448
+   }
+  },
+  {
+   "rule": "measured",
+   "keep": 0.5,
+   "n_datasets": 14,
+   "n_pert": 2368,
+   "heldout_corr": 0.49441165338211807,
+   "ceiling": 0.8134375647864805,
+   "db": {
+    "name": "ChEA3 ENCODE",
+    "mean": 0.016267129629629618,
+    "lo": 0.0059875000000000345,
+    "hi": 0.026216666666666666,
+    "frac": 0.02191389969385747,
+    "frac_lo": 0.011714708982738882,
+    "frac_hi": 0.035078119912467426,
+    "n": 3
+   },
+   "coexpr": {
+    "name": "coexpr|ChEA3 ReMap",
+    "mean": 0.009480208333333365,
+    "lo": 0.004083333333333383,
+    "hi": 0.014877083333333346,
+    "frac": 0.01182823450355422,
+    "frac_lo": 0.0053532984250701235,
+    "frac_hi": 0.018303170582038317,
+    "n": 4
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_hepg2|ChEA3 ReMap": -0.005108916101555805,
+    "NadigOConner2024_hepg2|CollecTRI": 0.0007074149279426453,
+    "NadigOConner2024_hepg2|coexpr|CollecTRI": 0.00222576891962419,
+    "NadigOConner2024_hepg2|TRRUST v2": 0.00018116723764391042,
+    "NadigOConner2024_jurkat|ChEA3 ENCODE": 0.035078119912467426,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ENCODE": 0.020376752746355538,
+    "NadigOConner2024_jurkat|ChEA3 ReMap": 0.010578628819756353,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ReMap": 0.02085620575215216,
+    "NadigOConner2024_jurkat|CollecTRI": 0.009689839593894772,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": 0.018953127749907827,
+    "NadigOConner2024_jurkat|TRRUST v2": 0.003400771320185322,
+    "NadigOConner2024_jurkat|coexpr|TRRUST v2": 0.0029268933493397133,
+    "PapalexiSatija2021_eccite_RNA|ChEA3 ReMap": 0.00814374648651866,
+    "PapalexiSatija2021_eccite_RNA|coexpr|ChEA3 ReMap": 0.015750135411924476,
+    "PapalexiSatija2021_eccite_RNA|CollecTRI": 0.009105960641515917,
+    "PapalexiSatija2021_eccite_RNA|coexpr|CollecTRI": 0.011238184855685103,
+    "PapalexiSatija2021_eccite_RNA|TRRUST v2": 0.0018205303579077025,
+    "PapalexiSatija2021_eccite_RNA|coexpr|TRRUST v2": 0.00484085044278262,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.0027130693694683767,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.004642363143312481,
+    "ReplogleWeissman2022_K562_essential|TRRUST v2": 0.001688132052113591,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ENCODE": 0.011714708982738882,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.007476730457220747,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": 0.0032865005218499273,
+    "ReplogleWeissman2022_rpe1|ChEA3 ENCODE": 0.018948870186366092,
+    "ReplogleWeissman2022_rpe1|coexpr|ChEA3 ENCODE": 0.00030920750513323286,
+    "ReplogleWeissman2022_rpe1|ChEA3 ReMap": 0.0009477484476862587,
+    "ReplogleWeissman2022_rpe1|coexpr|ChEA3 ReMap": 0.006992846654550248,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.004282902940923202,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": 0.0013251750219992525,
+    "ReplogleWeissman2022_rpe1|TRRUST v2": -0.0009133513997779473,
+    "ReplogleWeissman2022_rpe1|coexpr|TRRUST v2": 0.0004281334686460732,
+    "TianKampmann2021_CRISPRa|CollecTRI": 0.0024815222594338627,
+    "TianKampmann2021_CRISPRi|CollecTRI": -0.0024525452741366183,
+    "TianKampmann2021_CRISPRi|coexpr|CollecTRI": -0.002102181663545823,
+    "XuCao2023|ChEA3 ReMap": 0.00448681656283516,
+    "XuCao2023|coexpr|ChEA3 ReMap": 0.0037137501955899995,
+    "XuCao2023|CollecTRI": 0.0035924848830808536,
+    "XuCao2023|coexpr|CollecTRI": 0.0006139056445770894,
+    "XuCao2023|TRRUST v2": 0.004016913476862409,
+    "XuCao2023|coexpr|TRRUST v2": -0.0017431888673177197
+   },
+   "per_resource": {
+    "ChEA3 ReMap": 0.003039495573870593,
+    "CollecTRI": 0.0028945444987111763,
+    "coexpr|CollecTRI": 0.004318579931972781,
+    "TRRUST v2": 0.001177777777777787,
+    "ChEA3 ENCODE": 0.016267129629629618,
+    "coexpr|ChEA3 ENCODE": 0.007750000000000062,
+    "coexpr|ChEA3 ReMap": 0.009480208333333365,
+    "coexpr|TRRUST v2": 0.0014895833333333497
+   }
+  },
+  {
+   "rule": "measured",
+   "keep": 0.25,
+   "n_datasets": 10,
+   "n_pert": 2151,
+   "heldout_corr": 0.5334825819115463,
+   "ceiling": 0.8341337552183329,
+   "db": {
+    "name": "ChEA3 ENCODE",
+    "mean": 0.023384659090909116,
+    "lo": null,
+    "hi": null,
+    "frac": null,
+    "n": 2
+   },
+   "coexpr": {
+    "name": "coexpr|CollecTRI",
+    "mean": 0.011474828296703266,
+    "lo": -0.0005503434065934343,
+    "hi": 0.024515453296703293,
+    "frac": 0.013140462006447655,
+    "frac_lo": -0.0006426905213930223,
+    "frac_hi": 0.02735256224903783,
+    "n": 4
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_hepg2|CollecTRI": 0.01456186861178347,
+    "NadigOConner2024_hepg2|coexpr|CollecTRI": 0.036567503926076196,
+    "NadigOConner2024_jurkat|ChEA3 ENCODE": 0.048433755911114186,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ENCODE": -0.007275673744210767,
+    "NadigOConner2024_jurkat|ChEA3 ReMap": 0.003907306270039198,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ReMap": -0.007124097207873127,
+    "NadigOConner2024_jurkat|CollecTRI": 0.007075161659428172,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": 0.017279725142500472,
+    "NadigOConner2024_jurkat|TRRUST v2": 0.005810433892946127,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.0009479286579166936,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ENCODE": 0.010603657042065387,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ENCODE": -0.01371857321614223,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.008106945658430365,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": 0.0014824530233568472,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": 0.0014042964864110835,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": -0.0002922627820772853,
+    "ReplogleWeissman2022_K562_gwps|TRRUST v2": -0.0009652612443747347,
+    "ReplogleWeissman2022_K562_gwps|coexpr|TRRUST v2": 0.003106092048937704,
+    "ReplogleWeissman2022_rpe1|ChEA3 ReMap": 0.0004988265236435933,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.00038383729254391004,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": -0.0009931182607087594,
+    "ReplogleWeissman2022_rpe1|TRRUST v2": -0.0002720871947146872,
+    "TianKampmann2021_CRISPRi|CollecTRI": -0.003253295524687517
+   },
+   "per_resource": {
+    "CollecTRI": 0.0032173406454656015,
+    "coexpr|CollecTRI": 0.011474828296703266,
+    "ChEA3 ENCODE": 0.023384659090909116,
+    "coexpr|ChEA3 ENCODE": -0.007416666666666655,
+    "ChEA3 ReMap": 0.002966861598440562,
+    "coexpr|ChEA3 ReMap": -0.0024602272727272667,
+    "TRRUST v2": 0.0013067129629629932,
+    "coexpr|TRRUST v2": 0.0019999999999998908
+   }
+  },
+  {
+   "rule": "measured",
+   "keep": 0.1,
+   "n_datasets": 7,
+   "n_pert": 1217,
+   "heldout_corr": 0.5648977249313029,
+   "ceiling": 0.8496830036583211,
+   "db": {
+    "name": "ChEA3 ReMap",
+    "mean": 0.00597321428571429,
+    "lo": null,
+    "hi": null,
+    "frac": null,
+    "n": 1
+   },
+   "coexpr": {
+    "name": "coexpr|CollecTRI",
+    "mean": 0.006111458333333347,
+    "lo": -0.0005999999999999894,
+    "hi": 0.018072916666666675,
+    "frac": 0.006878245569676475,
+    "frac_lo": -0.0007559034643553395,
+    "frac_hi": 0.020535199723356264,
+    "n": 4
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_jurkat|CollecTRI": 0.0158567448305465,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": 0.02745346866184156,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.001115416274605338,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.0015713205455750205,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ENCODE": -0.000586376396445361,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ENCODE": -0.024323761630325617,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.007783448595673445,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": -0.02144617375888107,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": -0.0019455389696875294,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": -0.0012921998366110586,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.00036893991472736215,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": -0.0002196070920996203
+   },
+   "per_resource": {
+    "CollecTRI": 0.003466319444444449,
+    "coexpr|CollecTRI": 0.006111458333333347,
+    "ChEA3 ENCODE": -0.00045000000000000595,
+    "coexpr|ChEA3 ENCODE": -0.018666666666666554,
+    "ChEA3 ReMap": 0.00597321428571429,
+    "coexpr|ChEA3 ReMap": -0.016458333333333408
+   }
+  },
+  {
+   "rule": "measured",
+   "keep": 0.05,
+   "n_datasets": 5,
+   "n_pert": 789,
+   "heldout_corr": 0.7509998924765264,
+   "ceiling": 0.9261724867773786,
+   "db": {
+    "name": "CollecTRI",
+    "mean": 0.0044431818181818045,
+    "lo": 0.0007717803030302395,
+    "hi": 0.010651515151515134,
+    "frac": 0.004885107261003657,
+    "frac_lo": 0.0008824099669561023,
+    "frac_hi": 0.011784411201692341,
+    "n": 4
+   },
+   "coexpr": {
+    "name": "coexpr|CollecTRI",
+    "mean": 0.0059444444444444605,
+    "lo": -0.0009444444444444144,
+    "hi": 0.017510416666666737,
+    "frac": 0.006492018014562799,
+    "frac_lo": -0.0011170792281030195,
+    "frac_hi": 0.01933686473941961,
+    "n": 4
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_jurkat|CollecTRI": 0.015341063220529801,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": 0.025898106726111876,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.0024345458895726198,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.0023041237883453603,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": -0.001350476720845737,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": -0.018350595442077886,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": 0.0011144551451799662,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": -0.0018872972355488452,
+    "ReplogleWeissman2022_K562_gwps|TRRUST v2": -0.0005560786497598074,
+    "ReplogleWeissman2022_K562_gwps|coexpr|TRRUST v2": -0.0016935122515416721,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.0006503647887322384,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": -0.0003468612206571938
+   },
+   "per_resource": {
+    "CollecTRI": 0.0044431818181818045,
+    "coexpr|CollecTRI": 0.0059444444444444605,
+    "ChEA3 ReMap": -0.0011130952380953851,
+    "coexpr|ChEA3 ReMap": -0.015125,
+    "TRRUST v2": -0.00045833333333322734,
+    "coexpr|TRRUST v2": -0.001395833333333374
+   }
+  },
+  {
+   "rule": "practical",
+   "keep": 1.0,
+   "n_datasets": 15,
+   "n_pert": 2757,
+   "heldout_corr": 0.3762348623751754,
+   "ceiling": 0.7394319941933905,
+   "db": {
+    "name": "ChEA3 ENCODE",
+    "mean": 0.003978154761904773,
+    "lo": -0.0014495238095237895,
+    "hi": 0.010519821428571474,
+    "frac": 0.005062068537816459,
+    "frac_lo": -0.0031691318882001397,
+    "frac_hi": 0.014041409590375064,
+    "n": 5
+   },
+   "coexpr": {
+    "name": "coexpr|ChEA3 ReMap",
+    "mean": 0.007402083333333351,
+    "lo": 0.002720833333333339,
+    "hi": 0.013400000000000065,
+    "frac": 0.011637976100915541,
+    "frac_lo": 0.005814357387289179,
+    "frac_hi": 0.01856213723446466,
+    "n": 4
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_hepg2|ChEA3 ENCODE": -0.0021039275635698043,
+    "NadigOConner2024_hepg2|ChEA3 ReMap": 0.0031337779925846017,
+    "NadigOConner2024_hepg2|CollecTRI": -0.0011456822768589037,
+    "NadigOConner2024_hepg2|coexpr|CollecTRI": 0.005117661641115938,
+    "NadigOConner2024_hepg2|TRRUST v2": -0.0033801839234531643,
+    "NadigOConner2024_jurkat|ChEA3 ReMap": -0.0032264676035833467,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ReMap": 0.012439744169120193,
+    "NadigOConner2024_jurkat|CollecTRI": 0.0009710963441937925,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": -0.00040786046456136384,
+    "PapalexiSatija2021_eccite_RNA|ChEA3 ENCODE": 0.02218791538102111,
+    "PapalexiSatija2021_eccite_RNA|coexpr|ChEA3 ENCODE": 0.025003460908221503,
+    "PapalexiSatija2021_eccite_RNA|ChEA3 ReMap": 0.009585840537051919,
+    "PapalexiSatija2021_eccite_RNA|coexpr|ChEA3 ReMap": 0.02187114191499775,
+    "PapalexiSatija2021_eccite_RNA|CollecTRI": 0.005848125526583365,
+    "PapalexiSatija2021_eccite_RNA|coexpr|CollecTRI": 0.00789270931575654,
+    "PapalexiSatija2021_eccite_RNA|TRRUST v2": 0.0017537313626215982,
+    "PapalexiSatija2021_eccite_RNA|coexpr|TRRUST v2": 0.0045882964146971884,
+    "ReplogleWeissman2022_K562_essential|ChEA3 ENCODE": 0.008610405729944367,
+    "ReplogleWeissman2022_K562_essential|ChEA3 ReMap": 0.007939215973712808,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.002287524271239002,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": -0.00035157558659759295,
+    "ReplogleWeissman2022_K562_essential|TRRUST v2": 6.3922833926657e-05,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ENCODE": -0.008253753455547717,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.0018299545258067527,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": 0.003605895126678841,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": 0.003658834504035634,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": 0.004917129718198594,
+    "ReplogleWeissman2022_K562_gwps|TRRUST v2": 0.003329306580030542,
+    "ReplogleWeissman2022_rpe1|ChEA3 ReMap": 0.006857846745577762,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.0011588102895272096,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": -0.0014587595766878748,
+    "ReplogleWeissman2022_rpe1|TRRUST v2": 0.002459211546906495,
+    "TianKampmann2021_CRISPRa|CollecTRI": -0.00048430468722725586,
+    "TianKampmann2021_CRISPRa|coexpr|CollecTRI": 0.0009461143479987495,
+    "TianKampmann2021_CRISPRa|TRRUST v2": 0.0015647275755364754,
+    "TianKampmann2021_CRISPRi|CollecTRI": -0.0010931294348409367,
+    "TianKampmann2021_CRISPRi|coexpr|CollecTRI": -0.0012721764974439641,
+    "XuCao2023|ChEA3 ENCODE": 0.004869702597234342,
+    "XuCao2023|coexpr|ChEA3 ENCODE": -0.02991518045326994,
+    "XuCao2023|ChEA3 ReMap": 0.003264571381788826,
+    "XuCao2023|coexpr|ChEA3 ReMap": 0.008635123192865374,
+    "XuCao2023|CollecTRI": 0.0026020552298636674,
+    "XuCao2023|coexpr|CollecTRI": 0.0011827282640123205,
+    "XuCao2023|TRRUST v2": 0.0009051491816420796,
+    "XuCao2023|coexpr|TRRUST v2": -0.0007422223289467681
+   },
+   "per_resource": {
+    "ChEA3 ENCODE": 0.003978154761904773,
+    "ChEA3 ReMap": 0.0028390834364048372,
+    "CollecTRI": 0.0009492350242350758,
+    "coexpr|CollecTRI": 0.0011445987654320848,
+    "TRRUST v2": 0.0005198412698412813,
+    "coexpr|ChEA3 ReMap": 0.007402083333333351,
+    "coexpr|ChEA3 ENCODE": 0.0025699404761904965,
+    "coexpr|TRRUST v2": 0.0015642857142856292
+   }
+  },
+  {
+   "rule": "practical",
+   "keep": 0.5,
+   "n_datasets": 14,
+   "n_pert": 2368,
+   "heldout_corr": 0.4591967159442448,
+   "ceiling": 0.7933365491517178,
+   "db": {
+    "name": "ChEA3 ENCODE",
+    "mean": 0.005740277777777729,
+    "lo": -0.0038571428571428923,
+    "hi": 0.015690476190476144,
+    "frac": 0.007926202661245552,
+    "frac_lo": -0.005292800021125809,
+    "frac_hi": 0.017806469155312192,
+    "n": 3
+   },
+   "coexpr": {
+    "name": "coexpr|ChEA3 ReMap",
+    "mean": 0.014322470238095256,
+    "lo": 0.005197916666666663,
+    "hi": 0.025490625000000003,
+    "frac": 0.018645539983172057,
+    "frac_lo": 0.008560458925260295,
+    "frac_hi": 0.03191698088381846,
+    "n": 4
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_hepg2|ChEA3 ReMap": 0.004456752294343231,
+    "NadigOConner2024_hepg2|coexpr|ChEA3 ReMap": 0.0381252980629835,
+    "NadigOConner2024_hepg2|CollecTRI": 0.0101102949602125,
+    "NadigOConner2024_hepg2|coexpr|CollecTRI": 0.026566256863555498,
+    "NadigOConner2024_hepg2|TRRUST v2": 2.640256098547794e-05,
+    "NadigOConner2024_hepg2|coexpr|TRRUST v2": 0.010613829516149186,
+    "NadigOConner2024_jurkat|ChEA3 ENCODE": -0.005292800021125809,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ENCODE": 0.0063121540992682615,
+    "NadigOConner2024_jurkat|ChEA3 ReMap": 0.002663329842280076,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ReMap": 0.017626330934551505,
+    "NadigOConner2024_jurkat|CollecTRI": 0.007859405919309425,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": 0.016790482371544534,
+    "NadigOConner2024_jurkat|TRRUST v2": 0.0010863308685334847,
+    "NadigOConner2024_jurkat|coexpr|TRRUST v2": 0.008862172874878872,
+    "PapalexiSatija2021_eccite_RNA|ChEA3 ENCODE": 0.017806469155312192,
+    "PapalexiSatija2021_eccite_RNA|coexpr|ChEA3 ENCODE": 0.013788529908885877,
+    "PapalexiSatija2021_eccite_RNA|ChEA3 ReMap": 0.008151728624117215,
+    "PapalexiSatija2021_eccite_RNA|coexpr|ChEA3 ReMap": 0.013292029346323323,
+    "PapalexiSatija2021_eccite_RNA|CollecTRI": 0.00652543596511067,
+    "PapalexiSatija2021_eccite_RNA|coexpr|CollecTRI": 0.006695664729417948,
+    "PapalexiSatija2021_eccite_RNA|TRRUST v2": 0.001979247140556266,
+    "PapalexiSatija2021_eccite_RNA|coexpr|TRRUST v2": 0.0035322468593751238,
+    "ReplogleWeissman2022_K562_essential|ChEA3 ReMap": -0.0062509604139379974,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.0017372444568991676,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.00027296770366531183,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ENCODE": 0.011264938849550273,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ENCODE": 0.04103469604128573,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.0021981676141662426,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": 0.005538501588829892,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": 0.0005793848340867896,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": -0.001314097661619512,
+    "ReplogleWeissman2022_K562_gwps|TRRUST v2": 0.002718221903371958,
+    "ReplogleWeissman2022_K562_gwps|coexpr|TRRUST v2": -0.0016727519405365357,
+    "ReplogleWeissman2022_rpe1|ChEA3 ReMap": 0.011106342132273501,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.003544508841519081,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": -0.0029912824161639935,
+    "ReplogleWeissman2022_rpe1|TRRUST v2": 0.001071072090948992,
+    "TianKampmann2021_CRISPRa|CollecTRI": -0.0010135802229792104,
+    "TianKampmann2021_CRISPRi|CollecTRI": 0.00018620463098135924,
+    "XuCao2023|CollecTRI": -0.0003544516463628042,
+    "XuCao2023|coexpr|CollecTRI": 0.002791306715107378
+   },
+   "per_resource": {
+    "ChEA3 ReMap": 0.003085454476079432,
+    "coexpr|ChEA3 ReMap": 0.014322470238095256,
+    "CollecTRI": 0.0025998340352410554,
+    "coexpr|CollecTRI": 0.0053439484126984104,
+    "TRRUST v2": 0.0009563095238095176,
+    "coexpr|TRRUST v2": 0.004286458333333354,
+    "ChEA3 ENCODE": 0.005740277777777729,
+    "coexpr|ChEA3 ENCODE": 0.012124999999999922
+   }
+  },
+  {
+   "rule": "practical",
+   "keep": 0.25,
+   "n_datasets": 10,
+   "n_pert": 2151,
+   "heldout_corr": 0.4650719220293942,
+   "ceiling": 0.7967931383305216,
+   "db": {
+    "name": "ChEA3 ENCODE",
+    "mean": 0.017776785714285676,
+    "lo": null,
+    "hi": null,
+    "frac": null,
+    "n": 2
+   },
+   "coexpr": {
+    "name": "coexpr|ChEA3 ENCODE",
+    "mean": 0.010000000000000009,
+    "lo": null,
+    "hi": null,
+    "frac": null,
+    "n": 2
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_hepg2|CollecTRI": 0.01921045691780537,
+    "NadigOConner2024_jurkat|ChEA3 ENCODE": 0.030511455490342853,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ENCODE": 0.02486455925033907,
+    "NadigOConner2024_jurkat|ChEA3 ReMap": 0.006464077013086827,
+    "NadigOConner2024_jurkat|coexpr|ChEA3 ReMap": 0.0255286767516837,
+    "NadigOConner2024_jurkat|CollecTRI": 0.009036827963750006,
+    "NadigOConner2024_jurkat|coexpr|CollecTRI": 0.029582449979890714,
+    "NadigOConner2024_jurkat|TRRUST v2": 0.0031611993063999934,
+    "NadigOConner2024_jurkat|coexpr|TRRUST v2": 0.007119339614413332,
+    "ReplogleWeissman2022_K562_essential|ChEA3 ReMap": 0.0068092826217940735,
+    "ReplogleWeissman2022_K562_essential|coexpr|ChEA3 ReMap": -0.029895010644744837,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.0003649584583933513,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.001989725441433379,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ENCODE": 0.019414735537729464,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ENCODE": 0.0008350423887196445,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.004198407565506695,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": 0.0002226779703252818,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": 0.0016807904490893247,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": 0.0013337482597605098,
+    "ReplogleWeissman2022_K562_gwps|TRRUST v2": -0.00014165897665784817,
+    "ReplogleWeissman2022_K562_gwps|coexpr|TRRUST v2": 0.0005666359066311145,
+    "ReplogleWeissman2022_rpe1|ChEA3 ReMap": 0.0018461460620830855,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.00020490701011288798,
+    "ReplogleWeissman2022_rpe1|coexpr|CollecTRI": -0.0007403091978277789,
+    "TianKampmann2021_CRISPRa|CollecTRI": -0.0004671138977053442
+   },
+   "per_resource": {
+    "CollecTRI": 0.004202096514596475,
+    "ChEA3 ENCODE": 0.017776785714285676,
+    "coexpr|ChEA3 ENCODE": 0.010000000000000009,
+    "ChEA3 ReMap": 0.0037552083333333847,
+    "coexpr|ChEA3 ReMap": -0.001733333333333309,
+    "coexpr|CollecTRI": 0.006254861111111162,
+    "TRRUST v2": 0.001197172619047615,
+    "coexpr|TRRUST v2": 0.002961309523809519
+   }
+  },
+  {
+   "rule": "practical",
+   "keep": 0.1,
+   "n_datasets": 7,
+   "n_pert": 1217,
+   "heldout_corr": 0.4615792364072814,
+   "ceiling": 0.7947434323902007,
+   "db": {
+    "name": "CollecTRI",
+    "mean": 0.004881635154061606,
+    "lo": 0.00016327030812315901,
+    "hi": 0.013677083333333381,
+    "frac": 0.005954671394708377,
+    "frac_lo": 0.00017580163768920185,
+    "frac_hi": 0.016794465427045897,
+    "n": 4
+   },
+   "coexpr": {
+    "name": "coexpr|CollecTRI",
+    "mean": 0.00016590909090904993,
+    "lo": null,
+    "hi": null,
+    "frac": null,
+    "n": 2
+   },
+   "frac_by_ds_res": {
+    "NadigOConner2024_jurkat|CollecTRI": 0.022272248341794636,
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.0011948339616604689,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.0019450785422378564,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ENCODE": 0.005414550929842588,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ENCODE": -0.004960212168216151,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.004356650216991148,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": -0.011460591055890808,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": -9.513407421276939e-06,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": -0.0019862068831873496,
+    "ReplogleWeissman2022_K562_gwps|TRRUST v2": -0.0010037135210978084,
+    "ReplogleWeissman2022_K562_gwps|coexpr|TRRUST v2": -0.0016631299622840692,
+    "ReplogleWeissman2022_rpe1|CollecTRI": 0.00036111668279968065
+   },
+   "per_resource": {
+    "CollecTRI": 0.004881635154061606,
+    "coexpr|CollecTRI": 0.00016590909090904993,
+    "ChEA3 ENCODE": 0.003866071428571427,
+    "coexpr|ChEA3 ENCODE": -0.0035416666666667207,
+    "ChEA3 ReMap": 0.0031107142857143,
+    "coexpr|ChEA3 ReMap": -0.008183035714285691,
+    "TRRUST v2": -0.0007166666666666432,
+    "coexpr|TRRUST v2": -0.001187499999999897
+   }
+  },
+  {
+   "rule": "practical",
+   "keep": 0.05,
+   "n_datasets": 5,
+   "n_pert": 789,
+   "heldout_corr": 0.6290941131844152,
+   "ceiling": 0.8788195737254687,
+   "db": {
+    "name": "ChEA3 ReMap",
+    "mean": 0.0035929487179489072,
+    "lo": null,
+    "hi": null,
+    "frac": null,
+    "n": 1
+   },
+   "coexpr": {
+    "name": "coexpr|CollecTRI",
+    "mean": -0.00031249999999999334,
+    "lo": null,
+    "hi": null,
+    "frac": null,
+    "n": 2
+   },
+   "frac_by_ds_res": {
+    "ReplogleWeissman2022_K562_essential|CollecTRI": 0.0005521758702690563,
+    "ReplogleWeissman2022_K562_essential|coexpr|CollecTRI": 0.0008282638054033392,
+    "ReplogleWeissman2022_K562_gwps|ChEA3 ReMap": 0.004657043207602413,
+    "ReplogleWeissman2022_K562_gwps|coexpr|ChEA3 ReMap": -0.0011862195885299393,
+    "ReplogleWeissman2022_K562_gwps|CollecTRI": 0.0008641079279046781,
+    "ReplogleWeissman2022_K562_gwps|coexpr|CollecTRI": -0.0017822226013036145
+   },
+   "per_resource": {
+    "CollecTRI": 0.0005833333333333801,
+    "coexpr|CollecTRI": -0.00031249999999999334,
+    "ChEA3 ReMap": 0.0035929487179489072,
+    "coexpr|ChEA3 ReMap": -0.0009151785714285321
+   }
+  }
+ ]
+}

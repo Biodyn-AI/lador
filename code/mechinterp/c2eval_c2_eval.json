@@ -1,0 +1,192 @@
+{
+  "softmax+bilinear": {
+    "file": "scratch_bilinear_softmax_bilinear_s20260713.pt",
+    "best_val_corr_train": 0.7346471744950652,
+    "best_step": 15000,
+    "capability": 0.7339155933291268,
+    "faithfulness": {
+      "median_rho": -0.012717213858153456,
+      "ci_lo": -0.026368583348449125,
+      "ci_hi": 0.008884590966805423,
+      "n_source_genes": 150,
+      "pct_positive": 44.666666666666664
+    },
+    "faithfulness_wronggene": {
+      "median_rho": 0.0145165971340468,
+      "ci_lo": -0.0015822601124614545,
+      "ci_hi": 0.036264148376564394,
+      "n_source_genes": 150,
+      "pct_positive": 54.666666666666664
+    },
+    "interaction": [
+      {
+        "layer": 0,
+        "eff_rank": 364.6075586978066,
+        "top2_mass": 0.020233039130688534,
+        "dim": 512
+      },
+      {
+        "layer": 1,
+        "eff_rank": 356.6209805651324,
+        "top2_mass": 0.022334113710791696,
+        "dim": 512
+      },
+      {
+        "layer": 2,
+        "eff_rank": 344.05117870620825,
+        "top2_mass": 0.024956986706730022,
+        "dim": 512
+      },
+      {
+        "layer": 3,
+        "eff_rank": 328.88563526277005,
+        "top2_mass": 0.025020963665183544,
+        "dim": 512
+      },
+      {
+        "layer": 4,
+        "eff_rank": 303.43339693920785,
+        "top2_mass": 0.027330122243949498,
+        "dim": 512
+      },
+      {
+        "layer": 5,
+        "eff_rank": 283.46807001957785,
+        "top2_mass": 0.04089496220043891,
+        "dim": 512
+      },
+      {
+        "layer": 6,
+        "eff_rank": 299.67316551692767,
+        "top2_mass": 0.047496813258754586,
+        "dim": 512
+      },
+      {
+        "layer": 7,
+        "eff_rank": 249.88683135831403,
+        "top2_mass": 0.1581648812731961,
+        "dim": 512
+      }
+    ]
+  },
+  "sqnorm+bilinear": {
+    "file": "scratch_bilinear_sqnorm_bilinear_s20260713.pt",
+    "best_val_corr_train": 0.7284828714624539,
+    "best_step": 15000,
+    "capability": 0.727561505137157,
+    "faithfulness": {
+      "median_rho": -0.02368946127335389,
+      "ci_lo": -0.05013604208235081,
+      "ci_hi": -0.0007872301832033376,
+      "n_source_genes": 150,
+      "pct_positive": 42.0
+    },
+    "faithfulness_wronggene": {
+      "median_rho": 0.007966624342463268,
+      "ci_lo": -0.016755033557046977,
+      "ci_hi": 0.036252494104843096,
+      "n_source_genes": 150,
+      "pct_positive": 52.0
+    },
+    "interaction": [
+      {
+        "layer": 0,
+        "eff_rank": 355.99476759356725,
+        "top2_mass": 0.0223274770331003,
+        "dim": 512
+      },
+      {
+        "layer": 1,
+        "eff_rank": 335.1491867514045,
+        "top2_mass": 0.026408620430157934,
+        "dim": 512
+      },
+      {
+        "layer": 2,
+        "eff_rank": 308.97414391220735,
+        "top2_mass": 0.029178783229239627,
+        "dim": 512
+      },
+      {
+        "layer": 3,
+        "eff_rank": 275.8896236678267,
+        "top2_mass": 0.03595762394408799,
+        "dim": 512
+      },
+      {
+        "layer": 4,
+        "eff_rank": 228.60341956160752,
+        "top2_mass": 0.05577371954186674,
+        "dim": 512
+      },
+      {
+        "layer": 5,
+        "eff_rank": 236.172970092167,
+        "top2_mass": 0.07044749430682976,
+        "dim": 512
+      },
+      {
+        "layer": 6,
+        "eff_rank": 290.53698509558484,
+        "top2_mass": 0.08849255861259442,
+        "dim": 512
+      },
+      {
+        "layer": 7,
+        "eff_rank": 341.96542518834025,
+        "top2_mass": 0.07130555950552656,
+        "dim": 512
+      }
+    ]
+  },
+  "softmax+gelu": {
+    "file": "scratch_gelu_softmax_gelu_s20260713.pt",
+    "best_val_corr_train": 0.7284989215900277,
+    "best_step": 15000,
+    "capability": 0.7278762696256468,
+    "faithfulness": {
+      "median_rho": -0.04835116996190821,
+      "ci_lo": -0.07829856702339924,
+      "ci_hi": -0.024592780700163252,
+      "n_source_genes": 150,
+      "pct_positive": 35.333333333333336
+    },
+    "faithfulness_wronggene": {
+      "median_rho": -0.0019807727190277527,
+      "ci_lo": -0.030799927444222747,
+      "ci_hi": 0.026473517141302368,
+      "n_source_genes": 150,
+      "pct_positive": 48.66666666666667
+    },
+    "interaction": null
+  },
+  "sqnorm+gelu": {
+    "file": "scratch_gelu_sqnorm_gelu_s20260713.pt",
+    "best_val_corr_train": 0.7236947680966196,
+    "best_step": 15000,
+    "capability": 0.7226124845455069,
+    "faithfulness": {
+      "median_rho": -0.012757119535643027,
+      "ci_lo": -0.03048086341374932,
+      "ci_hi": -0.001081081081081081,
+      "n_source_genes": 150,
+      "pct_positive": 41.333333333333336
+    },
+    "faithfulness_wronggene": {
+      "median_rho": -0.0021494649011427535,
+      "ci_lo": -0.02346272446943588,
+      "ci_hi": 0.019521131870125157,
+      "n_source_genes": 150,
+      "pct_positive": 48.66666666666667
+    },
+    "interaction": null
+  },
+  "falsifier": {
+    "arm1_median_rho": -0.04835116996190821,
+    "arm4_ci": [
+      -0.05013604208235081,
+      -0.0007872301832033376
+    ],
+    "fires": true
+  }
+}

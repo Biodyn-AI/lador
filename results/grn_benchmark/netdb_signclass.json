@@ -1,0 +1,242 @@
+{
+ "papalexi|SIGNOR": {
+  "n_pert": 7,
+  "n_act_edges": 32,
+  "n_inh_edges": 12,
+  "activation": [
+   0.6569444444444444,
+   0.40138888888888885,
+   0.9
+  ],
+  "inhibition": [
+   0.5,
+   0.16666666666666666,
+   0.7500000000000001
+  ],
+  "odds_ratio": 0.5221987315010571
+ },
+ "papalexi|DoRothEA level A": {
+  "n_pert": 9,
+  "n_act_edges": 186,
+  "n_inh_edges": 18,
+  "activation": [
+   0.7781118285355574,
+   0.6284821989059278,
+   0.9052032889426955
+  ],
+  "inhibition": [
+   0.36166666666666664,
+   0.06666666666666667,
+   0.6566666666666666
+  ],
+  "odds_ratio": 0.1615671610043275
+ },
+ "papalexi|OmniPath signed causal": {
+  "n_pert": 14,
+  "n_act_edges": 210,
+  "n_inh_edges": 82,
+  "activation": [
+   0.5969700273271702,
+   0.4008863160648874,
+   0.7816725718065003
+  ],
+  "inhibition": [
+   0.49936507936507935,
+   0.31206349206349204,
+   0.6921468253968249
+  ],
+  "odds_ratio": 0.6734135454151687
+ },
+ "norman|SIGNOR": {
+  "n_pert": 15,
+  "n_act_edges": 55,
+  "n_inh_edges": 52,
+  "activation": [
+   0.6266483516483516,
+   0.4171245421245421,
+   0.8238095238095238
+  ],
+  "inhibition": [
+   0.6975,
+   0.5658333333333334,
+   0.8333749999999998
+  ],
+  "odds_ratio": 1.3737667617146314
+ },
+ "norman|DoRothEA level A": {
+  "n_pert": 12,
+  "n_act_edges": 124,
+  "n_inh_edges": 17,
+  "activation": [
+   0.6116807620484092,
+   0.4907294023378583,
+   0.746495333710407
+  ],
+  "inhibition": [
+   0.5833333333333333,
+   0.31666666666666665,
+   0.8333333333333333
+  ],
+  "odds_ratio": 0.8887755948244161
+ },
+ "norman|OmniPath signed causal": {
+  "n_pert": 29,
+  "n_act_edges": 202,
+  "n_inh_edges": 92,
+  "activation": [
+   0.49980055622613273,
+   0.3804908210335359,
+   0.6204053674410067
+  ],
+  "inhibition": [
+   0.651058201058201,
+   0.49627976190476203,
+   0.7936706349206347
+  ],
+  "odds_ratio": 1.8672965185505381
+ },
+ "dixit7|SIGNOR": {
+  "n_pert": 4,
+  "n_act_edges": 14,
+  "n_inh_edges": 3,
+  "activation": [
+   0.55,
+   0.15,
+   0.9
+  ],
+  "inhibition": [
+   0.6666666666666666,
+   0.0,
+   1.0
+  ],
+  "odds_ratio": 1.6363636363636358
+ },
+ "dixit7|DoRothEA level A": {
+  "n_pert": 7,
+  "n_act_edges": 130,
+  "n_inh_edges": 23,
+  "activation": [
+   0.5752301069071255,
+   0.41926762046327265,
+   0.7370486656200941
+  ],
+  "inhibition": [
+   0.5694444444444444,
+   0.27708333333333335,
+   0.8472222222222222
+  ],
+  "odds_ratio": 0.9766394917548555
+ },
+ "dixit7|OmniPath signed causal": {
+  "n_pert": 7,
+  "n_act_edges": 65,
+  "n_inh_edges": 14,
+  "activation": [
+   0.40464798359535203,
+   0.21428571428571427,
+   0.5767259056732741
+  ],
+  "inhibition": [
+   0.4333333333333333,
+   0.1,
+   0.7666666666666666
+  ],
+  "odds_ratio": 1.1250993640699523
+ },
+ "dixit13|SIGNOR": {
+  "n_pert": 4,
+  "n_act_edges": 15,
+  "n_inh_edges": 2,
+  "activation": [
+   0.375,
+   0.125,
+   0.55
+  ],
+  "inhibition": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "odds_ratio": null
+ },
+ "dixit13|DoRothEA level A": {
+  "n_pert": 7,
+  "n_act_edges": 130,
+  "n_inh_edges": 20,
+  "activation": [
+   0.5323646850044365,
+   0.43714205049608773,
+   0.6376216020004839
+  ],
+  "inhibition": [
+   0.4166666666666667,
+   0.16666666666666666,
+   0.625
+  ],
+  "odds_ratio": 0.62743685748811
+ },
+ "dixit13|OmniPath signed causal": {
+  "n_pert": 7,
+  "n_act_edges": 66,
+  "n_inh_edges": 12,
+  "activation": [
+   0.4761904761904762,
+   0.27380952380952384,
+   0.6547619047619048
+  ],
+  "inhibition": [
+   0.5666666666666667,
+   0.2333333333333333,
+   0.9
+  ],
+  "odds_ratio": 1.4384615384615382
+ },
+ "shifrut|SIGNOR": {
+  "n_pert": 2,
+  "n_act_edges": 5,
+  "n_inh_edges": 2,
+  "activation": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "inhibition": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "odds_ratio": null
+ },
+ "shifrut|DoRothEA level A": {
+  "n_pert": 1,
+  "n_act_edges": 2,
+  "n_inh_edges": 1,
+  "activation": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "inhibition": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "odds_ratio": null
+ },
+ "shifrut|OmniPath signed causal": {
+  "n_pert": 7,
+  "n_act_edges": 23,
+  "n_inh_edges": 38,
+  "activation": [
+   0.5361111111111111,
+   0.3333333333333333,
+   0.7722222222222221
+  ],
+  "inhibition": [
+   0.6766666666666666,
+   0.5166666666666667,
+   0.86
+  ],
+  "odds_ratio": 1.8108541210405427
+ }
+}

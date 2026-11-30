@@ -1,0 +1,11 @@
+{
+ "dataset": "dixit_7_days",
+ "n_pert": 10,
+ "cell_split_r": 0.5319000950392783,
+ "cell_split_median": 0.5282251893223286,
+ "mismatched_r": 0.3212317859739024,
+ "ceiling": 0.7293148120251489,
+ "guide_split_r": 0.42936700853671106,
+ "n_guide_pairs": 10,
+ "ceiling_guide": 0.6552610232088515
+}

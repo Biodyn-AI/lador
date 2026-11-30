@@ -1,0 +1,137 @@
+{
+  "L1": {
+    "n_genes": 5192,
+    "n_tf": 336,
+    "n_target": 679,
+    "activation": {
+      "eff_rank": 1.596052664514313,
+      "sv1_best_term": "Cytosolic Large Ribosomal Subunit (GO:0022625)",
+      "sv1_best_OR": 40.94129206583149,
+      "sv1_best_p": 3.7423923637271497e-22,
+      "sv1_shuffle_emp_p": 0.0,
+      "tf_odds_ratio_sv1": 1.2159733777038269,
+      "tf_vs_target_auroc_sv2_7": 0.4949637071323375,
+      "marker_auroc": 0.5108090753424658,
+      "n_markers": 21
+    },
+    "weight_gauge": {
+      "eff_rank": 31.816149594420843,
+      "sv1_best_term": "Cell-Cell Junction (GO:0005911)",
+      "sv1_best_OR": 2.7483540599853695,
+      "sv1_best_p": 4.001558146465598e-05,
+      "sv1_shuffle_emp_p": 0.35,
+      "tf_odds_ratio_sv1": 1.1595819886276317,
+      "tf_vs_target_auroc_sv2_7": 0.5685794936531313,
+      "marker_auroc": 0.5388484589041096,
+      "n_markers": 21
+    }
+  },
+  "L5": {
+    "n_genes": 5192,
+    "n_tf": 336,
+    "n_target": 679,
+    "activation": {
+      "eff_rank": 2.1149385136074828,
+      "sv1_best_term": "Cytosolic Large Ribosomal Subunit (GO:0022625)",
+      "sv1_best_OR": 40.94129206583149,
+      "sv1_best_p": 3.7423923637271497e-22,
+      "sv1_shuffle_emp_p": 0.0,
+      "tf_odds_ratio_sv1": 1.1781938991241316,
+      "tf_vs_target_auroc_sv2_7": 0.5355126586717162,
+      "marker_auroc": 0.5310359589041096,
+      "n_markers": 21
+    },
+    "weight_gauge": {
+      "eff_rank": 31.883321931304582,
+      "sv1_best_term": "Cytosolic Small Ribosomal Subunit (GO:0022627)",
+      "sv1_best_OR": 8.591478924418604,
+      "sv1_best_p": 6.690502302299498e-09,
+      "sv1_shuffle_emp_p": 0.18999999999999995,
+      "tf_odds_ratio_sv1": 0.8075040783034257,
+      "tf_vs_target_auroc_sv2_7": 0.538309138088225,
+      "marker_auroc": 0.553617294520548,
+      "n_markers": 21
+    }
+  },
+  "L10": {
+    "n_genes": 5192,
+    "n_tf": 336,
+    "n_target": 679,
+    "activation": {
+      "eff_rank": 19.45830711079435,
+      "sv1_best_term": "Focal Adhesion (GO:0005925)",
+      "sv1_best_OR": 4.643454951600893,
+      "sv1_best_p": 4.364343555801988e-26,
+      "sv1_shuffle_emp_p": 0.0,
+      "tf_odds_ratio_sv1": 1.5925858290723156,
+      "tf_vs_target_auroc_sv2_7": 0.5837541202047829,
+      "marker_auroc": 0.511986301369863,
+      "n_markers": 21
+    },
+    "weight_gauge": {
+      "eff_rank": 31.885611459187437,
+      "sv1_best_term": "Azurophil Granule Membrane (GO:0035577)",
+      "sv1_best_OR": 2.7306299782766112,
+      "sv1_best_p": 0.0015510308242681235,
+      "sv1_shuffle_emp_p": 0.31999999999999995,
+      "tf_odds_ratio_sv1": 1.0516550097997275,
+      "tf_vs_target_auroc_sv2_7": 0.5322734764008696,
+      "marker_auroc": 0.5784460616438356,
+      "n_markers": 21
+    }
+  },
+  "L17": {
+    "n_genes": 5192,
+    "n_tf": 336,
+    "n_target": 679,
+    "activation": {
+      "eff_rank": 22.265634274116774,
+      "sv1_best_term": "Focal Adhesion (GO:0005925)",
+      "sv1_best_OR": 4.643454951600893,
+      "sv1_best_p": 4.364343555801988e-26,
+      "sv1_shuffle_emp_p": 0.0,
+      "tf_odds_ratio_sv1": 1.56978297477815,
+      "tf_vs_target_auroc_sv2_7": 0.5159285363629988,
+      "marker_auroc": 0.5249357876712328,
+      "n_markers": 21
+    },
+    "weight_gauge": {
+      "eff_rank": 31.89099494695923,
+      "sv1_best_term": "npBAF Complex (GO:0071564)",
+      "sv1_best_OR": 13.619698058950396,
+      "sv1_best_p": 7.546225751539107e-05,
+      "sv1_shuffle_emp_p": 0.0,
+      "tf_odds_ratio_sv1": 1.0516550097997275,
+      "tf_vs_target_auroc_sv2_7": 0.5832675853846693,
+      "marker_auroc": 0.4840539383561644,
+      "n_markers": 21
+    }
+  },
+  "L24": {
+    "n_genes": 5192,
+    "n_tf": 336,
+    "n_target": 679,
+    "activation": {
+      "eff_rank": 1.8803041461335552,
+      "sv1_best_term": "Cytosolic Large Ribosomal Subunit (GO:0022625)",
+      "sv1_best_OR": 40.94129206583149,
+      "sv1_best_p": 3.7423923637271497e-22,
+      "sv1_shuffle_emp_p": 0.0,
+      "tf_odds_ratio_sv1": 0.8075040783034257,
+      "tf_vs_target_auroc_sv2_7": 0.5145478294410548,
+      "marker_auroc": 0.5448416095890412,
+      "n_markers": 21
+    },
+    "weight_gauge": {
+      "eff_rank": 31.89235364498314,
+      "sv1_best_term": "Nuclear Inner Membrane (GO:0005637)",
+      "sv1_best_OR": 10.880114860014357,
+      "sv1_best_p": 0.0007229944514845594,
+      "sv1_shuffle_emp_p": 0.040000000000000036,
+      "tf_odds_ratio_sv1": 1.0170529752383706,
+      "tf_vs_target_auroc_sv2_7": 0.5158452556280244,
+      "marker_auroc": 0.53125,
+      "n_markers": 21
+    }
+  }
+}

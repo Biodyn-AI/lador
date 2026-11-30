@@ -1,0 +1,26 @@
+{
+ "scgpt": {
+  "real": {
+   "median_rho": -0.27905969240140094,
+   "mean_rho": -0.21454038044548782,
+   "ci_lo": -0.3245347951880615,
+   "ci_hi": -0.21434205116491556,
+   "n_source_genes": 200,
+   "frac_positive": 0.165
+  },
+  "permuted": {
+   "median_rho": 0.005322064869803564,
+   "mean_rho": -0.023170664091278576,
+   "ci_lo": -0.07251029254503855,
+   "ci_hi": 0.036892797319933,
+   "n_source_genes": 200,
+   "frac_positive": 0.505
+  },
+  "ceiling": 0.9851035480432466
+ },
+ "ours_reference": {
+  "real": -0.0354,
+  "permuted": -0.031,
+  "ceiling": 0.7689
+ }
+}

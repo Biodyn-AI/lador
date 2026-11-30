@@ -1,0 +1,156 @@
+{
+ "DatlingerBock2017.h5ad": {
+  "n_genes": 29,
+  "cell_split": 0.10096591371704186,
+  "mismatched": 0.053505389458054914,
+  "reliability_sb": 0.1834133327092105,
+  "ceiling_sb": 0.4282678282444416
+ },
+ "PapalexiSatija2021_eccite_arrayed_RNA.h5ad": {
+  "n_genes": 9,
+  "cell_split": 0.8801375622831686,
+  "mismatched": 0.5321362217277164,
+  "reliability_sb": 0.9362480490144163,
+  "ceiling_sb": 0.9675991158607041
+ },
+ "DixitRegev2016_K562_TFs_13_days.h5ad": {
+  "n_genes": 10,
+  "cell_split": 0.3263324394057175,
+  "mismatched": 0.2206120016881549,
+  "reliability_sb": 0.49208242173724637,
+  "ceiling_sb": 0.7014858670972968
+ },
+ "PapalexiSatija2021_eccite_RNA.h5ad": {
+  "n_genes": 24,
+  "cell_split": 0.48481501543971567,
+  "mismatched": 0.11429853919641149,
+  "reliability_sb": 0.6530308629673195,
+  "ceiling_sb": 0.8081032501898007
+ },
+ "TianKampmann2021_CRISPRa.h5ad": {
+  "n_genes": 97,
+  "cell_split": 0.31232466682228954,
+  "mismatched": 0.19017876984320561,
+  "reliability_sb": 0.47598688757190516,
+  "ceiling_sb": 0.6899180296034487
+ },
+ "WesselsSatija2023.h5ad": {
+  "n_genes": 161,
+  "cell_split": 0.7419441799917417,
+  "mismatched": 0.37270991788990787,
+  "reliability_sb": 0.851857583628494,
+  "ceiling_sb": 0.9229613120973673
+ },
+ "DixitRegev2016_K562_TFs_7_days.h5ad": {
+  "n_genes": 10,
+  "cell_split": 0.40257595151668013,
+  "mismatched": 0.1601653873604044,
+  "reliability_sb": 0.5740522658774425,
+  "ceiling_sb": 0.7576623693159391
+ },
+ "TianKampmann2021_CRISPRi.h5ad": {
+  "n_genes": 183,
+  "cell_split": 0.18131694998068892,
+  "mismatched": 0.15971638762901877,
+  "reliability_sb": 0.3069742628913483,
+  "ceiling_sb": 0.5540525813416524
+ },
+ "DixitRegev2016_K562_TFs_High_MOI.h5ad": {
+  "n_genes": 23,
+  "cell_split": 0.1738457893533425,
+  "mismatched": 0.058175321255651224,
+  "reliability_sb": 0.29619868458038606,
+  "ceiling_sb": 0.5442413844797049
+ },
+ "XuCao2023.h5ad": {
+  "n_genes": 181,
+  "cell_split": 0.2084077436539949,
+  "mismatched": 0.0899071093795988,
+  "reliability_sb": 0.3449295070284962,
+  "ceiling_sb": 0.587306995555558
+ },
+ "LiangWang2023.h5ad": {
+  "n_genes": 76,
+  "cell_split": 0.5962937184513727,
+  "mismatched": 0.04982009480723906,
+  "reliability_sb": 0.7470977446805475,
+  "ceiling_sb": 0.8643481617268284
+ },
+ "NormanWeissman2019_filtered.h5ad": {
+  "n_genes": 236,
+  "cell_split": 0.8017402874363855,
+  "mismatched": 0.27021412572264053,
+  "reliability_sb": 0.8899621027813563,
+  "ceiling_sb": 0.9433780275061299
+ },
+ "LaraAstiasoHuntly2023_invivo.h5ad": {
+  "n_genes": 37,
+  "cell_split": 0.9504654201066064,
+  "mismatched": 0.3966739316157716,
+  "reliability_sb": 0.9746037128457853,
+  "ceiling_sb": 0.9872201947112839
+ },
+ "NadigOConner2024_hepg2.h5ad": {
+  "n_genes": 1061,
+  "cell_split": 0.4644357475510282,
+  "mismatched": 0.07980645112233388,
+  "reliability_sb": 0.6342862748709909,
+  "ceiling_sb": 0.7964209156413403
+ },
+ "ShifrutMarson2018.h5ad": {
+  "n_genes": 20,
+  "cell_split": 0.5042008574367988,
+  "mismatched": 0.31983027544263193,
+  "reliability_sb": 0.6703903337696155,
+  "ceiling_sb": 0.8187736767688709
+ },
+ "SantinhaPlatt2023.h5ad": {
+  "n_genes": 30,
+  "cell_split": 0.36562580620280605,
+  "mismatched": 0.2151861620130384,
+  "reliability_sb": 0.5354699721433176,
+  "ceiling_sb": 0.7317581377363135
+ },
+ "LaraAstiasoHuntly2023_exvivo.h5ad": {
+  "n_genes": 42,
+  "cell_split": 0.9191945264479761,
+  "mismatched": 0.24180811274962538,
+  "reliability_sb": 0.957896152558554,
+  "ceiling_sb": 0.9787216931071642
+ },
+ "LaraAstiasoHuntly2023_leukemia.h5ad": {
+  "n_genes": 52,
+  "cell_split": 0.9717313203682255,
+  "mismatched": 0.6663455094312959,
+  "reliability_sb": 0.9856630163857746,
+  "ceiling_sb": 0.9928056287037129
+ },
+ "ReplogleWeissman2022_rpe1.h5ad": {
+  "n_genes": 1611,
+  "cell_split": 0.515323048199852,
+  "mismatched": 0.09176346321804103,
+  "reliability_sb": 0.6801494226752992,
+  "ceiling_sb": 0.8247117209518119
+ },
+ "NadigOConner2024_jurkat.h5ad": {
+  "n_genes": 1815,
+  "cell_split": 0.35929219815692887,
+  "mismatched": 0.05498177969572763,
+  "reliability_sb": 0.5286460095100891,
+  "ceiling_sb": 0.7270804697625216
+ },
+ "ReplogleWeissman2022_K562_essential.h5ad": {
+  "n_genes": 1832,
+  "cell_split": 0.3752457881583794,
+  "mismatched": 0.07484707596459873,
+  "reliability_sb": 0.5457145062932771,
+  "ceiling_sb": 0.7387249192312908
+ },
+ "ReplogleWeissman2022_K562_gwps.h5ad": {
+  "n_genes": 9326,
+  "cell_split": 0.14131924338927956,
+  "mismatched": 0.0041907912096953905,
+  "reliability_sb": 0.24764191825876117,
+  "ceiling_sb": 0.49763633132917573
+ }
+}

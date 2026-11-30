@@ -1,0 +1,38 @@
+{
+  "L1": {
+    "k": 48,
+    "beats_random_null": 6,
+    "beats_abundance_matched": 13,
+    "random_bar": 0.48099999999999965,
+    "abundance_bar_mean": 0.41655555555555557,
+    "abundance_loading_mean": 0.042385717685815665
+  },
+  "L2": {
+    "k": 48,
+    "beats_random_null": 6,
+    "beats_abundance_matched": 12,
+    "random_bar": 0.5069999999999999,
+    "abundance_bar_mean": 0.4734027777777777,
+    "abundance_loading_mean": 0.05415981854178828
+  },
+  "L3": {
+    "k": 48,
+    "beats_random_null": 0,
+    "beats_abundance_matched": 0,
+    "random_bar": 0.6739999999999998,
+    "abundance_bar_mean": 0.6809444444444442,
+    "abundance_loading_mean": 0.0335589193778763
+  },
+  "L10": {
+    "k": 48,
+    "beats_random_null": 4,
+    "beats_abundance_matched": 4,
+    "random_bar": 0.7873333333333331,
+    "abundance_bar_mean": 0.7712569444444443,
+    "abundance_loading_mean": 0.02030518956948921
+  },
+  "totals": {
+    "beats_random": 16,
+    "beats_abundance_matched": 29
+  }
+}

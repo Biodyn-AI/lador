@@ -1,0 +1,300 @@
+{
+ "ChEA3 ENCODE": {
+  "n_pert_total": 238,
+  "sd_of_z": 1.744269191175585,
+  "frac_abs_z_gt_2": 0.21008403361344538,
+  "n_datasets": 8,
+  "cross_dataset_rho": 0.76675313792254,
+  "cross_dataset_rho_size_resid": 0.7656475430010985,
+  "n_pairs": 10,
+  "pairs": [
+   [
+    "NadigOConner2024_jurkat",
+    "NadigOConner2024_hepg2",
+    21,
+    0.7958937144739622
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_hepg2",
+    20,
+    0.6910740278920088
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_jurkat",
+    21,
+    0.7844739100174121
+   ],
+   [
+    "ReplogleWeissman2022_K562_gwps",
+    "NadigOConner2024_hepg2",
+    24,
+    0.6786294114328043
+   ],
+   [
+    "ReplogleWeissman2022_K562_gwps",
+    "NadigOConner2024_jurkat",
+    23,
+    0.5689291953926439
+   ],
+   [
+    "ReplogleWeissman2022_K562_gwps",
+    "ReplogleWeissman2022_K562_essential",
+    22,
+    0.8223833159306376
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_hepg2",
+    20,
+    0.8938793103198868
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_jurkat",
+    20,
+    0.8071660415628397
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_essential",
+    19,
+    0.8466732956869303
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_gwps",
+    22,
+    0.7784291565162751
+   ]
+  ],
+  "top_decile_mean_targets": 1436.8695652173913,
+  "rest_mean_targets": 1329.5627906976745,
+  "top_decile_excess": 0.0679539164259391
+ },
+ "TRRUST v2": {
+  "n_pert_total": 117,
+  "sd_of_z": 1.4655575756926853,
+  "frac_abs_z_gt_2": 0.1282051282051282,
+  "n_datasets": 5,
+  "cross_dataset_rho": 0.04764790532079438,
+  "cross_dataset_rho_size_resid": 0.06943475078748779,
+  "n_pairs": 4,
+  "pairs": [
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_hepg2",
+    13,
+    0.06406390835700329
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_jurkat",
+    12,
+    0.32173075269908896
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_hepg2",
+    14,
+    0.12067985550798382
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_essential",
+    13,
+    -0.3158828952808985
+   ]
+  ],
+  "top_decile_mean_targets": 27.727272727272727,
+  "rest_mean_targets": 14.056603773584905,
+  "top_decile_excess": 0.0039305063885113145
+ },
+ "ChEA3 Literature": {
+  "n_pert_total": 241,
+  "sd_of_z": 1.3624380563847145,
+  "frac_abs_z_gt_2": 0.08298755186721991,
+  "n_datasets": 6,
+  "cross_dataset_rho": 0.41080960902178315,
+  "cross_dataset_rho_size_resid": 0.4155781643931055,
+  "n_pairs": 11,
+  "pairs": [
+   [
+    "NadigOConner2024_jurkat",
+    "NadigOConner2024_hepg2",
+    16,
+    0.8058551464946736
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_hepg2",
+    13,
+    0.40290920049019463
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_jurkat",
+    14,
+    -0.032238497248591465
+   ],
+   [
+    "ReplogleWeissman2022_K562_gwps",
+    "NadigOConner2024_hepg2",
+    18,
+    0.3318431673009235
+   ],
+   [
+    "ReplogleWeissman2022_K562_gwps",
+    "NadigOConner2024_jurkat",
+    17,
+    0.19765235642257792
+   ],
+   [
+    "ReplogleWeissman2022_K562_gwps",
+    "NormanWeissman2019_filtered",
+    15,
+    0.094944367312024
+   ],
+   [
+    "ReplogleWeissman2022_K562_gwps",
+    "ReplogleWeissman2022_K562_essential",
+    14,
+    0.32816639477896453
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_hepg2",
+    15,
+    0.6243679262667594
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_jurkat",
+    15,
+    0.5250476214275889
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_essential",
+    12,
+    0.5698560106383299
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_gwps",
+    16,
+    0.6705020053561701
+   ]
+  ],
+  "top_decile_mean_targets": 895.0416666666666,
+  "rest_mean_targets": 557.3548387096774,
+  "top_decile_excess": 0.0308466852846908
+ },
+ "SIGNOR": {
+  "n_pert_total": 158,
+  "sd_of_z": 1.2177986471644489,
+  "frac_abs_z_gt_2": 0.08860759493670886,
+  "n_datasets": 5,
+  "cross_dataset_rho": 0.05746600675250186,
+  "cross_dataset_rho_size_resid": 0.0692551550997146,
+  "n_pairs": 6,
+  "pairs": [
+   [
+    "NadigOConner2024_jurkat",
+    "NadigOConner2024_hepg2",
+    25,
+    0.20612345008786323
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_hepg2",
+    21,
+    0.6362192544135189
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_jurkat",
+    20,
+    -0.17804173316120175
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_hepg2",
+    26,
+    -0.19674560004024938
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_jurkat",
+    24,
+    -0.0661195718154326
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_essential",
+    20,
+    -0.05663975896948727
+   ]
+  ],
+  "top_decile_mean_targets": 25.533333333333335,
+  "rest_mean_targets": 16.545454545454547,
+  "top_decile_excess": 0.004089324949251116
+ },
+ "CollecTRI": {
+  "n_pert_total": 389,
+  "sd_of_z": 2.433023226451206,
+  "frac_abs_z_gt_2": 0.13367609254498714,
+  "n_datasets": 12,
+  "cross_dataset_rho": 0.4744389454478196,
+  "cross_dataset_rho_size_resid": 0.3518725984009273,
+  "n_pairs": 7,
+  "pairs": [
+   [
+    "NadigOConner2024_jurkat",
+    "NadigOConner2024_hepg2",
+    39,
+    0.9567672139808453
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_hepg2",
+    33,
+    0.05227786884901899
+   ],
+   [
+    "ReplogleWeissman2022_K562_essential",
+    "NadigOConner2024_jurkat",
+    34,
+    0.07508801199378409
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_hepg2",
+    41,
+    0.834082119907309
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "NadigOConner2024_jurkat",
+    44,
+    0.886418331825027
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_essential",
+    35,
+    0.26515944436702427
+   ],
+   [
+    "ReplogleWeissman2022_rpe1",
+    "ReplogleWeissman2022_K562_gwps",
+    12,
+    0.25127962721172836
+   ]
+  ],
+  "top_decile_mean_targets": 90.1842105263158,
+  "rest_mean_targets": 30.581196581196583,
+  "top_decile_excess": 0.012576516936916072
+ }
+}

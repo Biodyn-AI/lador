@@ -1,0 +1,260 @@
+{
+ "ours_314M": {
+  "0": {
+   "raw": {
+    "eff_rank": 813.9369968999415,
+    "participation_ratio": 682.3915423930947,
+    "sv1_frac": 0.008184458481188182
+   },
+   "standardised": {
+    "eff_rank": 814.3863750687473,
+    "participation_ratio": 684.2001980748563,
+    "sv1_frac": 0.00811742829859738
+   }
+  },
+  "4": {
+   "raw": {
+    "eff_rank": 15.014464537736616,
+    "participation_ratio": 2.1770362657095044,
+    "sv1_frac": 0.6775524164969146
+   },
+   "standardised": {
+    "eff_rank": 147.6150230748897,
+    "participation_ratio": 10.217307948577375,
+    "sv1_frac": 0.3105596357800868
+   }
+  },
+  "8": {
+   "raw": {
+    "eff_rank": 203.17007610638709,
+    "participation_ratio": 31.501860885634354,
+    "sv1_frac": 0.16412169653959546
+   },
+   "standardised": {
+    "eff_rank": 227.05973559101102,
+    "participation_ratio": 42.658611926265024,
+    "sv1_frac": 0.135814641532562
+   }
+  },
+  "10": {
+   "raw": {
+    "eff_rank": 108.31197012397965,
+    "participation_ratio": 21.289460715500084,
+    "sv1_frac": 0.20088786746527587
+   },
+   "standardised": {
+    "eff_rank": 121.67991547267528,
+    "participation_ratio": 26.479029814889323,
+    "sv1_frac": 0.17601014131748668
+   }
+  },
+  "14": {
+   "raw": {
+    "eff_rank": 30.922864022406156,
+    "participation_ratio": 13.121370955301284,
+    "sv1_frac": 0.2305142175133683
+   },
+   "standardised": {
+    "eff_rank": 32.096553418201495,
+    "participation_ratio": 13.85537024153383,
+    "sv1_frac": 0.22044379724638927
+   }
+  },
+  "18": {
+   "raw": {
+    "eff_rank": 26.335018408439808,
+    "participation_ratio": 10.717974711910069,
+    "sv1_frac": 0.258543368955273
+   },
+   "standardised": {
+    "eff_rank": 28.6552699199026,
+    "participation_ratio": 12.225821934371993,
+    "sv1_frac": 0.2377160688903708
+   }
+  },
+  "24": {
+   "raw": {
+    "eff_rank": 1.8263384918712153,
+    "participation_ratio": 1.3353085343640965,
+    "sv1_frac": 0.860855373490723
+   },
+   "standardised": {
+    "eff_rank": 2.0688592396398735,
+    "participation_ratio": 1.4837881010994671,
+    "sv1_frac": 0.8102138806757032
+   }
+  }
+ },
+ "scgpt": {
+  "0": {
+   "raw": {
+    "eff_rank": 319.3165770398859,
+    "participation_ratio": 141.143698009749,
+    "sv1_frac": 0.047251439984212204
+   },
+   "standardised": {
+    "eff_rank": 319.1849008914549,
+    "participation_ratio": 141.2443390028758,
+    "sv1_frac": 0.047313227748013144
+   }
+  },
+  "2": {
+   "raw": {
+    "eff_rank": 230.08463039876852,
+    "participation_ratio": 78.66532354604132,
+    "sv1_frac": 0.07191055539944663
+   },
+   "standardised": {
+    "eff_rank": 228.01557918934142,
+    "participation_ratio": 75.85622386175503,
+    "sv1_frac": 0.0753501167638175
+   }
+  },
+  "4": {
+   "raw": {
+    "eff_rank": 154.22777057875524,
+    "participation_ratio": 39.013245820105766,
+    "sv1_frac": 0.12337245431477178
+   },
+   "standardised": {
+    "eff_rank": 154.0441619292651,
+    "participation_ratio": 38.850492627269624,
+    "sv1_frac": 0.12376771751209557
+   }
+  },
+  "6": {
+   "raw": {
+    "eff_rank": 108.35914125063049,
+    "participation_ratio": 24.681672467408724,
+    "sv1_frac": 0.1611064322567711
+   },
+   "standardised": {
+    "eff_rank": 109.12400436928888,
+    "participation_ratio": 25.04526924062187,
+    "sv1_frac": 0.15888332513197295
+   }
+  },
+  "8": {
+   "raw": {
+    "eff_rank": 80.63613118584499,
+    "participation_ratio": 17.65530652657849,
+    "sv1_frac": 0.19894107575736106
+   },
+   "standardised": {
+    "eff_rank": 81.61343777223311,
+    "participation_ratio": 18.046396721447323,
+    "sv1_frac": 0.19527919895640258
+   }
+  },
+  "10": {
+   "raw": {
+    "eff_rank": 48.53978709766124,
+    "participation_ratio": 10.343190918247462,
+    "sv1_frac": 0.2806817980921375
+   },
+   "standardised": {
+    "eff_rank": 49.26421038194675,
+    "participation_ratio": 10.523496408606015,
+    "sv1_frac": 0.2775844704730391
+   }
+  },
+  "12": {
+   "raw": {
+    "eff_rank": 36.58043034146873,
+    "participation_ratio": 8.074719042158797,
+    "sv1_frac": 0.3259943913102654
+   },
+   "standardised": {
+    "eff_rank": 36.701161712929014,
+    "participation_ratio": 8.098660269923084,
+    "sv1_frac": 0.32540849815585166
+   }
+  }
+ },
+ "geneformer": {
+  "0": {
+   "raw": {
+    "eff_rank": 159.9942430911539,
+    "participation_ratio": 104.5258372673944,
+    "sv1_frac": 0.030938615152872155
+   },
+   "standardised": {
+    "eff_rank": 157.85001653374414,
+    "participation_ratio": 103.16348563346469,
+    "sv1_frac": 0.03033924284235239
+   }
+  },
+  "2": {
+   "raw": {
+    "eff_rank": 125.31249804695116,
+    "participation_ratio": 93.28079479742966,
+    "sv1_frac": 0.025464738509285063
+   },
+   "standardised": {
+    "eff_rank": 123.76804323683194,
+    "participation_ratio": 92.00174846243354,
+    "sv1_frac": 0.02603713621895831
+   }
+  },
+  "4": {
+   "raw": {
+    "eff_rank": 123.38856347799157,
+    "participation_ratio": 89.55227804244863,
+    "sv1_frac": 0.02559812537789429
+   },
+   "standardised": {
+    "eff_rank": 124.72354650864736,
+    "participation_ratio": 90.71091283901652,
+    "sv1_frac": 0.025391485167551037
+   }
+  },
+  "6": {
+   "raw": {
+    "eff_rank": 119.68623777897902,
+    "participation_ratio": 93.5304951943077,
+    "sv1_frac": 0.02246452593011427
+   },
+   "standardised": {
+    "eff_rank": 118.80538237195763,
+    "participation_ratio": 92.36324676223775,
+    "sv1_frac": 0.023026447933729714
+   }
+  },
+  "8": {
+   "raw": {
+    "eff_rank": 117.39186674735102,
+    "participation_ratio": 91.56929308575424,
+    "sv1_frac": 0.022635049819053156
+   },
+   "standardised": {
+    "eff_rank": 120.42453799890463,
+    "participation_ratio": 92.81147802806629,
+    "sv1_frac": 0.0245395324345566
+   }
+  },
+  "10": {
+   "raw": {
+    "eff_rank": 93.40588231748374,
+    "participation_ratio": 44.96019888993879,
+    "sv1_frac": 0.1138026126651849
+   },
+   "standardised": {
+    "eff_rank": 118.32746016003539,
+    "participation_ratio": 82.79056573333,
+    "sv1_frac": 0.04671967339132873
+   }
+  },
+  "12": {
+   "raw": {
+    "eff_rank": 101.06801700899788,
+    "participation_ratio": 69.47444324697089,
+    "sv1_frac": 0.0326560832147747
+   },
+   "standardised": {
+    "eff_rank": 100.81693735791163,
+    "participation_ratio": 69.40744693245716,
+    "sv1_frac": 0.032321273565498056
+   }
+  }
+ }
+}

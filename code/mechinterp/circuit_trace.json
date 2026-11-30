@@ -1,0 +1,22 @@
+{
+ "thr_0.2": {
+  "real": 292,
+  "random": 1,
+  "ratio": 292.0
+ },
+ "thr_0.5": {
+  "real": 0,
+  "random": 0,
+  "ratio": 0.0
+ },
+ "thr_1.0": {
+  "real": 0,
+  "random": 0,
+  "ratio": 0.0
+ },
+ "thr_2.0": {
+  "real": 0,
+  "random": 0,
+  "ratio": 0.0
+ }
+}

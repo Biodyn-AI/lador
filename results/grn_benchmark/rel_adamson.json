@@ -1,0 +1,8 @@
+{
+ "dataset": "adamson",
+ "n_pert": 86,
+ "cell_split_r": 0.9448625979459734,
+ "cell_split_median": 0.9463060755588204,
+ "mismatched_r": 0.5863637518263057,
+ "ceiling": 0.9720404302013231
+}

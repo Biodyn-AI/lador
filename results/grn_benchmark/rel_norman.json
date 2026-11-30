@@ -1,0 +1,11 @@
+{
+ "dataset": "norman",
+ "n_pert": 105,
+ "cell_split_r": 0.7631106648650997,
+ "cell_split_median": 0.831186086791724,
+ "mismatched_r": 0.3316198182823051,
+ "ceiling": 0.8735620555318894,
+ "guide_split_r": 0.8075123040045696,
+ "n_guide_pairs": 48,
+ "ceiling_guide": 0.898616883885769
+}

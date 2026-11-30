@@ -1,0 +1,260 @@
+{
+ "NadigOConner2024_jurkat|ReplogleWeissman2022_K562_gwps": {
+  "n_genes": 2171,
+  "same": 0.25689882661717633,
+  "diff": 0.05275601110050333,
+  "ceil_a": 0.05126170312634396,
+  "ceil_b": 0.007808878910350559,
+  "cap": 0.020007409438804382,
+  "transferable": 10.203360716992071
+ },
+ "ReplogleWeissman2022_K562_gwps|ReplogleWeissman2022_rpe1": {
+  "n_genes": 2089,
+  "same": 0.22909634020372432,
+  "diff": 0.083117737384404,
+  "ceil_a": 0.007808878910350559,
+  "ceil_b": 0.08340009586726482,
+  "cap": 0.025519820723098725,
+  "transferable": 5.720204871470389
+ },
+ "NadigOConner2024_jurkat|ReplogleWeissman2022_rpe1": {
+  "n_genes": 2003,
+  "same": 0.22780542504527218,
+  "diff": 0.06923166919179168,
+  "ceil_a": 0.05126170312634396,
+  "ceil_b": 0.08340009586726482,
+  "cap": 0.06538525028671494,
+  "transferable": 2.4252221282037323
+ },
+ "NadigOConner2024_hepg2|ReplogleWeissman2022_K562_gwps": {
+  "n_genes": 1980,
+  "same": 0.22622093769864,
+  "diff": 0.061563276034659296,
+  "ceil_a": 0.04232597551502781,
+  "ceil_b": 0.007808878910350559,
+  "cap": 0.018180165498677806,
+  "transferable": 9.056994650348798
+ },
+ "ReplogleWeissman2022_K562_essential|ReplogleWeissman2022_K562_gwps": {
+  "n_genes": 1975,
+  "same": 0.3834700787159428,
+  "diff": 0.0633633442817086,
+  "ceil_a": 0.028004464361196454,
+  "ceil_b": 0.007808878910350559,
+  "cap": 0.014787950200951139,
+  "transferable": 21.646457425427727
+ },
+ "NadigOConner2024_hepg2|NadigOConner2024_jurkat": {
+  "n_genes": 1901,
+  "same": 0.2126693776892733,
+  "diff": 0.056654462639006704,
+  "ceil_a": 0.04232597551502781,
+  "ceil_b": 0.05126170312634396,
+  "cap": 0.046580055725431016,
+  "transferable": 3.349393052895987
+ },
+ "NadigOConner2024_hepg2|ReplogleWeissman2022_rpe1": {
+  "n_genes": 1849,
+  "same": 0.29743899663539636,
+  "diff": 0.12907296461308598,
+  "ceil_a": 0.04232597551502781,
+  "ceil_b": 0.08340009586726482,
+  "cap": 0.05941372245221488,
+  "transferable": 2.833790327776944
+ },
+ "NadigOConner2024_jurkat|ReplogleWeissman2022_K562_essential": {
+  "n_genes": 1841,
+  "same": 0.2510081812966848,
+  "diff": 0.04789958582171655,
+  "ceil_a": 0.05126170312634396,
+  "ceil_b": 0.028004464361196454,
+  "cap": 0.03788873893778905,
+  "transferable": 5.360658632858167
+ },
+ "ReplogleWeissman2022_K562_essential|ReplogleWeissman2022_rpe1": {
+  "n_genes": 1790,
+  "same": 0.2171049161635604,
+  "diff": 0.07015002174152091,
+  "ceil_a": 0.028004464361196454,
+  "ceil_b": 0.08340009586726482,
+  "cap": 0.04832778716675517,
+  "transferable": 3.040795017470409
+ },
+ "NadigOConner2024_hepg2|ReplogleWeissman2022_K562_essential": {
+  "n_genes": 1690,
+  "same": 0.23098463632699737,
+  "diff": 0.046677015918912455,
+  "ceil_a": 0.04232597551502781,
+  "ceil_b": 0.028004464361196454,
+  "cap": 0.034428422456793895,
+  "transferable": 5.353356536721442
+ },
+ "ReplogleWeissman2022_K562_gwps|XuCao2023": {
+  "n_genes": 179,
+  "same": 0.10645525855301077,
+  "diff": 0.020936416965886415,
+  "ceil_a": 0.007808878910350559,
+  "ceil_b": 0.11526799540517944,
+  "cap": 0.030001896912660222,
+  "transferable": 2.8504478178857102
+ },
+ "ReplogleWeissman2022_K562_gwps|TianKampmann2021_CRISPRi": {
+  "n_genes": 146,
+  "same": 0.015526613222243732,
+  "diff": 0.0049818741766429015,
+  "ceil_a": 0.007808878910350559,
+  "ceil_b": 0.10989928812299109,
+  "cap": 0.029294884080435696,
+  "transferable": 0.3599515538838753
+ },
+ "NadigOConner2024_jurkat|XuCao2023": {
+  "n_genes": 120,
+  "same": 0.14093399164756715,
+  "diff": 0.022942593076023626,
+  "ceil_a": 0.05126170312634396,
+  "ceil_b": 0.11526799540517944,
+  "cap": 0.07686893885327863,
+  "transferable": 1.5349684844323948
+ },
+ "ReplogleWeissman2022_K562_essential|XuCao2023": {
+  "n_genes": 115,
+  "same": 0.1343098739084844,
+  "diff": 0.03545832199035612,
+  "ceil_a": 0.028004464361196454,
+  "ceil_b": 0.11526799540517944,
+  "cap": 0.056815653382768595,
+  "transferable": 1.739864738545955
+ },
+ "NadigOConner2024_hepg2|XuCao2023": {
+  "n_genes": 113,
+  "same": 0.09571496051147936,
+  "diff": 0.021820871945944374,
+  "ceil_a": 0.04232597551502781,
+  "ceil_b": 0.11526799540517944,
+  "cap": 0.06984862454755972,
+  "transferable": 1.0579175902772535
+ },
+ "ReplogleWeissman2022_rpe1|XuCao2023": {
+  "n_genes": 111,
+  "same": 0.11111286195706772,
+  "diff": 0.02554047322186399,
+  "ceil_a": 0.08340009586726482,
+  "ceil_b": 0.11526799540517944,
+  "cap": 0.09804775299423953,
+  "transferable": 0.8727623644800024
+ },
+ "NormanWeissman2019_filtered|ReplogleWeissman2022_K562_gwps": {
+  "n_genes": 85,
+  "same": 0.06758657976707227,
+  "diff": 0.005198287149442745,
+  "ceil_a": NaN,
+  "ceil_b": 0.007808878910350559,
+  "cap": null,
+  "transferable": NaN
+ },
+ "ReplogleWeissman2022_rpe1|TianKampmann2021_CRISPRi": {
+  "n_genes": 59,
+  "same": 0.01984433603089293,
+  "diff": 0.011545705340675543,
+  "ceil_a": 0.08340009586726482,
+  "ceil_b": 0.10989928812299109,
+  "cap": 0.09573719844032211,
+  "transferable": 0.08668136132467202
+ },
+ "NadigOConner2024_jurkat|TianKampmann2021_CRISPRi": {
+  "n_genes": 57,
+  "same": 0.016447576156095517,
+  "diff": 0.00947925031919277,
+  "ceil_a": 0.05126170312634396,
+  "ceil_b": 0.10989928812299109,
+  "cap": 0.07505747585389018,
+  "transferable": 0.09283986381939573
+ },
+ "ReplogleWeissman2022_K562_essential|TianKampmann2021_CRISPRi": {
+  "n_genes": 51,
+  "same": 0.02716961796734137,
+  "diff": 0.00688317102655176,
+  "ceil_a": 0.028004464361196454,
+  "ceil_b": 0.10989928812299109,
+  "cap": 0.05547675817458303,
+  "transferable": 0.3656747006908553
+ },
+ "ReplogleWeissman2022_K562_gwps|TianKampmann2021_CRISPRa": {
+  "n_genes": 51,
+  "same": -0.007630767068369294,
+  "diff": 0.009556636251998329,
+  "ceil_a": 0.007808878910350559,
+  "ceil_b": 0.1592385871408639,
+  "cap": 0.035262938686931804,
+  "transferable": -0.48740700464471365
+ },
+ "NadigOConner2024_hepg2|TianKampmann2021_CRISPRi": {
+  "n_genes": 49,
+  "same": 0.015432575331323592,
+  "diff": 0.005386341530217837,
+  "ceil_a": 0.04232597551502781,
+  "ceil_b": 0.10989928812299109,
+  "cap": 0.06820259949747302,
+  "transferable": 0.14729986650256607
+ },
+ "LaraAstiasoHuntly2023_exvivo|LaraAstiasoHuntly2023_leukemia": {
+  "n_genes": 42,
+  "same": -0.27075265376750723,
+  "diff": -0.1718858431149815,
+  "ceil_a": 0.7400182875669212,
+  "ceil_b": 0.8756460077654273,
+  "cap": 0.8049807818708361,
+  "transferable": -0.12281884596393941
+ },
+ "LaraAstiasoHuntly2023_exvivo|LaraAstiasoHuntly2023_invivo": {
+  "n_genes": 39,
+  "same": -0.31397710204789026,
+  "diff": -0.23655365652438462,
+  "ceil_a": 0.7400182875669212,
+  "ceil_b": 0.7091976961718262,
+  "cap": 0.7244441073454049,
+  "transferable": -0.10687290398041877
+ },
+ "LaraAstiasoHuntly2023_invivo|LaraAstiasoHuntly2023_leukemia": {
+  "n_genes": 39,
+  "same": 0.2373126057778118,
+  "diff": 0.22777293546980795,
+  "ceil_a": 0.7091976961718262,
+  "ceil_b": 0.8756460077654273,
+  "cap": 0.7880394224715526,
+  "transferable": 0.012105574969947925
+ },
+ "ReplogleWeissman2022_K562_gwps|WesselsSatija2023": {
+  "n_genes": 25,
+  "same": 0.21548278815815608,
+  "diff": 0.13091399464091935,
+  "ceil_a": 0.007808878910350559,
+  "ceil_b": NaN,
+  "cap": null,
+  "transferable": NaN
+ },
+ "TianKampmann2021_CRISPRa|TianKampmann2021_CRISPRi": {
+  "n_genes": 22,
+  "same": -0.0013124401921174656,
+  "diff": -0.002020518342988789,
+  "ceil_a": 0.1592385871408639,
+  "ceil_b": 0.10989928812299109,
+  "cap": 0.13228834933013497,
+  "transferable": 0.005352535990182054
+ },
+ "PapalexiSatija2021_eccite_RNA|ReplogleWeissman2022_K562_gwps": {
+  "n_genes": 21,
+  "same": 0.008128871221664915,
+  "diff": -0.028682780411346635,
+  "ceil_a": 0.3437346796804734,
+  "ceil_b": 0.007808878910350559,
+  "cap": 0.05180909660390686,
+  "transferable": 0.7105248700714775
+ },
+ "_summary": {
+  "same": 0.11251725941167841,
+  "diff": 0.027848577265683273,
+  "transferable_median": 1.2964430373548241,
+  "n_pairs": 26
+ }
+}

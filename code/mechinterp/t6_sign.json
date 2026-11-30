@@ -1,0 +1,46 @@
+{
+  "adamson": {
+    "result": {
+      "acc": 0.5093395597064709,
+      "acc_ci": [
+        0.46218198172000713,
+        0.5513424720422934
+      ],
+      "null": 0.496068807776613,
+      "null_ci": [
+        0.4905410841660008,
+        0.5017573784822066
+      ],
+      "n_perturbations": 28
+    },
+    "split_half_ceiling": 0.8233800000000001,
+    "n_ceiling_perts": 100,
+    "n_genes": 1500,
+    "beats_null": false,
+    "fraction_of_ceiling": 0.028881067804041472
+  },
+  "norman": {
+    "result": {
+      "acc": 0.437063305361469,
+      "acc_ci": [
+        0.31983216554307425,
+        0.5674004892150323
+      ],
+      "null": 0.499350444155753,
+      "null_ci": [
+        0.49596676572260295,
+        0.5036721450664079
+      ],
+      "n_perturbations": 19
+    },
+    "split_half_ceiling": 0.9232316384180791,
+    "n_ceiling_perts": 236,
+    "n_genes": 1500,
+    "beats_null": false,
+    "fraction_of_ceiling": -0.14870507997410282
+  },
+  "verdict": {
+    "n_datasets_passing": 0,
+    "publish": false
+  }
+}

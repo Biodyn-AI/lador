@@ -1,0 +1,191 @@
+{
+ "rows": [
+  {
+   "f": 0.0,
+   "recall": 1.0,
+   "raw_reliability": 0.5085252573936212,
+   "membership": 0.49996300000000005,
+   "permuted": 0.4999532400000001,
+   "excess": 9.759999999969793e-06,
+   "degree_matched": 0.49991764,
+   "detected": false
+  },
+  {
+   "f": 0.01,
+   "recall": 1.0,
+   "raw_reliability": 0.5111140286189871,
+   "membership": 0.5157339999999999,
+   "permuted": 0.4999013,
+   "excess": 0.015832699999999922,
+   "degree_matched": 0.50012758,
+   "detected": true
+  },
+  {
+   "f": 0.01,
+   "recall": 0.5,
+   "raw_reliability": 0.5111140286189871,
+   "membership": 0.5077699999999999,
+   "permuted": 0.49992416,
+   "excess": 0.007845839999999937,
+   "degree_matched": 0.49999912,
+   "detected": false
+  },
+  {
+   "f": 0.01,
+   "recall": 0.2,
+   "raw_reliability": 0.5111140286189871,
+   "membership": 0.502702,
+   "permuted": 0.4999751,
+   "excess": 0.0027268999999999766,
+   "degree_matched": 0.49998662,
+   "detected": false
+  },
+  {
+   "f": 0.01,
+   "recall": 0.05,
+   "raw_reliability": 0.5111140286189871,
+   "membership": 0.500763,
+   "permuted": 0.49994816000000003,
+   "excess": 0.0008148399999999278,
+   "degree_matched": 0.49994669999999997,
+   "detected": false
+  },
+  {
+   "f": 0.05,
+   "recall": 1.0,
+   "raw_reliability": 0.5216629420263996,
+   "membership": 0.5360540000000001,
+   "permuted": 0.49979282,
+   "excess": 0.036261180000000115,
+   "degree_matched": 0.50014988,
+   "detected": true
+  },
+  {
+   "f": 0.05,
+   "recall": 0.5,
+   "raw_reliability": 0.5216629420263996,
+   "membership": 0.517763,
+   "permuted": 0.49993057999999996,
+   "excess": 0.017832420000000015,
+   "degree_matched": 0.5001057999999999,
+   "detected": true
+  },
+  {
+   "f": 0.05,
+   "recall": 0.2,
+   "raw_reliability": 0.5216629420263996,
+   "membership": 0.506922,
+   "permuted": 0.5000055200000001,
+   "excess": 0.006916479999999892,
+   "degree_matched": 0.5000500999999999,
+   "detected": false
+  },
+  {
+   "f": 0.05,
+   "recall": 0.05,
+   "raw_reliability": 0.5216629420263996,
+   "membership": 0.5019039999999999,
+   "permuted": 0.49998152000000007,
+   "excess": 0.0019224799999998377,
+   "degree_matched": 0.4999744,
+   "detected": false
+  },
+  {
+   "f": 0.2,
+   "recall": 1.0,
+   "raw_reliability": 0.5609397757389554,
+   "membership": 0.552736,
+   "permuted": 0.49943352,
+   "excess": 0.053302479999999985,
+   "degree_matched": 0.50000792,
+   "detected": true
+  },
+  {
+   "f": 0.2,
+   "recall": 0.5,
+   "raw_reliability": 0.5609397757389554,
+   "membership": 0.525601,
+   "permuted": 0.49974253999999996,
+   "excess": 0.025858460000000028,
+   "degree_matched": 0.5000122,
+   "detected": true
+  },
+  {
+   "f": 0.2,
+   "recall": 0.2,
+   "raw_reliability": 0.5609397757389554,
+   "membership": 0.510462,
+   "permuted": 0.4998777,
+   "excess": 0.010584299999999991,
+   "degree_matched": 0.50005424,
+   "detected": true
+  },
+  {
+   "f": 0.2,
+   "recall": 0.05,
+   "raw_reliability": 0.5609397757389554,
+   "membership": 0.502512,
+   "permuted": 0.499939,
+   "excess": 0.0025729999999999364,
+   "degree_matched": 0.49996309999999994,
+   "detected": false
+  },
+  {
+   "f": 0.5,
+   "recall": 1.0,
+   "raw_reliability": 0.6527601215418352,
+   "membership": 0.562578,
+   "permuted": 0.49878051999999995,
+   "excess": 0.06379748000000007,
+   "degree_matched": 0.49952962,
+   "detected": true
+  },
+  {
+   "f": 0.5,
+   "recall": 0.5,
+   "raw_reliability": 0.6527601215418352,
+   "membership": 0.5310830000000001,
+   "permuted": 0.49939964,
+   "excess": 0.031683360000000105,
+   "degree_matched": 0.49980337999999996,
+   "detected": true
+  },
+  {
+   "f": 0.5,
+   "recall": 0.2,
+   "raw_reliability": 0.6527601215418352,
+   "membership": 0.51245,
+   "permuted": 0.49975031999999997,
+   "excess": 0.012699679999999991,
+   "degree_matched": 0.49991536,
+   "detected": true
+  },
+  {
+   "f": 0.5,
+   "recall": 0.05,
+   "raw_reliability": 0.6527601215418352,
+   "membership": 0.503052,
+   "permuted": 0.49992793999999996,
+   "excess": 0.003124060000000095,
+   "degree_matched": 0.49998534000000006,
+   "detected": false
+  }
+ ],
+ "threshold_f": 0.01,
+ "observed_best": 0.0087,
+ "basis": "ReplogleWeissman2022_rpe1",
+ "f_grid": [
+  0.0,
+  0.01,
+  0.05,
+  0.2,
+  0.5
+ ],
+ "recall_grid": [
+  1.0,
+  0.5,
+  0.2,
+  0.05
+ ],
+ "mean_out_degree": 53.596
+}

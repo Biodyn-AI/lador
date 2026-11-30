@@ -111,3 +111,7 @@ with torch.no_grad():
 All data are public: the CELLxGENE census and Tabula Sapiens (training and evaluation tissues),
 DoRothEA, TRRUST v2 and SIGNOR (curated networks), the Replogle, Papalexi, Adamson and Norman
 perturbation screens, and ChIP-Atlas. Supplementary Section S7 of the paper lists every resource.
+
+## Licence
+
+The code and the model checkpoints are released under the MIT License (see `LICENSE`). `vocab.json` is scGPT's vocabulary and keeps scGPT's MIT License (see `THIRD_PARTY_NOTICES.md`).

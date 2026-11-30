@@ -3,13 +3,15 @@
 Lador is a family of masked-expression transformers trained from scratch on human single-cell RNA
 data, from 18M to 1.13B parameters. Two parts of each layer differ from a standard transformer: the
 feed-forward block is bilinear, `W2[(W1a x) * (W1b x)]`, and attention squares and normalises its
-scores instead of using a softmax. Because the bilinear block is a quadratic form of its input, a
-score for every gene pair can be read from the trained weights alone, with no cells and no forward
-pass. The paper below shows that this score ranks curated regulatory edges above classical network
-inference methods and above the readouts of other single-cell foundation models, and that its
-antisymmetric half predicts the direction of regulatory edges. Much of the ranking reflects how often
-a gene is a target of any factor: a target-popularity score built from the same weights, identical for
-every factor, performs as well.
+scores instead of using a softmax. Because the bilinear block is an exact quadratic form of its
+input, the interaction between any two genes can be computed from the trained weights, applied to
+each gene's own representation (its input to the feed-forward block, averaged over cells). The model
+never computes this pairwise term during inference. The paper below shows that this interaction
+score ranks curated regulatory edges above classical network inference methods and, with layers
+chosen on held-out factors, above the readouts of other single-cell foundation models, and that a
+directed version of the score orients regulatory edges. Much of the ranking reflects how often a
+gene is a target of any factor: a target-popularity score built from the same score matrix,
+identical for every factor, performs as well.
 
 This repository holds the training, evaluation and analysis code. The trained checkpoints are on
 Hugging Face: <https://huggingface.co/Sheldor98/lador>.

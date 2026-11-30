@@ -22,8 +22,8 @@ plt.rcParams.update({
 
 # (label, AUROC with random negatives, AUROC with negatives matched on co-expression and abundance)
 rows = [
-    ("Lador 1.13B, weight-based score", 0.6853, 0.6623, ORANGE),
-    ("Lador 314M, weight-based score",  0.6606, 0.6508, OURS2),
+    ("Lador 1.13B, interaction score", 0.6853, 0.6623, ORANGE),
+    ("Lador 314M, interaction score",  0.6606, 0.6508, OURS2),
     ("scGPT, attention",                0.6387, 0.6163, BLUE),
     ("Pearson co-expression",           0.5557, 0.5099, GRAY),
     ("GRNBoost2",                       0.5247, 0.4965, GRAY),
@@ -48,7 +48,7 @@ for t, r in zip(ax.get_yticklabels(), rows):
         t.set_fontweight("bold")
 ax.set_xlim(0.44, 0.70)
 ax.set_ylim(-0.7, len(rows) - 0.3)
-ax.set_xlabel("AUROC for curated regulatory edges (DoRothEA and TRRUST)", fontsize=7)
+ax.set_xlabel("AUROC for curated regulatory edges (DoRothEA and TRRUST; Lador at its best layer)", fontsize=6.6)
 ax.tick_params(axis="x", labelsize=6.8)
 ax.tick_params(axis="y", length=0)
 for sp in ("top", "right", "left"):
